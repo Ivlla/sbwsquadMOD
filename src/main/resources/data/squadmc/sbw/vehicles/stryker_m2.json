@@ -474,7 +474,7 @@
         "VehicleReload": "squadmc:m2_reload"
       },
       "SoundRadius": 160,
-      "AmmoType": "superbwarfare:small_shell",
+      "AmmoType": "@RifleAmmo",
       "Icon": "superbwarfare:textures/overlay/vehicle/weapon/icons/gun_7_62mm.png",
       "ShootPos": {
         "Transform": "Barrel",

@@ -2,24 +2,20 @@
   "ID": "squadmc:stryker_mgs",
   "MaxHealth": 650,
   "MaxEnergy": 5000000,
-  "TurretPos": [
-    0.014945625,
-    1.97456625,
-    -0.719553125
-  ],
-  "TurretTurnSpeed": [
-    20,
-    12
-  ],
-  "TurretPitchRange": [
-    -8,
-    18
-  ],
+  "TurretPos": [0.014944, 1.974566, -0.719551],
+  "TurretTurnSpeed": [1.25, 1.25],
+  "TurretPitchRange": [-3, 40],
   "BarrelPos": [
     -0.052513124999999994,
     0.5671575,
     -0.8045325000000001
   ],
+  "PassengerWeaponStationPos": [-0.82999, 0.549611, 0.014115],
+  "PassengerWeaponStationBarrelPos": [-0.017681, 0.056714, 0.80917],
+  "PassengerWeaponStationTurnSpeed": [15, 15],
+  "PassengerWeaponStationPitchRange": [-10, 20],
+  "PassengerWeaponStationControllerIndex": 2,
+  "PassengerRenderScale": 0.75,
   "TurretControllerIndex": 1,
   "OBB": [
     {
@@ -157,77 +153,80 @@
     {
       "IsEnclosed": true,
       "Transform": "Vehicle",
-      "Weapons": [
-        "SmokeLauncher"
-      ],
       "BanHand": true,
+      "HidePassenger": true,
       "Position": [
-        0.5,
-        0.7625,
-        2.1875
+        0.425,
+        0.478125,
+        1.859375
       ],
       "CameraPos": {
-        "Transform": "Vehicle",
         "UseFixedCameraPos": true,
         "Position": [
-          0.5,
-          2.35,
-          1.6
+          0.46674,
+          2.209958,
+          2.412746
         ]
       },
-      "MinYaw": -45,
-      "MaxYaw": 45,
-      "MinPitch": -10,
-      "MaxPitch": 10
+      "MinYaw": -55,
+      "MaxYaw": 55,
+      "MinPitch": -3,
+      "MaxPitch": 15
     },
     {
-      "IsEnclosed": true,
       "HidePassenger": true,
-      "Transform": "Turret",
-      "Weapons": [
-        "Cannon",
-        "MachineGun",
-        "SmokeGrenades"
-      ],
-      "BanHand": true,
-      "Position": [
-        0.5,
-        -0.5,
-        0
-      ],
+      "IsEnclosed": true,
       "CameraPos": {
         "Transform": "Barrel",
         "UseFixedCameraPos": true,
         "Position": [
-          0.5,
-          0.5,
-          0.5
+          -0.428012,
+          1.111805,
+          0.0
         ],
         "Direction": "Barrel"
       },
-      "MinPitch": -8,
-      "MaxPitch": 18
+      "CanRotateHead": false,
+      "Weapons": [
+        "Cannon",
+        "MachineGun"
+      ],
+      "Transform": "Turret",
+      "Position": [
+        0,
+        0,
+        0
+      ],
+      "MinPitch": -3,
+      "MaxPitch": 32.5
     },
     {
-      "IsEnclosed": true,
-      "Transform": "Vehicle",
+      "IsEnclosed": false,
+      "Transform": "WeaponStationBarrel",
+      "Weapons": [
+        "PassengerMachineGun"
+      ],
       "BanHand": true,
       "Position": [
-        -0.5,
-        1.0,
-        -0.5
+        0.0,
+        -1.105,
+        -1.02
       ],
       "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
-        ]
+        "Transform": "WeaponStationBarrel",
+        "UseFixedCameraPos": true,
+        "Position": [
+          0.0,
+          0.6375,
+          -0.85
+        ],
+        "Direction": "WeaponStationBarrel"
       },
-      "MinPitch": -60,
-      "MaxPitch": 60,
-      "MinYaw": -95,
-      "MaxYaw": 95
+      "MinPitch": -10,
+      "MaxPitch": 20,
+      "MinYaw": -5,
+      "MaxYaw": 160,
+      "Pose": "MachineGunStand"
     }
   ],
   "EngineType": "Wheel",
@@ -279,6 +278,52 @@
     "ExplosionRadius": 7
   },
   "Weapons": {
+    "PassengerMachineGun": {
+      "DefaultFireMode": "Auto",
+      "AvailableFireModes": "Auto",
+      "Projectile": "superbwarfare:projectile",
+      "DefaultZoom": 3,
+      "RPM": 500,
+      "EmptyReloadTime": 228,
+      "Magazine": 200,
+      "Velocity": 25,
+      "Damage": 14.8,
+      "BypassesArmor": 2,
+      "HeatPerShoot": 2.4,
+      "NaturalCooldown": 0.5,
+      "RecoilTime": 16,
+      "RecoilForce": 0.05,
+      "ShootAnimationTime": 1,
+      "Spread": 0.25,
+      "Crosshair": "@Empty",
+      "CrosshairColor": "0x66FF00",
+      "Name": "weapon.squadmc.m2_hb",
+      "SoundInfo": {
+        "Fire1P": "superbwarfare:coax_fire_1p",
+        "Fire3P": "superbwarfare:m_60_fire_3p",
+        "VehicleReload": "squadmc:m2_reload"
+      },
+      "ShootPos": {
+        "Transform": "WeaponStationBarrel",
+        "Positions": [
+          [
+            -0.006273,
+            0.156468,
+            1.135812
+          ]
+        ],
+        "Directions": [
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "SoundRadius": 16,
+      "AmmoType": "@RifleAmmo",
+      "Icon": "superbwarfare:textures/overlay/vehicle/weapon/icons/gun_7_62mm.png"
+    },
     "SmokeGrenades": {
       "Icon": "squadmc:textures/overlay/vehicle/weapon/icons/smoke_bombs.png",
       "DefaultFireMode": "Semi",
@@ -348,6 +393,8 @@
       "Projectile": "superbwarfare:cannon_shell",
       "ShellType": "AP",
       "ApDurability": 100,
+      "Crosshair": "@VehicleCommonGun",
+      "CrosshairColor": "0x3CB371",
       "AmmoType": [
         "superbwarfare:large_shell_ap",
         {
@@ -409,6 +456,8 @@
       "DefaultFireMode": "Auto",
       "AvailableFireModes": "Auto",
       "Projectile": "superbwarfare:projectile",
+      "Crosshair": "@VehicleCommonGun",
+      "CrosshairColor": "0x3CB371",
       "AmmoType": "@RifleAmmo",
       "DefaultZoom": 3,
       "RPM": 650,

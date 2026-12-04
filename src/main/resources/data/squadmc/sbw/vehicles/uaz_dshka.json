@@ -186,7 +186,7 @@
       },
       "SoundRadius": 160,
       "AmmoType": "superbwarfare:heavy_ammo",
-      "Icon": "fcp:textures/screens/vehicle_weapon/12_7mm.png",
+      "Icon": "superbwarfare:textures/overlay/vehicle/weapon/icons/gun_7_62mm.png",
       "ShootPos": {
         "Transform": "Barrel",
         "Positions": [
