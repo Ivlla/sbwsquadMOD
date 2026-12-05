@@ -158,9 +158,16 @@ public final class SquadWeaponSounds {
         float volume = weapon.volume * layer.gain;
         if (!firstPerson) {
             if (d >= range) return 0f;
+            float worldDistance = d;
+            // Squad profile fades are authored on a 0..1024 distance scale.
             d *= 1024f / range;
             volume *= layer.crossFade(d);
-            if (!layer.spatial && layer.falloff > 0f) volume *= Math.max(0f, 1f - d / layer.falloff);
+            // Stereo/non-spatial layers cannot be positioned in the world, so explicitly
+            // fade them by real world distance instead of leaving them audible at full gain.
+            if (!layer.spatial) {
+                float falloff = layer.falloff > 0f ? layer.falloff : 300f;
+                volume *= Math.max(0f, 1f - worldDistance / falloff);
+            }
         }
         return Math.min(volume, 1f);
     }
