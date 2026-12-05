@@ -24,6 +24,7 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import net.minecraftforge.common.Tags;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import tech.squadmc.squadmcor.client.sound.EngineAudibleRange;
 import org.joml.Quaternionf;
 import org.joml.Vector3f;
 
@@ -289,9 +290,29 @@ public final class MtsFxClient {
             }
             return;
         }
-        // World-space mono source; distance gain is already calculated above.
-        mc.getSoundManager().play(new SimpleSoundInstance(id, SoundSource.BLOCKS,
-                (float) Math.min(volume, 1D), 1F, random, false, 0, SoundInstance.Attenuation.NONE,
-                pos.x, pos.y, pos.z, false));
+        // Keep the MTS distance-volume curve, but also make the source truly positional.
+        // The custom range prevents Minecraft's default 16-block attenuation limit.
+        int audibleRange = (int) Math.round(Math.min(
+                def.maxDistance > 0 ? def.maxDistance : DEFAULT_MAX_SOUND_DISTANCE, 400.0));
+        MtsWorldSound sound = new MtsWorldSound(id, (float) Math.min(volume, 1D), random, pos, audibleRange);
+        int delay = (int) Math.round(distance / 17.15D); // 343 m/s, 20 game ticks per second
+        if (delay > 0) mc.getSoundManager().playDelayed(sound, delay);
+        else mc.getSoundManager().play(sound);
+    }
+
+    /** Positional MTS one-shot with a per-effect audible radius. */
+    private static final class MtsWorldSound extends SimpleSoundInstance implements EngineAudibleRange.Source {
+        private final int range;
+
+        private MtsWorldSound(ResourceLocation id, float volume, RandomSource random, Vec3 pos, int range) {
+            super(id, SoundSource.BLOCKS, volume, 1F, random, false, 0,
+                    SoundInstance.Attenuation.LINEAR, pos.x, pos.y, pos.z, false);
+            this.range = Math.max(1, range);
+        }
+
+        @Override
+        public int audibleRange() {
+            return range;
+        }
     }
 }
