@@ -89,51 +89,63 @@
     "sounds": [
       {
         "name": "squadmc:btr82sounds/3p_far/btr82_fire1_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:btr82sounds/3p_far/btr82_fire2_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:btr82sounds/3p_far/btr82_fire3_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:btr82sounds/3p_far/btr82_fire4_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:btr82sounds/3p_far/btr82_fire5_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:btr82sounds/3p_far/btr82_fire6_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:btr82sounds/3p_far/btr82_fire7_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:btr82sounds/3p_far/btr82_fire8_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:btr82sounds/3p_far/btr82_fire9_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:btr82sounds/3p_far/btr82_fire10_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:btr82sounds/3p_far/btr82_fire11_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:btr82sounds/3p_far/btr82_fire12_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       }
     ]
   },
@@ -143,35 +155,43 @@
     "sounds": [
       {
         "name": "squadmc:btr82sounds/3p_veryfar/btr82_fire1_3p_far_very",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:btr82sounds/3p_veryfar/btr82_fire2_3p_far_very",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:btr82sounds/3p_veryfar/btr82_fire3_3p_far_very",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:btr82sounds/3p_veryfar/btr82_fire4_3p_far_very",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:btr82sounds/3p_veryfar/btr82_fire5_3p_far_very",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:btr82sounds/3p_veryfar/btr82_fire6_3p_far_very",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:btr82sounds/3p_veryfar/btr82_fire7_3p_far_very",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:btr82sounds/3p_veryfar/btr82_fire8_3p_far_very",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       }
     ]
   },
@@ -297,23 +317,28 @@
     "sounds": [
       {
         "name": "squadmc:bmp2sounds/3p_far/bmp2_fire1_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bmp2sounds/3p_far/bmp2_fire2_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bmp2sounds/3p_far/bmp2_fire3_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bmp2sounds/3p_far/bmp2_fire4_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bmp2sounds/3p_far/bmp2_fire5_3p_far",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       }
     ]
   },
@@ -720,23 +745,28 @@
     "sounds": [
       {
         "name": "squadmc:bradleysounds/3p_far/bradley_25mm_mid_01",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bradleysounds/3p_far/bradley_25mm_mid_02",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bradleysounds/3p_far/bradley_25mm_mid_03",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bradleysounds/3p_far/bradley_25mm_mid_04",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bradleysounds/3p_far/bradley_25mm_mid_05",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       }
     ]
   },
@@ -745,35 +775,43 @@
     "sounds": [
       {
         "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_01",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_02",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_03",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_04",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_05",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_06",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_07",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_08",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       }
     ]
   },
@@ -903,23 +941,28 @@
     "sounds": [
       {
         "name": "squadmc:bmd4sounds/cannon/3p_far/120mm_fire_mid_initial_01",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bmd4sounds/cannon/3p_far/120mm_fire_mid_initial_02",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bmd4sounds/cannon/3p_far/120mm_fire_mid_initial_03",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bmd4sounds/cannon/3p_far/120mm_fire_mid_initial_04",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bmd4sounds/cannon/3p_far/120mm_fire_mid_initial_05",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       }
     ]
   },
@@ -928,23 +971,28 @@
     "sounds": [
       {
         "name": "squadmc:bmd4sounds/cannon/3p_veryfar/120mm_fire_far_initial_01",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bmd4sounds/cannon/3p_veryfar/120mm_fire_far_initial_02",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bmd4sounds/cannon/3p_veryfar/120mm_fire_far_initial_03",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bmd4sounds/cannon/3p_veryfar/120mm_fire_far_initial_04",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bmd4sounds/cannon/3p_veryfar/120mm_fire_far_initial_05",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       }
     ]
   },
@@ -1102,19 +1150,23 @@
     "sounds": [
       {
         "name": "squadmc:bmp1sounds/3p_far/bmp1_cannon_fire_mid_01",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bmp1sounds/3p_far/bmp1_cannon_fire_mid_02",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bmp1sounds/3p_far/bmp1_cannon_fire_mid_03",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:bmp1sounds/3p_far/bmp1_cannon_fire_mid_04",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       }
     ]
   },
@@ -1123,15 +1175,18 @@
     "sounds": [
       {
         "name": "squadmc:bmp1sounds/3p_far_very/bmp1_cannon_fire_far_01",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bmp1sounds/3p_far_very/bmp1_cannon_fire_far_02",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:bmp1sounds/3p_far_very/bmp1_cannon_fire_far_03",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       }
     ]
   },
@@ -1418,19 +1473,23 @@
     "sounds": [
       {
         "name": "squadmc:strykermortarsounds/mortar/3p/mortar_120mm_fire_mid_01",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:strykermortarsounds/mortar/3p/mortar_120mm_fire_mid_02",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:strykermortarsounds/mortar/3p/mortar_120mm_fire_mid_03",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:strykermortarsounds/mortar/3p/mortar_120mm_fire_mid_04",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       }
     ]
   },
@@ -1439,23 +1498,28 @@
     "sounds": [
       {
         "name": "squadmc:strykermortarsounds/mortar/3p_far_very/mortar_120mm_fire_far_01",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:strykermortarsounds/mortar/3p_far_very/mortar_120mm_fire_far_02",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:strykermortarsounds/mortar/3p_far_very/mortar_120mm_fire_far_03",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:strykermortarsounds/mortar/3p_far_very/mortar_120mm_fire_far_04",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       },
       {
         "name": "squadmc:strykermortarsounds/mortar/3p_far_very/mortar_120mm_fire_far_05",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 400
       }
     ]
   },
@@ -1464,43 +1528,53 @@
     "sounds": [
       {
         "name": "squadmc:urals/grad/3p_far/grad_proj_flyby_close_01",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:urals/grad/3p_far/grad_proj_flyby_close_02",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:urals/grad/3p_far/grad_proj_flyby_close_03",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:urals/grad/3p_far/grad_proj_flyby_close_04",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:urals/grad/3p_far/grad_proj_flyby_close_05",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:urals/grad/3p_far/grad_proj_flyby_close_06",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:urals/grad/3p_far/grad_proj_flyby_close_07",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:urals/grad/3p_far/grad_proj_flyby_close_08",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:urals/grad/3p_far/grad_proj_flyby_close_09",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       },
       {
         "name": "squadmc:urals/grad/3p_far/grad_proj_flyby_close_10",
-        "stream": false
+        "stream": false,
+        "attenuation_distance": 300
       }
     ]
   },
@@ -2274,7 +2348,7 @@
       {
         "name": "squadmc:squad/loach/engine/littlebird_engine_rotor_far",
         "stream": false,
-        "attenuation_distance": 512
+        "attenuation_distance": 300
       }
     ]
   },
@@ -3400,7 +3474,7 @@
       {
         "name": "squadmc:squad/ch47/engine/ch47_engine_idle_far",
         "stream": false,
-        "attenuation_distance": 512
+        "attenuation_distance": 300
       }
     ]
   },
@@ -4620,7 +4694,8 @@
   "mk19_fire_3p_far": {
     "sounds": [
       {
-        "name": "squadmc:tigr/mk19/mk19_fire_3p_far"
+        "name": "squadmc:tigr/mk19/mk19_fire_3p_far",
+        "attenuation_distance": 300
       }
     ]
   },
