@@ -2,7 +2,7 @@
  "Spread": 4,
  "RecoilX": 0.008,
  "RecoilY": 0.018,
- "Damage": 430,
+ "Damage": 350,
  "Projectile": "superbwarfare:rpg_rocket_standard",
  "ExplosionDamage": 50,
  "ExplosionRadius": 5,
@@ -24,7 +24,7 @@
    "Ammo": "squadmc:fcl_at4_rocket",
    "Projectile": "superbwarfare:rpg_rocket_standard",
    "Override": {
-    "Damage": 430,
+    "Damage": 350,
     "ExplosionDamage": 50,
     "ExplosionRadius": 5,
     "Velocity": 14.5,

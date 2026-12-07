@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:stryker_mortar",
-  "MaxHealth": 915,
+  "MaxHealth": 920,
   "MaxEnergy": 5000000,
   "TurretPos": [
     0.0052,

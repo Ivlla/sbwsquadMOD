@@ -1,19 +1,43 @@
 {
   "ID": "squadmc:stryker_mgs",
-  "MaxHealth": 915,
+  "MaxHealth": 920,
   "MaxEnergy": 5000000,
-  "TurretPos": [0.014944, 1.974566, -0.719551],
-  "TurretTurnSpeed": [1.25, 1.25],
-  "TurretPitchRange": [-3, 40],
+  "TurretPos": [
+    0.014944,
+    1.974566,
+    -0.719551
+  ],
+  "TurretTurnSpeed": [
+    1.25,
+    1.25
+  ],
+  "TurretPitchRange": [
+    -3,
+    40
+  ],
   "BarrelPos": [
     -0.052513124999999994,
     0.5671575,
     -0.8045325000000001
   ],
-  "PassengerWeaponStationPos": [-0.82999, 0.549611, 0.014115],
-  "PassengerWeaponStationBarrelPos": [-0.017681, 0.056714, 0.80917],
-  "PassengerWeaponStationTurnSpeed": [15, 15],
-  "PassengerWeaponStationPitchRange": [-10, 20],
+  "PassengerWeaponStationPos": [
+    -0.82999,
+    0.549611,
+    0.014115
+  ],
+  "PassengerWeaponStationBarrelPos": [
+    -0.017681,
+    0.056714,
+    0.80917
+  ],
+  "PassengerWeaponStationTurnSpeed": [
+    15,
+    15
+  ],
+  "PassengerWeaponStationPitchRange": [
+    -10,
+    20
+  ],
   "PassengerWeaponStationControllerIndex": 2,
   "PassengerRenderScale": 0.75,
   "TurretControllerIndex": 1,

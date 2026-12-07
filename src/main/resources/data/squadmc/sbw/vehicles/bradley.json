@@ -1,7 +1,7 @@
 {
   "ID": "squadmc:bradley",
   "Type": "APC",
-  "MaxHealth": 1175,
+  "MaxHealth": 1470,
   "MaxEnergy": 5000000,
   "Mass": 30.5,
   "UpStep": 2.25,

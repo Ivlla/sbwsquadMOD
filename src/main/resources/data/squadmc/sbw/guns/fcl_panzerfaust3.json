@@ -2,7 +2,7 @@
  "Spread": 4,
  "RecoilX": 0.008,
  "RecoilY": 0.018,
- "Damage": 600,
+ "Damage": 700,
  "Projectile": "superbwarfare:rpg_rocket_standard",
  "ExplosionDamage": 70,
  "ExplosionRadius": 5,
@@ -24,7 +24,7 @@
    "Ammo": "squadmc:fcl_panzerfaust3_tandem",
    "Projectile": "superbwarfare:rpg_rocket_standard",
    "Override": {
-    "Damage": 600,
+    "Damage": 700,
     "ExplosionDamage": 70,
     "ExplosionRadius": 5,
     "Velocity": 5.5,
@@ -39,7 +39,7 @@
    "Ammo": "squadmc:fcl_panzerfaust3_heat",
    "Projectile": "superbwarfare:rpg_rocket_standard",
    "Override": {
-    "Damage": 480,
+    "Damage": 350,
     "ExplosionDamage": 60,
     "ExplosionRadius": 5,
     "Velocity": 5.5,
