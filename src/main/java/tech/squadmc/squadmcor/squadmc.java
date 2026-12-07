@@ -29,6 +29,11 @@ public class squadmc {
         ModTabs.TABS.register(bus);
         ModNetworking.register();
 
+        // Distant gunfire of TACZ guns; TACZ is optional, its API is only touched when it is installed.
+        if (net.minecraftforge.fml.ModList.get().isLoaded("tacz")) {
+            tech.squadmc.squadmcor.compat.TaczDistantGunfire.register();
+        }
+
         MinecraftForge.EVENT_BUS.register(this);
     }
 }

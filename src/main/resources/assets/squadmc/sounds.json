@@ -5163,5 +5163,491 @@
         "stream": false
       }
     ]
+  },
+  "tacz_distant.medium.5_56x45": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_5_56x45",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.5_56x45": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_5_56x45",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.5_56x45": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_5_56x45",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.7_62x39": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_7_62x39",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.7_62x39": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_7_62x39",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.7_62x39": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_7_62x39",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.9mm": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_9mm",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.9mm": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_9mm",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.9mm": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_9mm",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.12g": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_12g",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.12g": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_12g",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.12g": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_12g",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.308": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_308",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.308": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_308",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.308": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_308",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.30_06": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_30_06",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.30_06": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_30_06",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.30_06": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_30_06",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.338": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_338",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.338": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_338",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.338": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_338",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.357_mag": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_357_mag",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.357_mag": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_357_mag",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.357_mag": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_357_mag",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.45_70": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_45_70",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.45_70": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_45_70",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.45_70": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_45_70",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.45_acp": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_45_acp",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.45_acp": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_45_acp",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.45_acp": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_45_acp",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.46x30": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_46x30",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.46x30": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_46x30",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.46x30": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_46x30",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.50_ae": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_50_ae",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.50_ae": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_50_ae",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.50_ae": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_50_ae",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.50_bmg": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_50_bmg",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.50_bmg": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_50_bmg",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.50_bmg": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_50_bmg",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.57x28": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_57x28",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.57x28": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_57x28",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.57x28": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_57x28",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.58x42": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_58x42",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.58x42": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_58x42",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.58x42": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_58x42",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.68x51fury": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_68x51fury",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.68x51fury": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_68x51fury",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.68x51fury": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_68x51fury",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.762x25": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_762x25",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.762x25": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_762x25",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.762x25": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_762x25",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.medium.762x54": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/medium_762x54",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.far.762x54": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/far_762x54",
+        "stream": false
+      }
+    ]
+  },
+  "tacz_distant.superfar.762x54": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "squadmc:tacz_distant/superfar_762x54",
+        "stream": false
+      }
+    ]
   }
 }

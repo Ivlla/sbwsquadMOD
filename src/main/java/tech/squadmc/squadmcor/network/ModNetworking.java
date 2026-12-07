@@ -6,7 +6,7 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import tech.squadmc.squadmcor.squadmc;
 
 public class ModNetworking {
-    private static final String PROTOCOL_VERSION = "3";
+    private static final String PROTOCOL_VERSION = "4";
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
             new ResourceLocation(squadmc.MODID, "main"),
             () -> PROTOCOL_VERSION,
@@ -21,6 +21,7 @@ public class ModNetworking {
         CHANNEL.registerMessage(packetId++, SmokeGeneratorPulsePacket.class, SmokeGeneratorPulsePacket::toBytes, SmokeGeneratorPulsePacket::new, SmokeGeneratorPulsePacket::handle);
         CHANNEL.registerMessage(packetId++, MtsFxPacket.class, MtsFxPacket::toBytes, MtsFxPacket::new, MtsFxPacket::handle);
         CHANNEL.registerMessage(packetId++, GunFxPacket.class, GunFxPacket::toBytes, GunFxPacket::new, GunFxPacket::handle);
+        CHANNEL.registerMessage(packetId++, DistantGunfirePacket.class, DistantGunfirePacket::toBytes, DistantGunfirePacket::new, DistantGunfirePacket::handle);
         CHANNEL.registerMessage(packetId++, tech.squadmc.squadmcor.heli.network.EngineControlPacket.class,
                 tech.squadmc.squadmcor.heli.network.EngineControlPacket::encode,
                 tech.squadmc.squadmcor.heli.network.EngineControlPacket::decode,
