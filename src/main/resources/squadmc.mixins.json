@@ -29,7 +29,9 @@
     "ThermalEntityLightMixin",
     "EngineSoundRangeMixin",
     "CrossHairRemovalMixin",
-    "VehicleSoundInstanceAccessor"
+    "VehicleSoundInstanceAccessor",
+    "SoundChannelMixin",
+    "SoundEngineDistanceMixin"
   ],
   "server": [],
   "injectors": {

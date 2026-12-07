@@ -182,11 +182,15 @@ public final class SquadWeaponSounds {
             this.firstPerson = firstPerson;
             this.looping = true;
             this.delay = 0;
-            if (layer.spatial && !firstPerson) {
-                this.attenuation = SoundInstance.Attenuation.LINEAR;
-            } else {
+            if (firstPerson) {
                 this.attenuation = SoundInstance.Attenuation.NONE;
                 this.relative = true;
+            } else if (layer.spatial) {
+                this.attenuation = SoundInstance.Attenuation.LINEAR;
+            } else {
+                // Non-spatial 3P layers (echoes): volume is faded here by distance, but the sound
+                // still comes from the vehicle's direction instead of inside the listener's head.
+                this.attenuation = SoundInstance.Attenuation.NONE;
             }
             update();
         }
@@ -260,10 +264,17 @@ public final class SquadWeaponSounds {
             float volume = layerVolume(weapon, layer, d, firstPerson, range);
             if (volume <= 0.001f) continue;
             int delay = Math.round(layer.delay * 20f) + (firstPerson ? 0 : Math.round(d / SOUND_SPEED));
-            SoundInstance sound = layer.spatial && !firstPerson
-                    ? new DistantShot(layer.sound, volume, position, range)
-                    : new SimpleSoundInstance(layer.sound, SOURCE, volume, 1f, RandomSource.create(), false, 0,
-                    SoundInstance.Attenuation.NONE, 0, 0, 0, true);
+            SoundInstance sound;
+            if (firstPerson) {
+                sound = new SimpleSoundInstance(layer.sound, SOURCE, volume, 1f, RandomSource.create(), false, 0,
+                        SoundInstance.Attenuation.NONE, 0, 0, 0, true);
+            } else if (layer.spatial) {
+                sound = new DistantShot(layer.sound, volume, position, range);
+            } else {
+                // Echo layer: distance gain already in volume; positioned so it has a direction.
+                sound = new SimpleSoundInstance(layer.sound, SOURCE, volume, 1f, RandomSource.create(), false, 0,
+                        SoundInstance.Attenuation.NONE, position.x, position.y, position.z, false);
+            }
             if (delay > 0) mc.getSoundManager().playDelayed(sound, delay);
             else mc.getSoundManager().play(sound);
         }

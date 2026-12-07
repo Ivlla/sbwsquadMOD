@@ -17,6 +17,8 @@ public class squadmc {
     public squadmc() {
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, ExplosionSettings.SPEC,
                 "squadmc-explosions.toml");
+        ModLoadingContext.get().registerConfig(ModConfig.Type.CLIENT,
+                tech.squadmc.squadmcor.client.sound.SoundDistanceSettings.SPEC, "squadmc-sound-client.toml");
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
 
         ModItems.ITEMS.register(bus);

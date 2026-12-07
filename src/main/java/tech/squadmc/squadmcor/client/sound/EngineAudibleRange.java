@@ -73,7 +73,7 @@ public final class EngineAudibleRange {
 
     /**
      * For one long-lived sound that plays at the moving range: gain that narrows it to the idle
-     * range while the vehicle stands still, following the same linear falloff.
+     * range while the vehicle stands still, following the same falloff curve the sound engine uses.
      */
     public static float idleGain(VehicleEntity vehicle) {
         Minecraft mc = Minecraft.getInstance();
@@ -81,9 +81,9 @@ public final class EngineAudibleRange {
         float moving = (float) Mth.clamp(vehicle.getDeltaMovement().length() / MOVING_SPEED, 0.0, 1.0);
         if (moving >= 1F) return 1F;
         float distance = (float) mc.gameRenderer.getMainCamera().getPosition().distanceTo(vehicle.position());
-        float atMoving = 1F - distance / movingRange(vehicle);
+        float atMoving = DistanceCurve.gain(distance, movingRange(vehicle));
         if (atMoving <= 0F) return 1F;
-        float atIdle = Math.max(0F, 1F - distance / idleRange(vehicle));
+        float atIdle = DistanceCurve.gain(distance, idleRange(vehicle));
         return Mth.lerp(moving, atIdle / atMoving, 1F);
     }
 
