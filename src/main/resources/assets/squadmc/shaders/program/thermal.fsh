@@ -9,6 +9,9 @@ uniform float Noise;
 uniform float Scanlines;
 uniform float Softness;
 uniform float Contrast;
+uniform vec3 ColdColor;
+uniform vec3 MidColor;
+uniform vec3 HotColor;
 
 in vec2 texCoord;
 out vec4 fragColor;
@@ -32,7 +35,9 @@ float temperature(vec2 uv) {
 vec3 palette(float t) {
     if (Palette < 0.5) return vec3(t);
     if (Palette < 1.5) return vec3(1.0 - t);
-    return vec3(t * t * 0.55, t, t * t * 0.45) * vec3(0.9, 1.0, 0.85);
+    if (Palette < 2.5) return vec3(t * t * 0.55, t, t * t * 0.45) * vec3(0.9, 1.0, 0.85);
+    // Display tint of the sight: cold -> mid -> hot.
+    return t < 0.5 ? mix(ColdColor, MidColor, t * 2.0) : mix(MidColor, HotColor, t * 2.0 - 1.0);
 }
 
 void main() {

@@ -111,6 +111,36 @@
    "values": [
     1.0
    ]
+  },
+  {
+   "name": "ColdColor",
+   "type": "float",
+   "count": 3,
+   "values": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "MidColor",
+   "type": "float",
+   "count": 3,
+   "values": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "HotColor",
+   "type": "float",
+   "count": 3,
+   "values": [
+    1,
+    1,
+    1
+   ]
   }
  ]
 }

@@ -11,37 +11,61 @@
         {
           "name": "Palette",
           "values": [
-            0.0
+            3.0
           ]
         },
         {
           "name": "PixelSize",
           "values": [
-            3.5
+            2.5
           ]
         },
         {
           "name": "Noise",
           "values": [
-            0.07
+            0.045
           ]
         },
         {
           "name": "Scanlines",
           "values": [
-            0.1
+            0.08
           ]
         },
         {
           "name": "Softness",
           "values": [
-            0.6
+            0.4
           ]
         },
         {
           "name": "Contrast",
           "values": [
-            0.95
+            1.0
+          ]
+        },
+        {
+          "name": "ColdColor",
+          "values": [
+            0.02,
+            0.02,
+            0.0
+          ]
+        },
+        {
+          "name": "MidColor",
+          "values": [
+            0.45,
+            0.55,
+            0.05
+          ]
+        },
+        {
+          "name": "HotColor",
+          "values": [
+            0.95,
+            1.0,
+            0.65
           ]
         }
       ]

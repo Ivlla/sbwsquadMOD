@@ -6,48 +6,82 @@ import tech.squadmc.squadmcor.squadmc;
 import javax.annotation.Nullable;
 import java.util.Map;
 
-/** Тепловые приборы. Есть только у техники, которая несёт такой прибор в реальности. */
+/**
+ * Тепловые приборы. Есть только у техники, которая несёт такой прибор в реальности.
+ * Цвет экрана — как у прибора (за основу взяты более ранние модификации техники, чтобы приборы
+ * различались), чёткость, шум и строки — по поколению прибора. Настройки каждого прибора лежат в
+ * assets/squadmc/shaders/post/thermal_*.json.
+ */
 public enum ThermalSight {
-    // НАТО: зелёный экран, чёткость зависит от поколения прибора.
-    /** Современный прицел высокой чёткости: CITV и GPS Abrams, PERI Leopard 2A7V, Puma, FLIR MH-60. */
-    NATO_HD("nato_hd", "FLIR"),
-    /** Прибор предыдущего поколения: M2 Bradley, LAV-25A2. */
-    NATO_GEN2("nato_gen2", "TIS"),
-    /** Боевой модуль: M151 Protector, CROWS. Меньше разрешение. */
-    NATO_RWS("nato_rws", "RWS"),
-    /** ITAS комплекса TOW. */
-    NATO_ITAS("nato_itas", "ITAS"),
-    /** TADS Apache. */
+    /** M1/M1A1 TIS первого поколения: зелёный люминофор. */
+    ABRAMS_TIS("abrams_tis", "TIS"),
+    /** Leopard 2A4 WBG-X: серый, белое — горячее. */
+    LEOPARD_WBG("leopard_wbg", "WBG-X"),
+    /** Marder 1A3 WBG-X: жёлто-зелёный окуляр. */
+    MARDER_WBG("marder_wbg", "WBG-X"),
+    /** Puma: бирюзовый экран высокой чёткости. */
+    PUMA("puma", "PERI"),
+    /** M2A2 Bradley ISU: красный экран. */
+    BRADLEY_ISU("bradley_isu", "ISU TIS"),
+    /** LAV-25A1: янтарный экран. */
+    LAV_TIS("lav_tis", "TIS"),
+    /** Stryker MGS: холодный голубовато-белый экран. */
+    MGS_TIS("mgs_tis", "TIS"),
+    /** Боевые модули M151/CROWS: серый ЖК-экран. */
+    CROWS("crows", "CROWS"),
+    /** ITAS комплекса TOW: чёрное — горячее. */
+    ITAS("itas", "ITAS"),
+    /** Т-72: «Буран-ПА», зелёный экран. */
+    BURAN("buran", "Буран-ПА"),
+    /** Т-64: янтарный экран. */
+    T64("t64", "ТПН"),
+    /** Т-80У «Агава-2»: телевизионный экран, сепия. */
+    AGAVA("agava", "Агава-2"),
+    /** «Сосна-У»: белое — горячее. */
+    SOSNA("sosna", "Сосна-У"),
+    /** БМП-2М «Бережок», «Весна-К»: голубовато-белый. */
+    VESNA("vesna", "Весна-К"),
+    /** Российский ТПВ: чёрное — горячее. */
+    RU_BLACK("ru_black", "ТПВ"),
+    /** Ми-8АМТШ: янтарный экран. */
+    MI8_GOES("mi8_goes", "ГОЭС"),
+    /** AH-64A TADS: зелёный люминофор. */
     TADS("tads", "TADS FLIR"),
-    /** Российские приборы: белый экран, заметный шум и строки. */
-    RU("ru", "ТПВ");
+    /** FLIR MH-60L: белое — горячее. */
+    HELI_WHITE("heli_white", "FLIR"),
+    /** FLIR MH-6: зелёный. */
+    HELI_GREEN("heli_green", "FLIR"),
+    /** FLIR Venom: чёрное — горячее. */
+    HELI_BLACK("heli_black", "FLIR"),
+    /** FLIR NH90: голубовато-белый. */
+    HELI_BLUE("heli_blue", "FLIR");
 
     private static final Map<String, ThermalSight> VEHICLES = Map.ofEntries(
-            Map.entry("m1a2", NATO_HD),
-            Map.entry("leopard_2a7v", NATO_HD),
-            Map.entry("puma", NATO_HD),
-            Map.entry("marder1a3", NATO_HD),
-            Map.entry("bradley", NATO_GEN2),
-            Map.entry("lav25", NATO_GEN2),
-            Map.entry("stryker_m2", NATO_RWS),
-            Map.entry("stryker_mgs", NATO_GEN2),
-            Map.entry("rg_33", NATO_RWS),
-            Map.entry("humvee_tow", NATO_ITAS),
-            Map.entry("t72av", RU),
-            Map.entry("t64", RU),
-            Map.entry("t80", RU),
-            Map.entry("gaz_tigr_rws", RU),
-            Map.entry("sprut", RU),
-            Map.entry("bmd4", RU),
-            Map.entry("bmp2m", RU),
-            Map.entry("mi8_amtsh", RU),
+            Map.entry("m1a2", ABRAMS_TIS),
+            Map.entry("leopard_2a7v", LEOPARD_WBG),
+            Map.entry("marder1a3", MARDER_WBG),
+            Map.entry("puma", PUMA),
+            Map.entry("bradley", BRADLEY_ISU),
+            Map.entry("lav25", LAV_TIS),
+            Map.entry("stryker_mgs", MGS_TIS),
+            Map.entry("stryker_m2", CROWS),
+            Map.entry("rg_33", CROWS),
+            Map.entry("humvee_tow", ITAS),
+            Map.entry("t72av", BURAN),
+            Map.entry("t64", T64),
+            Map.entry("t80", AGAVA),
+            Map.entry("sprut", SOSNA),
+            Map.entry("bmp2m", VESNA),
+            Map.entry("bmd4", RU_BLACK),
+            Map.entry("gaz_tigr_rws", RU_BLACK),
+            Map.entry("mi8_amtsh", MI8_GOES),
             Map.entry("ah_64", TADS),
-            Map.entry("mh60l", NATO_HD),
-            Map.entry("littlebird_heavy", NATO_HD),
-            Map.entry("venom", NATO_HD),
-            Map.entry("venom_door_guns", NATO_HD),
-            Map.entry("venom_gunship", NATO_HD),
-            Map.entry("nh_90", NATO_HD));
+            Map.entry("mh60l", HELI_WHITE),
+            Map.entry("littlebird_heavy", HELI_GREEN),
+            Map.entry("venom", HELI_BLACK),
+            Map.entry("venom_door_guns", HELI_BLACK),
+            Map.entry("venom_gunship", HELI_BLACK),
+            Map.entry("nh_90", HELI_BLUE));
 
     private final ResourceLocation effect;
     private final String label;

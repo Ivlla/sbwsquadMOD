@@ -11,7 +11,7 @@
         {
           "name": "Palette",
           "values": [
-            2.0
+            3.0
           ]
         },
         {
@@ -42,6 +42,30 @@
           "name": "Contrast",
           "values": [
             1.15
+          ]
+        },
+        {
+          "name": "ColdColor",
+          "values": [
+            0.0,
+            0.02,
+            0.03
+          ]
+        },
+        {
+          "name": "MidColor",
+          "values": [
+            0.05,
+            0.55,
+            0.55
+          ]
+        },
+        {
+          "name": "HotColor",
+          "values": [
+            0.75,
+            1.0,
+            0.95
           ]
         }
       ]

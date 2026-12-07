@@ -1,0 +1,79 @@
+{
+  "targets": [
+    "swap"
+  ],
+  "passes": [
+    {
+      "name": "squadmc:thermal",
+      "intarget": "minecraft:main",
+      "outtarget": "swap",
+      "uniforms": [
+        {
+          "name": "Palette",
+          "values": [
+            3.0
+          ]
+        },
+        {
+          "name": "PixelSize",
+          "values": [
+            3.0
+          ]
+        },
+        {
+          "name": "Noise",
+          "values": [
+            0.06
+          ]
+        },
+        {
+          "name": "Scanlines",
+          "values": [
+            0.12
+          ]
+        },
+        {
+          "name": "Softness",
+          "values": [
+            0.5
+          ]
+        },
+        {
+          "name": "Contrast",
+          "values": [
+            0.95
+          ]
+        },
+        {
+          "name": "ColdColor",
+          "values": [
+            0.03,
+            0.02,
+            0.01
+          ]
+        },
+        {
+          "name": "MidColor",
+          "values": [
+            0.5,
+            0.38,
+            0.24
+          ]
+        },
+        {
+          "name": "HotColor",
+          "values": [
+            1.0,
+            0.94,
+            0.82
+          ]
+        }
+      ]
+    },
+    {
+      "name": "blit",
+      "intarget": "swap",
+      "outtarget": "minecraft:main"
+    }
+  ]
+}
