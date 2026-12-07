@@ -14,6 +14,7 @@ public final class SoundDistanceSettings {
     private static final ForgeConfigSpec.BooleanValue SPATIALIZE_STEREO;
     private static final ForgeConfigSpec.DoubleValue ENGINE_RANGE_MULTIPLIER;
     private static final ForgeConfigSpec.BooleanValue DISTANT_GUNFIRE;
+    private static final ForgeConfigSpec.BooleanValue SOUND_TRAVEL_DELAY;
 
     static {
         ForgeConfigSpec.Builder b = new ForgeConfigSpec.Builder();
@@ -45,6 +46,10 @@ public final class SoundDistanceSettings {
                 .comment("Distant gunfire of TACZ guns: medium, far and very far sounds by caliber,",
                         "heard 300-500 blocks away. Suppressed guns are not heard from afar.")
                 .define("distantGunfire", true);
+        SOUND_TRAVEL_DELAY = b
+                .comment("Sound travels at 343 m/s: far shots and explosions are heard after you see them",
+                        "(about 1 s per 340 blocks).")
+                .define("soundTravelDelay", true);
         SPEC = b.build();
     }
 
@@ -80,6 +85,14 @@ public final class SoundDistanceSettings {
             return ENGINE_RANGE_MULTIPLIER.get().floatValue();
         } catch (IllegalStateException notLoaded) {
             return 1.0F;
+        }
+    }
+
+    public static boolean soundTravelDelay() {
+        try {
+            return SOUND_TRAVEL_DELAY.get();
+        } catch (IllegalStateException notLoaded) {
+            return true;
         }
     }
 

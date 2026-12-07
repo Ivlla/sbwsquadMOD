@@ -31,7 +31,8 @@
     "CrossHairRemovalMixin",
     "VehicleSoundInstanceAccessor",
     "SoundChannelMixin",
-    "SoundEngineDistanceMixin"
+    "SoundEngineDistanceMixin",
+    "SoundTravelDelayMixin"
   ],
   "server": [],
   "injectors": {
