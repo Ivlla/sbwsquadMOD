@@ -12,6 +12,7 @@ public final class SoundDistanceSettings {
     private static final ForgeConfigSpec.DoubleValue FULL_VOLUME_FRACTION;
     private static final ForgeConfigSpec.IntValue MIN_RANGE;
     private static final ForgeConfigSpec.BooleanValue SPATIALIZE_STEREO;
+    private static final ForgeConfigSpec.DoubleValue ENGINE_RANGE_MULTIPLIER;
 
     static {
         ForgeConfigSpec.Builder b = new ForgeConfigSpec.Builder();
@@ -34,6 +35,11 @@ public final class SoundDistanceSettings {
                         "Without this OpenAL plays them with no direction and no distance falloff at all,",
                         "so a far vehicle sounds as if it were next to you, louder in one ear.")
                 .define("spatializeStereo", true);
+        ENGINE_RANGE_MULTIPLIER = b
+                .comment("How far vehicle engines are heard, as a multiplier of the built-in ranges.",
+                        "Standing: light 48, truck 64, APC 96, tank 128, helicopter 256 blocks;",
+                        "moving: 1.5 times that, reached gradually over a few seconds.")
+                .defineInRange("engineRangeMultiplier", 1.0, 0.25, 4.0);
         SPEC = b.build();
     }
 
@@ -61,6 +67,14 @@ public final class SoundDistanceSettings {
             return MIN_RANGE.get();
         } catch (IllegalStateException notLoaded) {
             return 24;
+        }
+    }
+
+    public static float engineRangeMultiplier() {
+        try {
+            return ENGINE_RANGE_MULTIPLIER.get().floatValue();
+        } catch (IllegalStateException notLoaded) {
+            return 1.0F;
         }
     }
 

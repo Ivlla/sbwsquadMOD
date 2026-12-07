@@ -32,7 +32,7 @@ public class StrykerM2EngineSoundInstance extends AbstractTickableSoundInstance 
         if (isFirstPerson) {
             this.targetVolume = 1.0F;
         } else {
-            this.targetVolume = isIdle ? 2.5F : 5.0F;
+            this.targetVolume = Math.min(1.0F, isIdle ? 2.5F : 5.0F);
         }
 
         this.x = (float) vehicle.getX();
@@ -75,6 +75,12 @@ public class StrykerM2EngineSoundInstance extends AbstractTickableSoundInstance 
     @Override
     public int audibleRange() {
         return EngineAudibleRange.range(this.vehicle, this.isIdle);
+    }
+
+    /** Narrows the moving range to where the vehicle is heard now; grows smoothly as it sets off. */
+    @Override
+    public float rangeGain() {
+        return this.isFirstPerson ? 1.0F : EngineAudibleRange.idleGain(this.vehicle);
     }
 
     public void startFadeOut() {

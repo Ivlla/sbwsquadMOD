@@ -32,7 +32,7 @@ public class T64EngineSoundInstance extends AbstractTickableSoundInstance implem
         if (isFirstPerson) {
             this.targetVolume = 1.0F;
         } else {
-            this.targetVolume = isIdle ? 3.375F : 6.875F;
+            this.targetVolume = Math.min(1.0F, isIdle ? 3.375F : 6.875F);
         }
 
         this.x = (float) vehicle.getX();
@@ -75,6 +75,12 @@ public class T64EngineSoundInstance extends AbstractTickableSoundInstance implem
     @Override
     public int audibleRange() {
         return EngineAudibleRange.range(this.vehicle, this.isIdle);
+    }
+
+    /** Narrows the moving range to where the vehicle is heard now; grows smoothly as it sets off. */
+    @Override
+    public float rangeGain() {
+        return this.isFirstPerson ? 1.0F : EngineAudibleRange.idleGain(this.vehicle);
     }
 
     public void startFadeOut() {

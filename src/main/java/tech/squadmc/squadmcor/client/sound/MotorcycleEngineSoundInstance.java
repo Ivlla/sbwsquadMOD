@@ -32,7 +32,7 @@ public class MotorcycleEngineSoundInstance extends AbstractTickableSoundInstance
         if (isFirstPerson) {
             this.targetVolume = 0.8F;
         } else {
-            this.targetVolume = isIdle ? 0.625F : 1.25F;
+            this.targetVolume = Math.min(1.0F, isIdle ? 0.625F : 1.25F);
         }
 
         this.x = (float) vehicle.getX();
@@ -75,6 +75,12 @@ public class MotorcycleEngineSoundInstance extends AbstractTickableSoundInstance
     @Override
     public int audibleRange() {
         return EngineAudibleRange.range(this.vehicle, this.isIdle);
+    }
+
+    /** Narrows the moving range to where the vehicle is heard now; grows smoothly as it sets off. */
+    @Override
+    public float rangeGain() {
+        return this.isFirstPerson ? 1.0F : EngineAudibleRange.idleGain(this.vehicle);
     }
 
     public void startFadeOut() {

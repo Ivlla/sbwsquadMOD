@@ -22,12 +22,29 @@ import tech.squadmc.squadmcor.heli.entity.vehicle.engine.EngineControl;
  */
 public final class EngineAudibleRange {
 
-    private static final int LIGHT = 64;
-    private static final int TRUCK = 80;
-    private static final int APC = 128;
-    private static final int HEAVY = 256;
+    /** Idle ranges in blocks; a moving vehicle is heard MOVING_MULTIPLIER times further. */
+    private static final int LIGHT = 48;
+    private static final int TRUCK = 64;
+    private static final int APC = 96;
+    private static final int TANK = 128;
+    private static final int HELICOPTER = 256;
     private static final float MOVING_MULTIPLIER = 1.5F;
     private static final double MOVING_SPEED = 0.07;
+    /**
+     * How fast the range follows the vehicle's speed, per tick: it grows to the moving range over
+     * ~4 s after the vehicle sets off and shrinks back over ~6 s after it stops, so listeners at the
+     * edge hear the engine come and go gradually instead of switching on at once.
+     */
+    private static final float RANGE_RISE_PER_TICK = 1F / 80F;
+    private static final float RANGE_FALL_PER_TICK = 1F / 120F;
+
+    /** Smoothed 0 (standing) .. 1 (moving) per vehicle. Client thread only. */
+    private static final java.util.Map<VehicleEntity, Motion> MOTION = new java.util.WeakHashMap<>();
+
+    private static final class Motion {
+        float value;
+        int tick;
+    }
 
     private static final String[] LIGHT_IDS = {"humvee", "toyota", "uaz", "fenek", "gaz_tigr", "motuo", "motorboat", "rg_33"};
     private static final String[] TRUCK_IDS = {"fmtv", "kamaz", "m939", "man_hx", "ural", "grad"};
@@ -48,9 +65,13 @@ public final class EngineAudibleRange {
     }
 
     public static int idleRange(VehicleEntity vehicle) {
-        if (EngineControl.isHelicopter(vehicle)) return HEAVY;
+        return Math.max(1, Math.round(baseRange(vehicle) * SoundDistanceSettings.engineRangeMultiplier()));
+    }
+
+    private static int baseRange(VehicleEntity vehicle) {
+        if (EngineControl.isHelicopter(vehicle)) return HELICOPTER;
         String id = EntityType.getKey(vehicle.getType()).getPath();
-        if (matches(id, TANK_IDS)) return HEAVY;
+        if (matches(id, TANK_IDS)) return TANK;
         if (matches(id, LIGHT_IDS)) return LIGHT;
         if (matches(id, TRUCK_IDS)) return TRUCK;
         return APC;
@@ -60,8 +81,13 @@ public final class EngineAudibleRange {
         return Math.round(idleRange(vehicle) * MOVING_MULTIPLIER);
     }
 
+    /**
+     * OpenAL range of an engine loop. Idle and moving loops both play at the moving range; how far
+     * they are actually heard follows {@link #idleGain}, which grows smoothly with speed. (Giving the
+     * idle loop the idle range made the range jump the moment the vehicle set off.)
+     */
     public static int range(VehicleEntity vehicle, boolean idle) {
-        return idle ? idleRange(vehicle) : movingRange(vehicle);
+        return movingRange(vehicle);
     }
 
     private static boolean matches(String id, String[] prefixes) {
@@ -72,19 +98,43 @@ public final class EngineAudibleRange {
     }
 
     /**
-     * For one long-lived sound that plays at the moving range: gain that narrows it to the idle
-     * range while the vehicle stands still, following the same falloff curve the sound engine uses.
+     * For an engine sound that plays at the moving range: gain that narrows it to the range the
+     * vehicle is heard at right now, between the idle and moving range, following the same falloff
+     * curve the sound engine uses. The range moves smoothly (see {@link #motion}).
      */
     public static float idleGain(VehicleEntity vehicle) {
         Minecraft mc = Minecraft.getInstance();
         if (mc.player == null) return 1F;
-        float moving = (float) Mth.clamp(vehicle.getDeltaMovement().length() / MOVING_SPEED, 0.0, 1.0);
+        float moving = motion(vehicle);
         if (moving >= 1F) return 1F;
+        int movingRange = movingRange(vehicle);
+        float range = Mth.lerp(moving, idleRange(vehicle), movingRange);
         float distance = (float) mc.gameRenderer.getMainCamera().getPosition().distanceTo(vehicle.position());
-        float atMoving = DistanceCurve.gain(distance, movingRange(vehicle));
+        float atMoving = DistanceCurve.gain(distance, movingRange);
         if (atMoving <= 0F) return 1F;
-        float atIdle = DistanceCurve.gain(distance, idleRange(vehicle));
-        return Mth.lerp(moving, atIdle / atMoving, 1F);
+        return Mth.clamp(DistanceCurve.gain(distance, range) / atMoving, 0F, 1F);
+    }
+
+    /** Smoothed 0..1: how much the vehicle counts as moving. Updated once per vehicle tick. */
+    public static float motion(VehicleEntity vehicle) {
+        float target = (float) Mth.clamp(vehicle.getDeltaMovement().length() / MOVING_SPEED, 0.0, 1.0);
+        Motion m = MOTION.get(vehicle);
+        if (m == null) {
+            m = new Motion();
+            m.value = target;
+            m.tick = vehicle.tickCount;
+            MOTION.put(vehicle, m);
+            return m.value;
+        }
+        int ticks = vehicle.tickCount - m.tick;
+        if (ticks > 0) {
+            m.tick = vehicle.tickCount;
+            float step = (target > m.value ? RANGE_RISE_PER_TICK : RANGE_FALL_PER_TICK) * Math.min(ticks, 200);
+            m.value = target > m.value ? Math.min(target, m.value + step) : Math.max(target, m.value - step);
+        } else if (ticks < 0) {
+            m.tick = vehicle.tickCount;
+        }
+        return m.value;
     }
 
     /** Same sound file and settings, heard over {@code range} blocks. */
