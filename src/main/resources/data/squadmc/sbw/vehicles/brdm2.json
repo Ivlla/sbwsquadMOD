@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:brdm2",
-  "MaxHealth": 350,
+  "MaxHealth": 695,
   "MaxEnergy": 5500000,
   "OBB": [
     {
@@ -242,7 +242,7 @@
       "BypassesArmor": 0.2,
       "Magazine": 50,
       "EmptyReloadTime": 230,
-      "Damage": 38,
+      "Damage": 44,
       "ExplosionDamage": 0,
       "ExplosionRadius": 0,
       "RecoilTime": 29,

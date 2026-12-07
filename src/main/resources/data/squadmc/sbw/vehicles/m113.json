@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:m113",
-  "MaxHealth": 350,
+  "MaxHealth": 1025,
   "MaxEnergy": 5000000,
   "OBB": [
     {

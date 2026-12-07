@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:bmp2m",
-  "MaxHealth": 650,
+  "MaxHealth": 825,
   "MaxEnergy": 46200000,
   "TurretPos": [
     -0.002645,
@@ -371,7 +371,7 @@
       "Projectile": "superbwarfare:wire_guide_missile",
       "Magazine": 4,
       "EmptyReloadTime": 250,
-      "Damage": 560,
+      "Damage": 1000,
       "ExplosionDamage": 70,
       "ExplosionRadius": 7,
       "Velocity": 3.5,
@@ -508,7 +508,7 @@
             "BypassesArmor": 0.4,
             "ShellType": "AP",
             "Velocity": 20,
-            "Damage": 48,
+            "Damage": 60,
             "ExplosionDamage": 0,
             "ExplosionRadius": 0,
             "Name": "weapon.squadmc.30mm_ap"

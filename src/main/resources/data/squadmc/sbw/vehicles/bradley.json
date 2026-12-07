@@ -1,7 +1,7 @@
 {
   "ID": "squadmc:bradley",
   "Type": "APC",
-  "MaxHealth": 1000,
+  "MaxHealth": 1175,
   "MaxEnergy": 5000000,
   "Mass": 30.5,
   "UpStep": 2.25,
@@ -303,7 +303,7 @@
       "DefaultZoom": 3,
       "RPM": 200,
       "Velocity": 24,
-      "Damage": 85,
+      "Damage": 80,
       "ExplosionDamage": 0,
       "ExplosionRadius": 0,
       "HeatPerShoot": 8,

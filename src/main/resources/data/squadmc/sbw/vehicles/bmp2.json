@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:bmp2",
-  "MaxHealth": 625,
+  "MaxHealth": 825,
   "MaxEnergy": 5000000,
   "TurretPos": [
     -0.003112,
@@ -239,7 +239,7 @@
       "Projectile": "squadmc:konkurs_dummy",
       "Magazine": 1,
       "EmptyReloadTime": 250,
-      "Damage": 900,
+      "Damage": 1000,
       "ExplosionDamage": 150,
       "ExplosionRadius": 5,
       "Velocity": 3.5,
@@ -309,7 +309,7 @@
             "BypassesArmor": 0.4,
             "ShellType": "AP",
             "Velocity": 20,
-            "Damage": 48,
+            "Damage": 60,
             "ExplosionDamage": 0,
             "ExplosionRadius": 0,
             "Name": "weapon.squadmc.30mm_ap"

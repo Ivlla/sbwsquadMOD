@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:bmp2md",
-  "MaxHealth": 700,
+  "MaxHealth": 735,
   "MaxEnergy": 46200000,
   "TurretPos": [
     -0.002645,
@@ -318,7 +318,7 @@
             "BypassesArmor": 0.4,
             "ShellType": "AP",
             "Velocity": 20,
-            "Damage": 48,
+            "Damage": 60,
             "ExplosionDamage": 0,
             "ExplosionRadius": 0,
             "Name": "weapon.squadmc.30mm_ap"

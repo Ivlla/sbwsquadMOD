@@ -1,7 +1,7 @@
 {
   "ID": "squadmc:marder1a3",
   "HasDecoy": true,
-  "MaxHealth": 194,
+  "MaxHealth": 975,
   "MaxEnergy": 65200000,
   "TurretPos": [
     0,
@@ -364,7 +364,7 @@
       "DefaultZoom": 3,
       "RPM": 800,
       "Velocity": 20,
-      "Damage": 18,
+      "Damage": 20,
       "ExplosionDamage": 0,
       "ExplosionRadius": 0,
       "HeatPerShoot": 4.02,

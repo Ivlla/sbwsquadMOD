@@ -1,7 +1,7 @@
 {
   "ID": "squadmc:sprut",
   "Type": "Tank",
-  "MaxHealth": 700,
+  "MaxHealth": 975,
   "MaxEnergy": 20000000,
   "Mass": 18,
   "UpStep": 2.25,
@@ -294,7 +294,7 @@
       "EmptyReloadTime": 120,
       "DefaultZoom": 3,
       "Velocity": 30,
-      "Damage": 760,
+      "Damage": 780,
       "ExplosionDamage": 80,
       "ExplosionRadius": 4,
       "Spread": 0.02,

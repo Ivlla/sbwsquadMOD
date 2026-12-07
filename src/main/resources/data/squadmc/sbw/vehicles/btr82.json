@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:btr82",
-  "MaxHealth": 500,
+  "MaxHealth": 805,
   "MaxEnergy": 5000000,
   "Mass": 13.6,
   "UpStep": 1.5,
@@ -361,7 +361,7 @@
       "Velocity": 20,
       "ShellType": "AP",
       "ApDurability": 100,
-      "Damage": 58,
+      "Damage": 60,
       "ExplosionDamage": 0,
       "ExplosionRadius": 0,
       "HeatPerShoot": 5,

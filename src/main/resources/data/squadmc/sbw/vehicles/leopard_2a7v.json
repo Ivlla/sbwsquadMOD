@@ -1,7 +1,7 @@
 {
   "ID": "squadmc:leopard_2a7v",
   "Type": "Tank",
-  "MaxHealth": 1550,
+  "MaxHealth": 1395,
   "MaxEnergy": 20000000,
   "Mass": 70,
   "UpStep": 2.25,
@@ -273,7 +273,7 @@
       "EmptyReloadTime": 120,
       "DefaultZoom": 3,
       "Velocity": 30,
-      "Damage": 830,
+      "Damage": 780,
       "ExplosionDamage": 80,
       "ExplosionRadius": 4,
       "Spread": 0.02,

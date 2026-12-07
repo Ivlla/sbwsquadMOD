@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:lav25",
-  "MaxHealth": 700,
+  "MaxHealth": 885,
   "MaxEnergy": 5500000,
   "Mass": 13.6,
   "UpStep": 1.5,
@@ -331,7 +331,7 @@
       "ApDurability": 100,
       "RPM": 200,
       "Velocity": 28,
-      "Damage": 75,
+      "Damage": 80,
       "ExplosionDamage": 0,
       "ExplosionRadius": 0,
       "RecoilTime": 31,

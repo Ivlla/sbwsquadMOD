@@ -1,7 +1,7 @@
 {
   "ID": "squadmc:t80",
   "Type": "Tank",
-  "MaxHealth": 1500,
+  "MaxHealth": 1540,
   "MaxEnergy": 5000000,
   "Mass": 60,
   "UpStep": 2.2,
@@ -335,7 +335,7 @@
       "EmptyReloadTime": 160,
       "DefaultZoom": 3,
       "Velocity": 30,
-      "Damage": 800,
+      "Damage": 780,
       "ExplosionDamage": 80,
       "ExplosionRadius": 4,
       "Spread": 0.02,

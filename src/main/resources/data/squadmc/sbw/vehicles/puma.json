@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:puma",
-  "MaxHealth": 1100,
+  "MaxHealth": 975,
   "MaxEnergy": 5250000,
   "Mass": 13.6,
   "UpStep": 1.5,
@@ -264,7 +264,7 @@
       "DefaultZoom": 3,
       "RPM": 330,
       "Velocity": 20,
-      "Damage": 70,
+      "Damage": 80,
       "ExplosionDamage": 0,
       "ExplosionRadius": 0,
       "HeatPerShoot": 8,

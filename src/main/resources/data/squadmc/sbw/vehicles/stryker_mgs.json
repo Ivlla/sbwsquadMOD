@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:stryker_mgs",
-  "MaxHealth": 650,
+  "MaxHealth": 915,
   "MaxEnergy": 5000000,
   "TurretPos": [0.014944, 1.974566, -0.719551],
   "TurretTurnSpeed": [1.25, 1.25],

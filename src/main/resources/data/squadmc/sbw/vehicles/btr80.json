@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:btr80",
-  "MaxHealth": 500,
+  "MaxHealth": 855,
   "MaxEnergy": 5000000,
   "Mass": 13.6,
   "UpStep": 1.5,
@@ -367,7 +367,7 @@
       "BypassesArmor": 0.2,
       "Magazine": 50,
       "EmptyReloadTime": 230,
-      "Damage": 38,
+      "Damage": 44,
       "ExplosionDamage": 0,
       "ExplosionRadius": 0,
       "RecoilTime": 29,
