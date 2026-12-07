@@ -87,18 +87,6 @@
       ]
      },
      {
-      "sound": "squadmc:squad.weapons.pkt.echo_close",
-      "gain": 1.0,
-      "fade": [
-       0.0,
-       0.0,
-       81.92,
-       153.6
-      ],
-      "spatial": false,
-      "falloff": 204.8
-     },
-     {
       "sound": "squadmc:squad.weapons.pkt.3p_mid_tail",
       "gain": 1.4,
       "fade": [
@@ -107,18 +95,6 @@
        420,
        620
       ]
-     },
-     {
-      "sound": "squadmc:squad.weapons.pkt.echo_mid",
-      "gain": 0.7,
-      "fade": [
-       30.72,
-       51.2,
-       420,
-       620
-      ],
-      "spatial": false,
-      "falloff": 1024.0
      },
      {
       "sound": "squadmc:squad.weapons.pkt.3p_far_tail",
