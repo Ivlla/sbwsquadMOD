@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.HumveeEntity;
 import tech.squadmc.squadmcor.init.ModSounds;
 
-public class HumveeEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source {
+public class HumveeEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source, EngineLoopManager.Loop {
     private final HumveeEntity vehicle;
     private final boolean isFirstPerson;
     private final boolean isIdle;

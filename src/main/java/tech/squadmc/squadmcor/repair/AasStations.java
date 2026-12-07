@@ -18,6 +18,7 @@ import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.registries.ForgeRegistries;
 import tech.squadmc.squadmcor.squadmc;
+import tech.squadmc.squadmcor.world.VehicleTracker;
 
 /**
  * Полный ремонт у станций AAS. AAS остаётся необязательным: блоки распознаются по ID, код мода не
@@ -48,8 +49,8 @@ public final class AasStations {
         if (event.phase != TickEvent.Phase.END || !(event.level instanceof ServerLevel level)) return;
         if (level.getGameTime() % 20 != 0 || !ModList.get().isLoaded("aas")) return;
 
-        for (Entity entity : level.getAllEntities()) {
-            if (!(entity instanceof VehicleEntity vehicle) || vehicle.isWreck()) continue;
+        for (VehicleEntity vehicle : VehicleTracker.vehicles(level)) {
+            if (vehicle.isWreck()) continue;
             if (VehicleRepair.isFullyRepaired(vehicle) || !nearServiceBlock(level, vehicle)) continue;
             VehicleRepair.repairAll(vehicle, REPAIR_PER_SECOND);
             if (vehicle.getFirstPassenger() instanceof Player driver) {

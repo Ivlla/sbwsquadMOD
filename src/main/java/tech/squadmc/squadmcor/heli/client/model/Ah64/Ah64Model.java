@@ -9,14 +9,17 @@ import tech.squadmc.squadmcor.heli.entity.vehicle.Ah64.Ah64Entity;
 import tech.squadmc.squadmcor.squadmc;
 
 public class Ah64Model extends FCPVehicleModel<Ah64Entity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/ah_64.geo.json");
+    private static final ResourceLocation TEXTURE = new ResourceLocation(squadmc.MODID, "textures/entity/ah_64.png");
+
     @Override
     public ResourceLocation getModelResource(Ah64Entity entity) {
-        return new ResourceLocation(squadmc.MODID, "geo/ah_64.geo.json");
+        return MODEL;
     }
 
     @Override
     public ResourceLocation getTextureResource(Ah64Entity entity) {
-        return new ResourceLocation(squadmc.MODID, "textures/entity/ah_64.png");
+        return TEXTURE;
     }
 
     @Override

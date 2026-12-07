@@ -72,10 +72,7 @@ public class Bmp2mReticleOverlay {
     }
 
     private static void drawRange(GuiGraphics graphics, Minecraft mc, Player player, int width, int height) {
-        var eye = player.getEyePosition();
-        var hit = player.level().clip(new ClipContext(eye, eye.add(player.getLookAngle().scale(512.0)),
-                ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, player));
-        double distance = eye.distanceTo(hit.getLocation());
+        double distance = HudRangefinder.distance(player, 512.0);
         String text = distance > 500 ? "LGR: >500m" : String.format("LGR: %.0fm", distance);
         graphics.drawCenteredString(mc.font, text, width / 2, height / 2 + 50, 0x66FF00);
     }

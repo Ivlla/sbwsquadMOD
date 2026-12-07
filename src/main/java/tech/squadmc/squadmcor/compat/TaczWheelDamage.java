@@ -24,6 +24,7 @@ import tech.squadmc.squadmcor.squadmc;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Iterator;
+import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
@@ -83,16 +84,19 @@ public final class TaczWheelDamage {
             // Avoid tracing across large regions for glitched projectile speeds.
             Vec3 delta = motion.length() > MAX_TRACE ? motion.normalize().scale(MAX_TRACE) : motion;
             Vec3 start = bullet.position();
-            Vec3 end = start.add(delta);
-            // Never damage wheels beyond the first solid obstruction.
-            end = level.clip(new ClipContext(start, end, ClipContext.Block.COLLIDER,
-                    ClipContext.Fluid.NONE, bullet)).getLocation();
             AABB swept = bullet.getBoundingBox().expandTowards(delta).inflate(1.5D);
+            Set<Integer> hit = tracked.getValue();
+            // Cheap check first: almost every bullet, almost every tick, has no vehicle on its path.
+            List<VehicleEntity> vehicles = level.getEntitiesOfClass(VehicleEntity.class, swept,
+                    vehicle -> !vehicle.isWreck() && vehicle.getType().is(VULNERABLE_WHEELS)
+                            && WheelLoss.applies(vehicle) && !hit.contains(vehicle.getId()));
+            if (vehicles.isEmpty()) continue;
+            // Never damage wheels beyond the first solid obstruction.
+            Vec3 end = level.clip(new ClipContext(start, start.add(delta), ClipContext.Block.COLLIDER,
+                    ClipContext.Fluid.NONE, bullet)).getLocation();
             Vector3d from = new Vector3d(start.x, start.y, start.z);
             Vector3d to = new Vector3d(end.x, end.y, end.z);
-            for (VehicleEntity vehicle : level.getEntitiesOfClass(VehicleEntity.class, swept)) {
-                if (vehicle.isWreck() || !vehicle.getType().is(VULNERABLE_WHEELS) || !WheelLoss.applies(vehicle)
-                        || tracked.getValue().contains(vehicle.getId())) continue;
+            for (VehicleEntity vehicle : vehicles) {
                 OBB.Part side = null;
                 double nearest = Double.POSITIVE_INFINITY;
                 for (OBB obb : vehicle.getOBBs()) {
@@ -106,7 +110,7 @@ public final class TaczWheelDamage {
                     }
                 }
                 if (side == null) continue;
-                tracked.getValue().add(vehicle.getId());
+                hit.add(vehicle.getId());
                 if (side == OBB.Part.WHEEL_LEFT && vehicle.getLeftWheelMaxHealth() > 0F) {
                     vehicle.setLeftWheelHealth(Math.max(0F, vehicle.getLeftWheelHealth() - BULLET_WHEEL_DAMAGE));
                 } else if (side == OBB.Part.WHEEL_RIGHT && vehicle.getRightWheelMaxHealth() > 0F) {

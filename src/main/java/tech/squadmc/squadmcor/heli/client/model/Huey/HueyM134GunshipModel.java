@@ -12,10 +12,12 @@ import org.jetbrains.annotations.Nullable;
 // same bone hierarchy/names/pivots for the rotor, gun, and tube-cluster bones, differing only in
 // rocket-pod geometry (wired purely via the vehicle JSON's pilot-seat Rocket weapon).
 public class HueyM134GunshipModel extends VehicleModel<HueyM134GunshipEntity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/huey_m134_gunship.geo.json");
+
 
     @Override
     public ResourceLocation getModelResource(HueyM134GunshipEntity animatable) {
-        return new ResourceLocation(squadmc.MODID, "geo/huey_m134_gunship.geo.json");
+        return MODEL;
     }
 
     @Override

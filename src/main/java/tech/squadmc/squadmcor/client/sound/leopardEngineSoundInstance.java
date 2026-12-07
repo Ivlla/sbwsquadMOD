@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.leopardEntity;
 import tech.squadmc.squadmcor.init.ModSounds;
 
-public class leopardEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source {
+public class leopardEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source, EngineLoopManager.Loop {
     private final leopardEntity vehicle;
     private final boolean isFirstPerson;
     private final boolean isIdle;

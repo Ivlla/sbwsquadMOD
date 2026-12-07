@@ -9,14 +9,17 @@ import tech.squadmc.squadmcor.heli.entity.vehicle.Nh90.Nh90Entity;
 import tech.squadmc.squadmcor.squadmc;
 
 public class Nh90Model extends FCPVehicleModel<Nh90Entity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/nh90.geo.json");
+    private static final ResourceLocation TEXTURE = new ResourceLocation(squadmc.MODID, "textures/entity/nh90_default.png");
+
     @Override
     public ResourceLocation getModelResource(Nh90Entity entity) {
-        return new ResourceLocation(squadmc.MODID, "geo/nh90.geo.json");
+        return MODEL;
     }
 
     @Override
     public ResourceLocation getTextureResource(Nh90Entity entity) {
-        return new ResourceLocation(squadmc.MODID, "textures/entity/nh90_default.png");
+        return TEXTURE;
     }
 
     @Override

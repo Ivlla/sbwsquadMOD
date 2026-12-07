@@ -1,5 +1,6 @@
 package tech.squadmc.squadmcor.client.thermal;
 
+import tech.squadmc.squadmcor.world.VehicleTracker;
 import com.atsuishio.superbwarfare.entity.vehicle.base.VehicleEntity;
 import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.client.KeyMapping;
@@ -133,9 +134,7 @@ public final class ThermalVision {
                 return;
             }
             if (!mc.isPaused()) {
-                for (Entity entity : mc.level.entitiesForRendering()) {
-                    if (entity instanceof VehicleEntity vehicle) updateHeat(vehicle);
-                }
+                for (VehicleEntity vehicle : VehicleTracker.vehicles(mc.level)) updateHeat(vehicle);
             }
 
             ThermalSight available = sightFor(mc.player);

@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.PumaEntity;
 import tech.squadmc.squadmcor.init.ModSounds;
 
-public class PumaEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source {
+public class PumaEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source, EngineLoopManager.Loop {
     private final PumaEntity vehicle;
     private final boolean isFirstPerson;
     private final boolean isIdle;

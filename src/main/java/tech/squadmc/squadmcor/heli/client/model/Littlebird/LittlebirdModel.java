@@ -12,10 +12,12 @@ import software.bernie.geckolib.cache.object.GeoBone;
 import software.bernie.geckolib.core.animation.AnimationState;
 
 public class LittlebirdModel extends VehicleModel<LittlebirdEntity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/littlebird.geo.json");
+
 
     @Override
     public ResourceLocation getModelResource(LittlebirdEntity animatable) {
-        return new ResourceLocation(squadmc.MODID, "geo/littlebird.geo.json");
+        return MODEL;
     }
 
     @Override

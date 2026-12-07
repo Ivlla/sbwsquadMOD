@@ -1,5 +1,7 @@
 package tech.squadmc.squadmcor.heli;
 
+import tech.squadmc.squadmcor.world.VehicleTracker;
+import com.atsuishio.superbwarfare.entity.vehicle.base.VehicleEntity;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.ParticleStatus;
 import net.minecraft.client.multiplayer.ClientLevel;
@@ -79,8 +81,8 @@ public final class HeliClientFx {
         Minecraft mc = Minecraft.getInstance();
         if (mc.level == null || mc.player == null || mc.isPaused()) return;
 
-        for (Entity entity : mc.level.entitiesForRendering()) {
-            if (entity instanceof HeliVehicleBase heli && EngineControl.isHelicopter(heli) && heli.distanceToSqr(mc.player) < DOWNWASH_RANGE * DOWNWASH_RANGE) {
+        for (VehicleEntity vehicle : VehicleTracker.vehicles(mc.level)) {
+            if (vehicle instanceof HeliVehicleBase heli && EngineControl.isHelicopter(heli) && heli.distanceToSqr(mc.player) < DOWNWASH_RANGE * DOWNWASH_RANGE) {
                 downwash(mc, mc.level, heli);
             }
         }

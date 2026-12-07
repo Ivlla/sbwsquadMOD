@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.UralGradEntity;
 import tech.squadmc.squadmcor.init.ModSounds;
 
-public class UralGradEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source {
+public class UralGradEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source, EngineLoopManager.Loop {
     private final UralGradEntity vehicle;
     private final boolean isFirstPerson;
     private final boolean isIdle;

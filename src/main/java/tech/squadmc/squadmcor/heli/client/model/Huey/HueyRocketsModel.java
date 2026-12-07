@@ -10,10 +10,12 @@ import net.minecraft.util.Mth;
 import org.jetbrains.annotations.Nullable;
 
 public class HueyRocketsModel extends VehicleModel<HueyRocketsEntity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/huey_rockets.geo.json");
+
 
     @Override
     public ResourceLocation getModelResource(HueyRocketsEntity animatable) {
-        return new ResourceLocation(squadmc.MODID, "geo/huey_rockets.geo.json");
+        return MODEL;
     }
 
     @Override

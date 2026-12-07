@@ -12,10 +12,12 @@ import software.bernie.geckolib.cache.object.GeoBone;
 import software.bernie.geckolib.core.animation.AnimationState;
 
 public class KamazModel extends FCPVehicleModel<KamazEntity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/kamaz.geo.json");
+
 
     @Override
     public ResourceLocation getModelResource(KamazEntity animatable) {
-        return new ResourceLocation(squadmc.MODID, "geo/kamaz.geo.json");
+        return MODEL;
     }
 
     @Override

@@ -8,9 +8,11 @@ import tech.squadmc.squadmcor.heli.entity.vehicle.M113.M113Entity;
 import tech.squadmc.squadmcor.squadmc;
 
 public class M113Model extends FCPVehicleModel<M113Entity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/m113.geo.json");
+
     @Override
     public ResourceLocation getModelResource(M113Entity entity) {
-        return new ResourceLocation(squadmc.MODID, "geo/m113.geo.json");
+        return MODEL;
     }
 
     @Override

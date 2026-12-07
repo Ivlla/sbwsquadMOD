@@ -14,6 +14,8 @@ import tech.squadmc.squadmcor.client.model.MalyutkaModel;
 import tech.squadmc.squadmcor.entity.projectile.MalyutkaEntity;
 
 public class MalyutkaRenderer extends GeoEntityRenderer<MalyutkaEntity> {
+    private static final ResourceLocation TEXTURE = new ResourceLocation("squadmc", "textures/entity/malyutka.png");
+
 
     public MalyutkaRenderer(EntityRendererProvider.Context renderManager) {
         super(renderManager, new MalyutkaModel());
@@ -27,7 +29,7 @@ public class MalyutkaRenderer extends GeoEntityRenderer<MalyutkaEntity> {
 
     @Override
     public ResourceLocation getTextureLocation(MalyutkaEntity entity) {
-        return new ResourceLocation("squadmc", "textures/entity/malyutka.png");
+        return TEXTURE;
     }
 
     @Override

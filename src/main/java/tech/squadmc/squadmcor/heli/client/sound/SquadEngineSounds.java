@@ -1,6 +1,7 @@
 // Based on Frontline Combat Pack by Commissar_Mado (see FCP_LICENSE.txt). Modified for SquadMC.
 package tech.squadmc.squadmcor.heli.client.sound;
 
+import tech.squadmc.squadmcor.world.VehicleTracker;
 import tech.squadmc.squadmcor.client.sound.EngineAudibleRange;
 
 import com.atsuishio.superbwarfare.data.vehicle.subdata.EngineInfo;
@@ -62,8 +63,8 @@ public final class SquadEngineSounds {
         }
         if (mc.level == null || mc.player == null) return;
 
-        for (Entity entity : mc.level.entitiesForRendering()) {
-            if (!(entity instanceof VehicleEntity vehicle) || ACTIVE.containsKey(vehicle.getId())) continue;
+        for (VehicleEntity vehicle : VehicleTracker.vehicles(mc.level)) {
+            if (ACTIVE.containsKey(vehicle.getId())) continue;
             SquadEngineProfile profile = SquadEngineProfiles.get(EngineControl.id(vehicle));
             if (profile == null) continue;
             double range = EngineAudibleRange.movingRange(vehicle);
