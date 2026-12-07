@@ -42,10 +42,6 @@
       {
         "name": "squadmc:btr82sounds/1p/btr82_fire10",
         "stream": false
-      },
-      {
-        "name": "squadmc:btr82sounds/1p/btr82_fire11",
-        "stream": false
       }
     ]
   },
@@ -649,7 +645,7 @@
     "category": "player",
     "sounds": [
       {
-        "name": "squadmc:bradleysounds/1pbradley_25mm_initial_semi_1p_01",
+        "name": "squadmc:bradleysounds/1p/bradley_25mm_initial_semi_1p_01",
         "stream": false
       },
       {
@@ -781,7 +777,7 @@
     "category": "neutral",
     "sounds": [
       {
-        "name": "squadmc:bmp2sounds/kornet_3p/prefire_kornet_1p",
+        "name": "squadmc:bmp2sounds/kornet_1p/prefire_kornet_1p",
         "stream": false
       }
     ]
@@ -940,10 +936,6 @@
       },
       {
         "name": "squadmc:bmd4sounds/cannon/3p_veryfar/120mm_fire_far_initial_04",
-        "stream": false
-      },
-      {
-        "name": "squadmc:bmd4sounds/cannon/3p_veryfar/120mm_fire_far_initial_05",
         "stream": false
       }
     ]
@@ -1438,23 +1430,23 @@
     "category": "neutral",
     "sounds": [
       {
-        "name": "squadmc:strykermortarsounds/mortar/3p_far_very/mortar_120mm_fire_far_01",
+        "name": "squadmc:strykermortarsounds/mortar/3p_far/mortar_120mm_fire_far_01",
         "stream": false
       },
       {
-        "name": "squadmc:strykermortarsounds/mortar/3p_far_very/mortar_120mm_fire_far_02",
+        "name": "squadmc:strykermortarsounds/mortar/3p_far/mortar_120mm_fire_far_02",
         "stream": false
       },
       {
-        "name": "squadmc:strykermortarsounds/mortar/3p_far_very/mortar_120mm_fire_far_03",
+        "name": "squadmc:strykermortarsounds/mortar/3p_far/mortar_120mm_fire_far_03",
         "stream": false
       },
       {
-        "name": "squadmc:strykermortarsounds/mortar/3p_far_very/mortar_120mm_fire_far_04",
+        "name": "squadmc:strykermortarsounds/mortar/3p_far/mortar_120mm_fire_far_04",
         "stream": false
       },
       {
-        "name": "squadmc:strykermortarsounds/mortar/3p_far_very/mortar_120mm_fire_far_05",
+        "name": "squadmc:strykermortarsounds/mortar/3p_far/mortar_120mm_fire_far_05",
         "stream": false
       }
     ]
@@ -4629,6 +4621,546 @@
       {
         "name": "squadmc:vehicle_burn",
         "stream": true
+      }
+    ]
+  },
+  "squad.weapons.kpvt.1p_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/kpvt/1p_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.kpvt.1p_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/kpvt/1p_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/kpvt/1p_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/kpvt/1p_tail_03",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.kpvt.3p_close_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/kpvt/3p_close_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.kpvt.3p_close_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/kpvt/3p_close_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/kpvt/3p_close_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/kpvt/3p_close_tail_03",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.kpvt.3p_mid_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/kpvt/3p_mid_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.kpvt.3p_mid_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/kpvt/3p_mid_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/kpvt/3p_mid_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/kpvt/3p_mid_tail_03",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.kpvt.3p_far_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/kpvt/3p_far_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.kpvt.3p_far_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/kpvt/3p_far_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/kpvt/3p_far_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/kpvt/3p_far_tail_03",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.ru30.1p_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/ru30/1p_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.ru30.1p_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/ru30/1p_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/1p_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/1p_tail_03",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.ru30.3p_close_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_close_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.ru30.3p_close_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_close_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_close_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_close_tail_03",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.ru30.3p_mid_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_mid_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.ru30.3p_mid_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_mid_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_mid_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_mid_tail_03",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.ru30.3p_far_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_far_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.ru30.3p_far_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_far_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_far_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_far_tail_03",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.ru30.1p_shot": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/ru30/1p_shot_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/1p_shot_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/1p_shot_03",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/1p_shot_04",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/1p_shot_05",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.ru30.3p_close_shot": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_close_shot_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_close_shot_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_close_shot_03",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_close_shot_04",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_close_shot_05",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.ru30.3p_mid_shot": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_mid_shot_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_mid_shot_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_mid_shot_03",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_mid_shot_04",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_mid_shot_05",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.ru30.3p_far_shot": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_far_shot_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_far_shot_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_far_shot_03",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_far_shot_04",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/ru30/3p_far_shot_05",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.mk20.1p_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/mk20/1p_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.mk20.1p_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/mk20/1p_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk20/1p_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk20/1p_tail_03",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.mk20.3p_close_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/mk20/3p_close_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.mk20.3p_close_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/mk20/3p_close_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk20/3p_close_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk20/3p_close_tail_03",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.mk20.3p_mid_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/mk20/3p_mid_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.mk20.3p_mid_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/mk20/3p_mid_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk20/3p_mid_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk20/3p_mid_tail_03",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.mk20.3p_far_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/mk20/3p_far_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.mk20.3p_far_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/mk20/3p_far_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk20/3p_far_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk20/3p_far_tail_03",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.west25.3p_far_shot": {
+    "sounds": [
+      {
+        "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_03",
+        "stream": false
+      },
+      {
+        "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_04",
+        "stream": false
+      },
+      {
+        "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_05",
+        "stream": false
+      },
+      {
+        "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_06",
+        "stream": false
+      },
+      {
+        "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_07",
+        "stream": false
+      },
+      {
+        "name": "squadmc:bradleysounds/3p_veryfar/bradley_25mm_far_08",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.mk19.1p_shot": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/mk19/1p_shot_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/1p_shot_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/1p_shot_03",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/1p_shot_04",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/1p_shot_05",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.mk19.3p_close_shot": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_close_shot_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_close_shot_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_close_shot_03",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_close_shot_04",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_close_shot_05",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.mk19.3p_mid_shot": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_mid_shot_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_mid_shot_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_mid_shot_03",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_mid_shot_04",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_mid_shot_05",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.mk19.3p_far_shot": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_far_shot_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_far_shot_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_far_shot_03",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_far_shot_04",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/mk19/3p_far_shot_05",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.pkt.3p_far_loop": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/pkt/3p_far_loop",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.pkt.3p_far_tail": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/pkt/3p_far_tail_01",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/pkt/3p_far_tail_02",
+        "stream": false
+      },
+      {
+        "name": "squadmc:squad/weapons/pkt/3p_far_tail_03",
+        "stream": false
       }
     ]
   }

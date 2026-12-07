@@ -233,11 +233,11 @@
       },
       "Name": "weapon.squadmc.m2a1_browning",
       "SoundInfo": {
-        "Fire1P": "superbwarfare:coax_fire_1p",
-        "Fire3P": "superbwarfare:m_60_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "VehicleReload": "squadmc:m2_reload"
       },
-      "SoundRadius": 16
+      "SoundRadius": 64
     }
   },
   "EngineType": "Wheel",

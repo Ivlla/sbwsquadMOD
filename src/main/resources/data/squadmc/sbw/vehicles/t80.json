@@ -227,9 +227,9 @@
       "ShootAnimationTime": 1,
       "SoundRadius": 160,
       "SoundInfo": {
-        "Fire1P": "squadmc:pkt_coax",
-        "Fire3P": "superbwarfare:m_2_hb_fire_3p",
-        "Fire3PFar": "superbwarfare:m_2_hb_far",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
+        "Fire3PFar": "squadmc:squad.silent",
         "Fire3PVeryFar": "superbwarfare:m_2_hb_veryfar"
       },
       "ShootPos": {
@@ -388,10 +388,10 @@
       "HeatPerShoot": 5,
       "NaturalCooldown": 1,
       "ShootAnimationTime": 1,
-      "SoundRadius": 4,
+      "SoundRadius": 48,
       "SoundInfo": {
-        "Fire1P": "squadmc:pkt_coax",
-        "Fire3P": "superbwarfare:m_60_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "superbwarfare:into_cannon"
       },
       "ShootPos": {

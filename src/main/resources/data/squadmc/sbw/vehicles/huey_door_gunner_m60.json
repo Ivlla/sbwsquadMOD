@@ -371,11 +371,11 @@
       "Crosshair": "@Empty",
       "Name": "weapon.squadmc.m60",
       "SoundInfo": {
-        "Fire1P": "superbwarfare:m_2_hb_fire_1p",
-        "Fire3P": "superbwarfare:m_2_hb_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "superbwarfare:into_cannon"
       },
-      "SoundRadius": 4
+      "SoundRadius": 48
     }
   },
   "EngineType": "Helicopter",

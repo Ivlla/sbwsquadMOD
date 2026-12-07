@@ -316,9 +316,9 @@
       "Crosshair": "@Empty",
       "Name": "weapon.squadmc.25mm_bushmaster",
       "SoundInfo": {
-        "Fire1P": "squadmc:bradley_cannon_fire_1p",
-        "Fire3P": "squadmc:bradley_cannon_fire_3p",
-        "Fire3PFar": "squadmc:bradley_cannon_fire_3p_far",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
+        "Fire3PFar": "squadmc:squad.silent",
         "Fire3PVeryFar": "squadmc:bradley_cannon_fire_3p_far_very",
         "Change": "superbwarfare:into_cannon"
       },
@@ -386,11 +386,11 @@
       "Crosshair": "@Empty",
       "Name": "weapon.superbwarfare.7_62mm_coax",
       "SoundInfo": {
-        "Fire1P": "squadmc:pkt_coax",
-        "Fire3P": "superbwarfare:m_60_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "superbwarfare:into_cannon"
       },
-      "SoundRadius": 4
+      "SoundRadius": 48
     },
     "SmokeGrenades": {
       "Icon": "squadmc:textures/overlay/vehicle/weapon/icons/smoke_bombs.png",

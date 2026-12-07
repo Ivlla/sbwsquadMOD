@@ -56,9 +56,9 @@
       "CrosshairColor": "0x66FF00",
       "Name": "weapon.fcp.ags17",
       "SoundInfo": {
-        "Fire1P": "fcp:mk19_fire_1p",
-        "Fire3P": "fcp:mk19_fire_3p",
-        "Fire3PFar": "fcp:mk19_fire_3p_far",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
+        "Fire3PFar": "squadmc:squad.silent",
         "VehicleReload": "fcp:m2_reload"
       },
       "SoundRadius": 160,

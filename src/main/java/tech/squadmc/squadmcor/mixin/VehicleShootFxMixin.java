@@ -11,8 +11,12 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import tech.squadmc.squadmcor.entity.UralGradEntity;
 import tech.squadmc.squadmcor.fx.GunFx;
+import tech.squadmc.squadmcor.heli.entity.vehicle.engine.SquadWeaponFire;
 
-/** SBW вызывает этот метод один раз на выстрел любой техники. У Града эффекты свои. */
+/**
+ * SBW вызывает этот метод один раз на выстрел любой техники, на сервере. Отсюда же идут
+ * многослойные звуки Squad (SquadWeaponFire) для всей техники с профилем. У Града эффекты свои.
+ */
 @Mixin(value = VehicleEntity.class, remap = false)
 public abstract class VehicleShootFxMixin {
 
@@ -20,6 +24,7 @@ public abstract class VehicleShootFxMixin {
             at = @At("HEAD"))
     private void squadmc$shootFx(LivingEntity living, GunData data, Vec3 pos, CallbackInfo ci) {
         VehicleEntity vehicle = (VehicleEntity) (Object) this;
+        SquadWeaponFire.onShoot(vehicle, living, data);
         if (data == null || pos == null || vehicle instanceof UralGradEntity) return;
         if (!(vehicle.level() instanceof ServerLevel level)) return;
         GunFx.Kind kind = GunFx.kindOf(data);

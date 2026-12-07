@@ -302,9 +302,9 @@
       "Crosshair": "@Empty",
       "Name": "weapon.squadmc.30mm_he",
       "SoundInfo": {
-        "Fire1P": "squadmc:btr82_cannon_fire",
-        "Fire3P": "squadmc:bmp2_cannon_fire_3p",
-        "Fire3PFar": "squadmc:bmp2_cannon_fire_3p_far",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
+        "Fire3PFar": "squadmc:squad.silent",
         "Fire3PVeryFar": "squadmc:bmp2_cannon_fire_3p_far",
         "Change": "superbwarfare:into_cannon"
       },
@@ -366,11 +366,11 @@
       "CrosshairColor": "0xFFC700",
       "Name": "weapon.superbwarfare.7_62mm_coax",
       "SoundInfo": {
-        "Fire1P": "squadmc:pkt_coax",
-        "Fire3P": "superbwarfare:m_60_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "superbwarfare:into_cannon"
       },
-      "SoundRadius": 4,
+      "SoundRadius": 48,
       "AmmoType": "@RifleAmmo",
       "Icon": "superbwarfare:textures/overlay/vehicle/weapon/icons/gun_7_62mm.png",
       "ShootPos": {

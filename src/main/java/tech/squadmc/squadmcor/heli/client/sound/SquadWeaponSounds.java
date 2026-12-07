@@ -254,6 +254,7 @@ public final class SquadWeaponSounds {
         }
         burst.position = position;
         burst.lastShot = mc.level.getGameTime();
+        playLayers(mc, position, weapon, firstPerson ? weapon.shot1p : weapon.shot3p, firstPerson, range);
     }
 
     private static void playLayers(Minecraft mc, Vec3 position, SquadWeaponProfile.Weapon weapon,

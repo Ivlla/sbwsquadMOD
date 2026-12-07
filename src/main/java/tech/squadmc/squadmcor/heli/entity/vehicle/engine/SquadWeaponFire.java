@@ -16,30 +16,66 @@ import java.util.Set;
  * clients tracking it, which play the layered Squad fire cue (SquadWeaponSounds). The vehicle's
  * own SBW fire sounds are pointed at {@code fcp:squad.silent} in its JSON so they don't double up.
  *
- * Hooked from playShootSound3p(LivingEntity, GunData, Vec3) in the FCP vehicle bases: SBW calls
- * it once per shot, server-side, for every weapon.
+ * Hooked from VehicleEntity.playShootSound3p (VehicleShootFxMixin): SBW calls it once per shot,
+ * server-side, for every weapon of every vehicle.
  */
 public final class SquadWeaponFire {
 
     /** Vehicles whose weapons use Squad fire sounds (generated with their squad_weapons profiles). */
     public static final Set<String> VEHICLES = Set.of(
-            "squadmc:rg_33",
-            "squadmc:m113",
-                        "squadmc:huey_door_gunner_m134",
+            "squadmc:bmd4",
+            "squadmc:bmp1",
+            "squadmc:bmp2",
+            "squadmc:bmp2m",
+            "squadmc:bmp2md",
+            "squadmc:bradley",
+            "squadmc:brdm2",
+            "squadmc:btr80",
+            "squadmc:btr82",
+            "squadmc:dingo_gmg",
+            "squadmc:dingo_m2",
+            "squadmc:dingo_mg3",
+            "squadmc:emplags17",
+            "squadmc:fenek",
+            "squadmc:gaz_tigr_mg",
+            "squadmc:gaz_tigr_rws",
+            "squadmc:huey_door_gunner_m134",
+            "squadmc:huey_door_gunner_m60",
             "squadmc:huey_m134_door_guns",
             "squadmc:huey_m134_gunship",
+            "squadmc:huey_m60_door_guns",
             "squadmc:huey_m60_gunship",
             "squadmc:huey_rockets",
+            "squadmc:humvee_m2",
+            "squadmc:lav25",
+            "squadmc:leopard_2a7v",
             "squadmc:littlebird_armed",
             "squadmc:littlebird_heavy",
+            "squadmc:m113",
+            "squadmc:m113_a2",
+            "squadmc:m1a2",
+            "squadmc:m2empl",
+            "squadmc:marder1a3",
             "squadmc:mh60l",
             "squadmc:mi17_door_guns",
             "squadmc:mi8_amtsh",
             "squadmc:mi8_door_guns",
             "squadmc:mi8_mtv",
+            "squadmc:mtlb_zu23",
+            "squadmc:puma",
+            "squadmc:rg_33",
+            "squadmc:sprut",
+            "squadmc:stryker_m2",
+            "squadmc:stryker_mgs",
+            "squadmc:t64",
+            "squadmc:t72av",
+            "squadmc:t80",
+            "squadmc:toyota_hilux_zu23",
+            "squadmc:uaz_dshka",
             "squadmc:venom_door_guns",
-            "squadmc:venom_gunship"
-);
+            "squadmc:venom_gunship",
+            "squadmc:zu23"
+    );
 
     /** Vehicles with a Squad turret traverse loop; SBW's own turret sound is skipped on these. */
     public static final Set<String> TURRETS = Set.of(

@@ -328,10 +328,10 @@
       "NaturalCooldown": 1,
       "ShootAnimationTime": 1,
       "AmmoType": "@RifleAmmo",
-      "SoundRadius": 4,
+      "SoundRadius": 64,
       "SoundInfo": {
-        "Fire1P": "superbwarfare:m_2_hb_fire_1p",
-        "Fire3P": "superbwarfare:m_2_hb_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "superbwarfare:into_missile"
       },
       "ShootPos": {
@@ -368,10 +368,10 @@
       "NaturalCooldown": 1,
       "ShootAnimationTime": 1,
       "AmmoType": "@RifleAmmo",
-      "SoundRadius": 4,
+      "SoundRadius": 64,
       "SoundInfo": {
-        "Fire1P": "superbwarfare:m_2_hb_fire_1p",
-        "Fire3P": "superbwarfare:m_2_hb_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "superbwarfare:into_missile"
       },
       "ShootPos": {

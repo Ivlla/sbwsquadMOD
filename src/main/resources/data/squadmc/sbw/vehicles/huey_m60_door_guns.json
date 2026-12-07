@@ -367,11 +367,11 @@
       "Crosshair": "@Empty",
       "Name": "weapon.squadmc.m60",
       "SoundInfo": {
-        "Fire1P": "superbwarfare:mg_17_fire_1p",
-        "Fire3P": "superbwarfare:mg_17_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "superbwarfare:into_cannon"
       },
-      "SoundRadius": 4
+      "SoundRadius": 48
     },
     "M60Right": {
       "Icon": "squadmc:textures/screens/vehicle_weapon/7_62mm.png",
@@ -412,11 +412,11 @@
       "Crosshair": "@Empty",
       "Name": "weapon.squadmc.m60",
       "SoundInfo": {
-        "Fire1P": "superbwarfare:mg_17_fire_1p",
-        "Fire3P": "superbwarfare:mg_17_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "superbwarfare:into_cannon"
       },
-      "SoundRadius": 4
+      "SoundRadius": 48
     }
   },
   "EngineType": "Helicopter",

@@ -45,6 +45,8 @@ public final class SquadWeaponProfile {
         /** Ticks without a shot before the burst ends and the tail plays. */
         public final int burstGap;
         public final List<Layer> start1p, loop1p, tail1p, start3p, loop3p, tail3p;
+        /** Played on every shot (slow weapons: one full shot with its echo per round). */
+        public final List<Layer> shot1p, shot3p;
 
         Weapon(JsonObject o) {
             volume = GsonHelper.getAsFloat(o, "volume", 1f);
@@ -57,6 +59,8 @@ public final class SquadWeaponProfile {
             start3p = layers(tp, "start");
             loop3p = layers(tp, "loop");
             tail3p = layers(tp, "tail");
+            shot1p = layers(fp, "shot");
+            shot3p = layers(tp, "shot");
         }
     }
 

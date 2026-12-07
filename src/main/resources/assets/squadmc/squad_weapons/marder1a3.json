@@ -1,0 +1,223 @@
+{
+ "_comment": "Layered fire sounds (start/loop/tail or per-shot, close/mid/far). See tools/gen_weapon_sounds.py.",
+ "vehicles": [
+  "squadmc:marder1a3"
+ ],
+ "weapons": {
+  "Cannon": {
+   "volume": 1.0,
+   "burst_gap": 3,
+   "first_person": {
+    "loop": [
+     {
+      "sound": "squadmc:squad.weapons.mk20.1p_loop",
+      "gain": 1.0,
+      "spatial": false
+     }
+    ],
+    "tail": [
+     {
+      "sound": "squadmc:squad.weapons.mk20.1p_tail",
+      "gain": 1.0,
+      "spatial": false
+     }
+    ]
+   },
+   "third_person": {
+    "loop": [
+     {
+      "sound": "squadmc:squad.weapons.mk20.3p_close_loop",
+      "gain": 1.0,
+      "fade": [
+       0,
+       0,
+       70,
+       150
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.mk20.3p_mid_loop",
+      "gain": 1.0,
+      "fade": [
+       50,
+       110,
+       380,
+       560
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.mk20.3p_far_loop",
+      "gain": 1.0,
+      "fade": [
+       380,
+       560,
+       1024,
+       1024
+      ]
+     }
+    ],
+    "tail": [
+     {
+      "sound": "squadmc:squad.weapons.mk20.3p_close_tail",
+      "gain": 1.0,
+      "fade": [
+       0,
+       0,
+       70,
+       150
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.mk20.3p_mid_tail",
+      "gain": 1.0,
+      "fade": [
+       50,
+       110,
+       380,
+       560
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.mk20.3p_far_tail",
+      "gain": 1.0,
+      "fade": [
+       380,
+       560,
+       1024,
+       1024
+      ]
+     }
+    ]
+   }
+  },
+  "Coax": {
+   "volume": 0.8,
+   "burst_gap": 4,
+   "first_person": {
+    "start": [
+     {
+      "sound": "squadmc:squad.weapons.pkt.1p_start",
+      "gain": 1.5,
+      "spatial": false
+     }
+    ],
+    "loop": [
+     {
+      "sound": "squadmc:squad.weapons.pkt.1p_loop",
+      "gain": 1.5,
+      "spatial": false
+     }
+    ],
+    "tail": [
+     {
+      "sound": "squadmc:squad.weapons.pkt.1p_tail",
+      "gain": 1.5,
+      "spatial": false
+     }
+    ]
+   },
+   "third_person": {
+    "start": [
+     {
+      "sound": "squadmc:squad.weapons.pkt.3p_close_start",
+      "gain": 4.0,
+      "fade": [
+       0.0,
+       0.0,
+       81.92,
+       153.6
+      ]
+     }
+    ],
+    "loop": [
+     {
+      "sound": "squadmc:squad.weapons.pkt.3p_close_loop",
+      "gain": 5.7,
+      "fade": [
+       0.0,
+       0.0,
+       81.92,
+       153.6
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.pkt.3p_mid_loop",
+      "gain": 1.4,
+      "fade": [
+       30.72,
+       51.2,
+       420,
+       620
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.pkt.3p_far_loop",
+      "gain": 1.0,
+      "fade": [
+       420,
+       620,
+       1024,
+       1024
+      ]
+     }
+    ],
+    "tail": [
+     {
+      "sound": "squadmc:squad.weapons.pkt.3p_close_tail",
+      "gain": 5.7,
+      "fade": [
+       0.0,
+       0.0,
+       81.92,
+       153.6
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.pkt.echo_close",
+      "gain": 1.0,
+      "fade": [
+       0.0,
+       0.0,
+       81.92,
+       153.6
+      ],
+      "spatial": false,
+      "falloff": 204.8
+     },
+     {
+      "sound": "squadmc:squad.weapons.pkt.3p_mid_tail",
+      "gain": 1.4,
+      "fade": [
+       30.72,
+       51.2,
+       420,
+       620
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.pkt.echo_mid",
+      "gain": 0.7,
+      "fade": [
+       30.72,
+       51.2,
+       420,
+       620
+      ],
+      "spatial": false,
+      "falloff": 1024.0
+     },
+     {
+      "sound": "squadmc:squad.weapons.pkt.3p_far_tail",
+      "gain": 1.0,
+      "fade": [
+       420,
+       620,
+       1024,
+       1024
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

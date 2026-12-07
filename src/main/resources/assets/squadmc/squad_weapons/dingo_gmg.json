@@ -1,0 +1,55 @@
+{
+ "_comment": "Layered fire sounds (start/loop/tail or per-shot, close/mid/far). See tools/gen_weapon_sounds.py.",
+ "vehicles": [
+  "squadmc:dingo_gmg"
+ ],
+ "weapons": {
+  "mk19": {
+   "volume": 1.0,
+   "burst_gap": 10,
+   "first_person": {
+    "shot": [
+     {
+      "sound": "squadmc:squad.weapons.mk19.1p_shot",
+      "gain": 1.0,
+      "spatial": false
+     }
+    ]
+   },
+   "third_person": {
+    "shot": [
+     {
+      "sound": "squadmc:squad.weapons.mk19.3p_close_shot",
+      "gain": 1.0,
+      "fade": [
+       0,
+       0,
+       70,
+       150
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.mk19.3p_mid_shot",
+      "gain": 1.0,
+      "fade": [
+       50,
+       110,
+       380,
+       560
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.mk19.3p_far_shot",
+      "gain": 1.0,
+      "fade": [
+       380,
+       560,
+       1024,
+       1024
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

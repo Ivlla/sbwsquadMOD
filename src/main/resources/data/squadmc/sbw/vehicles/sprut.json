@@ -347,10 +347,10 @@
       "RecoilTime": 20,
       "RecoilForce": 0.08,
       "ShootAnimationTime": 1,
-      "SoundRadius": 4,
+      "SoundRadius": 48,
       "SoundInfo": {
-        "Fire1P": "squadmc:pkt_coax",
-        "Fire3P": "superbwarfare:m_2_hb_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "superbwarfare:into_cannon"
       },
       "ShootPos": {
@@ -387,10 +387,10 @@
       "ShootAnimationTime": 1,
       "Crosshair": "@VehicleCommonGun",
       "CrosshairColor": "0xFF212F",
-      "SoundRadius": 4,
+      "SoundRadius": 64,
       "SoundInfo": {
-        "Fire1P": "superbwarfare:m_2_hb_fire_1p",
-        "Fire3P": "superbwarfare:m_2_hb_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "superbwarfare:into_cannon"
       },
       "ShootPos": {

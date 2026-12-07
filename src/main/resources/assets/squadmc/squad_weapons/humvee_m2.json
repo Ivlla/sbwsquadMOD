@@ -1,0 +1,137 @@
+{
+ "_comment": "Layered fire sounds (start/loop/tail or per-shot, close/mid/far). See tools/gen_weapon_sounds.py.",
+ "vehicles": [
+  "squadmc:humvee_m2"
+ ],
+ "weapons": {
+  "Grenade": {
+   "volume": 1,
+   "burst_gap": 4,
+   "first_person": {
+    "loop": [
+     {
+      "sound": "squadmc:squad.weapons.m2.1p_loop_1",
+      "gain": 1,
+      "spatial": false
+     }
+    ],
+    "tail": [
+     {
+      "sound": "squadmc:squad.weapons.m2.1p_tail_2",
+      "gain": 1,
+      "spatial": false
+     }
+    ]
+   },
+   "third_person": {
+    "loop": [
+     {
+      "sound": "squadmc:squad.weapons.m2.3p_loop_3",
+      "gain": 0.313,
+      "fade": [
+       0.0,
+       0.0,
+       3.84,
+       3.84
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.m2.3p_loop_4",
+      "gain": 1,
+      "fade": [
+       3.84,
+       3.84,
+       89.60000000000001,
+       89.60000000000001
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.m2.3p_loop_5",
+      "gain": 0.15,
+      "fade": [
+       89.60000000000001,
+       89.60000000000001,
+       384.0,
+       384.0
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.m2.3p_loop_6",
+      "gain": 0.125,
+      "fade": [
+       384.0,
+       384.0,
+       1024.0,
+       1024.0
+      ]
+     }
+    ],
+    "tail": [
+     {
+      "sound": "squadmc:squad.weapons.m2.3p_tail_7",
+      "gain": 0.313,
+      "fade": [
+       0.0,
+       0.0,
+       3.84,
+       3.84
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.m2.3p_tail_8",
+      "gain": 1,
+      "fade": [
+       3.84,
+       3.84,
+       89.60000000000001,
+       89.60000000000001
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.m2.3p_tail_9",
+      "gain": 0.063,
+      "fade": [
+       3.84,
+       3.84,
+       89.60000000000001,
+       89.60000000000001
+      ],
+      "delay": 0.35
+     },
+     {
+      "sound": "squadmc:squad.weapons.m2.3p_tail_10",
+      "gain": 0.15,
+      "fade": [
+       89.60000000000001,
+       89.60000000000001,
+       384.0,
+       384.0
+      ]
+     },
+     {
+      "sound": "squadmc:squad.weapons.m2.3p_tail_11",
+      "gain": 0.087,
+      "fade": [
+       89.60000000000001,
+       89.60000000000001,
+       384.0,
+       384.0
+      ],
+      "spatial": false,
+      "falloff": 256.0
+     },
+     {
+      "sound": "squadmc:squad.weapons.m2.3p_tail_12",
+      "gain": 0.125,
+      "fade": [
+       384.0,
+       384.0,
+       1024.0,
+       1024.0
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

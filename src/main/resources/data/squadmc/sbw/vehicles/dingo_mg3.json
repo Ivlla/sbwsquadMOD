@@ -235,12 +235,12 @@
       },
       "Name": "weapon.fcp.mg3",
       "SoundInfo": {
-        "Fire1P": "superbwarfare:coax_fire_1p",
-        "Fire3P": "superbwarfare:mg_17_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "fcp:coax_equip",
         "VehicleReload": "fcp:m2_reload"
       },
-      "SoundRadius": 4
+      "SoundRadius": 48
     }
   },
   "EngineType": "Wheel",

@@ -108,7 +108,6 @@ public abstract class HeliVehicleBase extends GeoVehicleEntity implements Engine
     @Override
     public void playShootSound3p(@Nullable LivingEntity living, @Nullable GunData data, @Nullable Vec3 pos) {
         super.playShootSound3p(living, data, pos);
-        SquadWeaponFire.onShoot(this, living, data);
         if (data == null || !(this.level() instanceof ServerLevel level)) return;
 
         String projectile = data.get(GunProp.PROJECTILE).getId();

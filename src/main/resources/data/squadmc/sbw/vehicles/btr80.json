@@ -379,9 +379,9 @@
       "Crosshair": "@Empty",
       "Name": "weapon.squadmc.kpvt_cannon",
       "SoundInfo": {
-        "Fire1P": "squadmc:btr80_kpvt_1p",
-        "Fire3P": "squadmc:btr80_kpvt_1p",
-        "Fire3PFar": "squadmc:btr80_kpvt_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
+        "Fire3PFar": "squadmc:squad.silent",
         "VehicleReload3p": "squadmc:reload_kpvt",
         "Change": "superbwarfare:into_missile"
       },
@@ -434,11 +434,11 @@
       "Crosshair": "@Empty",
       "Name": "weapon.superbwarfare.7_62mm_coax",
       "SoundInfo": {
-        "Fire1P": "squadmc:pkt_coax",
-        "Fire3P": "superbwarfare:m_60_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "superbwarfare:into_cannon"
       },
-      "SoundRadius": 4
+      "SoundRadius": 48
     }
   },
   "EngineType": "Wheel",

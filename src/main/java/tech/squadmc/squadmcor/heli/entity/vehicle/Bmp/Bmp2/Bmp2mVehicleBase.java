@@ -40,12 +40,6 @@ public abstract class Bmp2mVehicleBase extends SquadBaseVehicleEntity {
     }
 
     @Override
-    public void playShootSound3p(@Nullable LivingEntity living, @Nullable GunData data, @Nullable Vec3 pos) {
-        super.playShootSound3p(living, data, pos);
-        SquadWeaponFire.onShoot(this, living, data);
-    }
-
-    @Override
     public float getEngineSoundVolume() {
         return EngineControl.usesSquadSound(this) ? 0f : super.getEngineSoundVolume();
     }

@@ -467,9 +467,9 @@
       "CrosshairColor": "0x66FF00",
       "Name": "weapon.squadmc.m2_hb",
       "SoundInfo": {
-        "Fire1P": "superbwarfare:m_2_hb_fire_1p",
-        "Fire3P": "superbwarfare:m_2_hb_fire_3p",
-        "Fire3PFar": "superbwarfare:m_2_hb_far",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
+        "Fire3PFar": "squadmc:squad.silent",
         "Fire3PVeryFar": "superbwarfare:m_2_hb_veryfar",
         "VehicleReload": "squadmc:m2_reload"
       },

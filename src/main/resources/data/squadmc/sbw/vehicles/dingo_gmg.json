@@ -219,12 +219,12 @@
       "CrosshairColor": "0x66FF00",
       "Name": "weapon.squadmc.hk_gmg",
       "SoundInfo": {
-        "Fire1P": "squadmc:mk19_fire_1p",
-        "Fire3P": "squadmc:mk19_fire_3p",
+        "Fire1P": "squadmc:squad.silent",
+        "Fire3P": "squadmc:squad.silent",
         "Change": "superbwarfare:into_cannon",
-        "Fire3PFar": "squadmc:mk19_fire_3p_far"
+        "Fire3PFar": "squadmc:squad.silent"
       },
-      "SoundRadius": 16,
+      "SoundRadius": 100,
       "AmmoType": "superbwarfare:grenade_40mm",
       "Icon": "squadmc:textures/screens/vehicle_weapon/40mm.png",
       "ShootPos": {
