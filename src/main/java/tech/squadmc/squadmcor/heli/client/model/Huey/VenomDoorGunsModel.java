@@ -11,10 +11,12 @@ import org.jetbrains.annotations.Nullable;
 // Identical bone-transform logic to VenomGunshipModel - venom_door_guns.geo.json has the exact
 // same bone hierarchy/names/pivots, only group5/group7's cube contents differ visually.
 public class VenomDoorGunsModel extends VehicleModel<VenomDoorGunsEntity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/venom_door_guns.geo.json");
+
 
     @Override
     public ResourceLocation getModelResource(VenomDoorGunsEntity animatable) {
-        return new ResourceLocation(squadmc.MODID, "geo/venom_door_guns.geo.json");
+        return MODEL;
     }
 
     @Override

@@ -9,10 +9,12 @@ import net.minecraft.util.Mth;
 import org.jetbrains.annotations.Nullable;
 
 public class Mh53Model extends VehicleModel<Mh53Entity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/mh53.geo.json");
+
 
     @Override
     public ResourceLocation getModelResource(Mh53Entity animatable) {
-        return new ResourceLocation(squadmc.MODID, "geo/mh53.geo.json");
+        return MODEL;
     }
 
     @Override

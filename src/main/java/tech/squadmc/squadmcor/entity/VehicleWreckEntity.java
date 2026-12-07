@@ -73,6 +73,12 @@ public class VehicleWreckEntity extends Entity {
     /** Each is {centerX, centerZ, halfX, halfZ, top} relative to the wreck, in vehicle axes. */
     private final List<float[]> hullBoxes = new ArrayList<>();
     private boolean partsSpawned = false;
+    /** Server: ticks lived. Synced to clients only every AGE_SYNC_INTERVAL ticks. */
+    private int serverAge;
+    /** Client: tickCount when AGE last arrived, to count on between syncs. */
+    private int ageSyncedAt;
+    /** Each synced-data change is a packet to every player nearby; age only needs coarse updates. */
+    private static final int AGE_SYNC_INTERVAL = 20;
 
     public VehicleWreckEntity(EntityType<? extends VehicleWreckEntity> type, Level level) {
         super(type, level);
@@ -188,6 +194,7 @@ public class VehicleWreckEntity extends Entity {
     @Override
     public void onSyncedDataUpdated(EntityDataAccessor<?> key) {
         super.onSyncedDataUpdated(key);
+        if (AGE.equals(key)) this.ageSyncedAt = this.tickCount;
     }
 
     @Override
@@ -202,12 +209,12 @@ public class VehicleWreckEntity extends Entity {
             DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> VehicleWreckClient.tick(this));
             return;
         }
-        int age = this.entityData.get(AGE) + 1;
+        int age = ++this.serverAge;
         if (age >= LIFETIME_TICKS) {
             discard();
             return;
         }
-        this.entityData.set(AGE, age);
+        if (age % AGE_SYNC_INTERVAL == 0) this.entityData.set(AGE, age);
         if (!onGround()) {
             setDeltaMovement(getDeltaMovement().add(0, -GRAVITY, 0));
             move(MoverType.SELF, getDeltaMovement());
@@ -236,7 +243,8 @@ public class VehicleWreckEntity extends Entity {
     }
 
     public int age() {
-        return this.entityData.get(AGE);
+        if (!level().isClientSide) return this.serverAge;
+        return this.entityData.get(AGE) + Math.max(0, this.tickCount - this.ageSyncedAt);
     }
 
     @Override
@@ -254,7 +262,8 @@ public class VehicleWreckEntity extends Entity {
         this.entityData.set(HALF_X, tag.getFloat("HalfX"));
         this.entityData.set(HALF_Z, tag.getFloat("HalfZ"));
         this.entityData.set(HEIGHT, tag.getFloat("Height"));
-        this.entityData.set(AGE, tag.getInt("Age"));
+        this.serverAge = tag.getInt("Age");
+        this.entityData.set(AGE, this.serverAge);
         this.hullBoxes.clear();
         ListTag boxes = tag.getList("HullBoxes", Tag.TAG_LIST);
         for (int i = 0; i < boxes.size(); i++) {

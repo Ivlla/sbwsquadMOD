@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.StrykerMortalEntity;
 import tech.squadmc.squadmcor.init.ModSounds;
 
-public class StrykerMortarEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source {
+public class StrykerMortarEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source, EngineLoopManager.Loop {
     private final StrykerMortalEntity vehicle;
     private final boolean isFirstPerson;
     private final boolean isIdle;

@@ -104,17 +104,6 @@ public class leopardReticleOverlay {
     }
 
     private static double calculateDistance(Player player) {
-        try {
-            BlockHitResult result = player.level().clip(new ClipContext(
-                    player.getEyePosition(),
-                    player.getEyePosition().add(player.getLookAngle().scale(1200.0D)),
-                    ClipContext.Block.OUTLINE,
-                    ClipContext.Fluid.NONE,
-                    player
-            ));
-            return player.getEyePosition().distanceTo(result.getLocation());
-        } catch (Exception e) {
-            return 999.0D;
-        }
+        return HudRangefinder.distance(player, 1200.0D);
     }
 }

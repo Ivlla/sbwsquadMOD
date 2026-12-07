@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.sprutEntity;
 import tech.squadmc.squadmcor.init.ModSounds;
 
-public class sprutEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source {
+public class sprutEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source, EngineLoopManager.Loop {
     private final sprutEntity vehicle;
     private final boolean isFirstPerson;
     private final boolean isIdle;

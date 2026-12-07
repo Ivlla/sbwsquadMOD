@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.FMTVEntity;
 import tech.squadmc.squadmcor.init.ModSounds;
 
-public class FMTVEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source {
+public class FMTVEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source, EngineLoopManager.Loop {
     private final FMTVEntity vehicle;
     private final boolean isFirstPerson;
     private final boolean isIdle;

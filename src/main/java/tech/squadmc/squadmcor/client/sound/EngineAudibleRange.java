@@ -64,13 +64,20 @@ public final class EngineAudibleRange {
         }
     }
 
+    /** Range by vehicle type (from its id), cached: read on every sound tick. */
+    private static final java.util.Map<EntityType<?>, Integer> TYPE_RANGES = new java.util.concurrent.ConcurrentHashMap<>();
+
     public static int idleRange(VehicleEntity vehicle) {
         return Math.max(1, Math.round(baseRange(vehicle) * SoundDistanceSettings.engineRangeMultiplier()));
     }
 
     private static int baseRange(VehicleEntity vehicle) {
         if (EngineControl.isHelicopter(vehicle)) return HELICOPTER;
-        String id = EntityType.getKey(vehicle.getType()).getPath();
+        return TYPE_RANGES.computeIfAbsent(vehicle.getType(), EngineAudibleRange::typeRange);
+    }
+
+    private static int typeRange(EntityType<?> type) {
+        String id = EntityType.getKey(type).getPath();
         if (matches(id, TANK_IDS)) return TANK;
         if (matches(id, LIGHT_IDS)) return LIGHT;
         if (matches(id, TRUCK_IDS)) return TRUCK;

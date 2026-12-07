@@ -1,49 +1,15 @@
 package tech.squadmc.squadmcor.client.sound;
 
-import net.minecraft.client.Minecraft;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 import tech.squadmc.squadmcor.entity.HumveeEntity;
 
-import java.util.WeakHashMap;
-
+/** Engine loop of the HumveeEntity; the logic is shared in {@link EngineLoopManager}. */
 @OnlyIn(Dist.CLIENT)
 public class HumveeSoundManager {
-    private static final WeakHashMap<HumveeEntity, HumveeEngineSoundInstance> activeSounds = new WeakHashMap<>();
+    private static final EngineLoopManager<HumveeEntity, HumveeEngineSoundInstance> LOOPS = new EngineLoopManager<>(HumveeEngineSoundInstance::new);
 
     public static void updateSounds(HumveeEntity vehicle) {
-        if (vehicle.isRemoved() || !vehicle.isAlive() || !vehicle.isEngineStarted()) {
-            HumveeEngineSoundInstance sound = activeSounds.remove(vehicle);
-            if (sound != null) {
-                sound.startFadeOut();
-            }
-            return;
-        }
-
-        Minecraft mc = Minecraft.getInstance();
-        boolean isFirstPerson = mc.player != null && mc.player.getVehicle() == vehicle;
-        double speedSqr = vehicle.getDeltaMovement().horizontalDistanceSqr();
-
-        HumveeEngineSoundInstance currentSound = activeSounds.get(vehicle);
-        boolean isCurrentlyIdle = currentSound == null || currentSound.isIdle();
-
-        boolean isIdle;
-        if (currentSound == null) {
-            isIdle = speedSqr < 0.005;
-        } else {
-            isIdle = isCurrentlyIdle ? (speedSqr < 0.008) : (speedSqr < 0.002);
-        }
-
-        if (currentSound == null || currentSound.isStopped() ||
-                currentSound.isFirstPerson() != isFirstPerson || currentSound.isIdle() != isIdle) {
-
-            if (currentSound != null && !currentSound.isFadingOut()) {
-                currentSound.startFadeOut();
-            }
-
-            HumveeEngineSoundInstance newSound = new HumveeEngineSoundInstance(vehicle, isFirstPerson, isIdle);
-            activeSounds.put(vehicle, newSound);
-            mc.getSoundManager().play(newSound);
-        }
+        LOOPS.update(vehicle, vehicle.isEngineStarted());
     }
 }

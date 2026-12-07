@@ -6,14 +6,17 @@ import software.bernie.geckolib.model.GeoModel;
 import tech.squadmc.squadmcor.entity.projectile.MalyutkaEntity;
 
 public class MalyutkaModel extends GeoModel<MalyutkaEntity> {
+    private static final ResourceLocation MODEL = new ResourceLocation("squadmc", "geo/malyutka.geo.json");
+    private static final ResourceLocation TEXTURE = new ResourceLocation("squadmc", "textures/entity/malyutka.png");
+
     @Override
     public ResourceLocation getModelResource(MalyutkaEntity animatable) {
-        return new ResourceLocation("squadmc", "geo/malyutka.geo.json");
+        return MODEL;
     }
 
     @Override
     public ResourceLocation getTextureResource(MalyutkaEntity animatable) {
-        return new ResourceLocation("squadmc", "textures/entity/malyutka.png");
+        return TEXTURE;
     }
 
     @Override

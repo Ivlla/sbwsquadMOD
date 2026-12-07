@@ -15,6 +15,10 @@ import com.mojang.blaze3d.vertex.VertexConsumer;
 import software.bernie.geckolib.cache.object.BakedGeoModel;
 
 public final class SpikeMissileRenderer extends GeoEntityRenderer<SpikeMissileEntity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/spike_missile.geo.json");
+    private static final ResourceLocation TEXTURE = new ResourceLocation("superbwarfare", "textures/bedrock/projectile/javelin_missile.png");
+    private static final ResourceLocation ANIMATION = new ResourceLocation("superbwarfare", "animations/javelin.animation.json");
+
 
     public SpikeMissileRenderer(EntityRendererProvider.Context context) {
         super(context, new Model());
@@ -51,18 +55,18 @@ public final class SpikeMissileRenderer extends GeoEntityRenderer<SpikeMissileEn
     private static final class Model extends GeoModel<SpikeMissileEntity> {
         @Override
         public ResourceLocation getModelResource(SpikeMissileEntity entity) {
-            return new ResourceLocation(squadmc.MODID, "geo/spike_missile.geo.json");
+            return MODEL;
         }
 
         @Override
         public ResourceLocation getTextureResource(SpikeMissileEntity entity) {
-            return new ResourceLocation("superbwarfare", "textures/bedrock/projectile/javelin_missile.png");
+            return TEXTURE;
         }
 
         @Override
         public ResourceLocation getAnimationResource(SpikeMissileEntity entity) {
             // SBW no longer ships a missile animation; the entity has no controllers, so this is never read.
-            return new ResourceLocation("superbwarfare", "animations/javelin.animation.json");
+            return ANIMATION;
         }
     }
 }

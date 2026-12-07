@@ -73,8 +73,12 @@ public final class EngineControl {
     private EngineControl() {
     }
 
+    /** Registry id per entity type; ids never change after registration. */
+    private static final Map<EntityType<?>, String> IDS = new ConcurrentHashMap<>();
+
+    /** Registry id ("namespace:path"), cached: called several times per vehicle per tick. */
     public static String id(VehicleEntity vehicle) {
-        return EntityType.getKey(vehicle.getType()).toString();
+        return IDS.computeIfAbsent(vehicle.getType(), type -> EntityType.getKey(type).toString());
     }
 
     public static boolean appliesTo(VehicleEntity vehicle) {

@@ -8,6 +8,9 @@ import net.minecraft.resources.ResourceLocation;
 import software.bernie.geckolib.model.GeoModel;
 
 public class WireGuidedHellfireModel extends GeoModel<WireGuidedHellfireEntity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/hellfire.geo.json");
+    private static final ResourceLocation TEXTURE = new ResourceLocation(squadmc.MODID, "textures/entity/hellfire/hellfire.png");
+
 
     @Override
     public ResourceLocation getAnimationResource(WireGuidedHellfireEntity entity) {
@@ -16,11 +19,11 @@ public class WireGuidedHellfireModel extends GeoModel<WireGuidedHellfireEntity> 
 
     @Override
     public ResourceLocation getModelResource(WireGuidedHellfireEntity entity) {
-        return new ResourceLocation(squadmc.MODID, "geo/hellfire.geo.json");
+        return MODEL;
     }
 
     @Override
     public ResourceLocation getTextureResource(WireGuidedHellfireEntity entity) {
-        return new ResourceLocation(squadmc.MODID, "textures/entity/hellfire/hellfire.png");
+        return TEXTURE;
     }
 }

@@ -11,6 +11,8 @@ import software.bernie.geckolib.cache.object.GeoBone;
 import software.bernie.geckolib.core.animation.AnimationState;
 
 public class MI8AMTShModel extends VehicleModel<MI8AMTShEntity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/mi8_amtsh.geo.json");
+
 
     @Override
     public void setCustomAnimations(MI8AMTShEntity vehicle, long instanceId, AnimationState<MI8AMTShEntity> animationState) {
@@ -32,7 +34,7 @@ public class MI8AMTShModel extends VehicleModel<MI8AMTShEntity> {
 
     @Override
     public ResourceLocation getModelResource(MI8AMTShEntity animatable) {
-        return new ResourceLocation(squadmc.MODID, "geo/mi8_amtsh.geo.json");
+        return MODEL;
     }
 
     @Override

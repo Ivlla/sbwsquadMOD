@@ -11,6 +11,8 @@ import software.bernie.geckolib.cache.object.GeoBone;
 import software.bernie.geckolib.core.animation.AnimationState;
 
 public class MI17DoorGunsModel extends VehicleModel<MI17DoorGunsEntity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/mi17_door_guns.geo.json");
+
 
     @Override
     public void setCustomAnimations(MI17DoorGunsEntity vehicle, long instanceId, AnimationState<MI17DoorGunsEntity> animationState) {
@@ -32,7 +34,7 @@ public class MI17DoorGunsModel extends VehicleModel<MI17DoorGunsEntity> {
 
     @Override
     public ResourceLocation getModelResource(MI17DoorGunsEntity animatable) {
-        return new ResourceLocation(squadmc.MODID, "geo/mi17_door_guns.geo.json");
+        return MODEL;
     }
 
     @Override

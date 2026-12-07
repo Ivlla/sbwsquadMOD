@@ -9,12 +9,14 @@ import tech.squadmc.squadmcor.heli.entity.vehicle.Ah64.Ah64Entity;
 import tech.squadmc.squadmcor.squadmc;
 
 public class Ah64Renderer extends VehicleRenderer<Ah64Entity> {
+    private static final ResourceLocation DEFAULT_TEXTURE = new ResourceLocation(squadmc.MODID, "textures/entity/ah_64.png");
+
     public Ah64Renderer(EntityRendererProvider.Context renderManager) {
         super(renderManager, new Ah64Model());
     }
 
     @Override
     public ResourceLocation getTextureLocation(Ah64Entity entity) {
-        return tech.squadmc.squadmcor.client.skin.VehicleSkinTexture.resolve(entity, new ResourceLocation(squadmc.MODID, "textures/entity/ah_64.png"));
+        return tech.squadmc.squadmcor.client.skin.VehicleSkinTexture.resolve(entity, DEFAULT_TEXTURE);
     }
 }

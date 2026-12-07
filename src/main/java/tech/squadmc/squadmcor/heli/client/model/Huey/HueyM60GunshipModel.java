@@ -12,10 +12,12 @@ import org.jetbrains.annotations.Nullable;
 // bone hierarchy/names/pivots for the rotor and gun bones, differing only in rocket-pod geometry
 // (which needs no custom bone driving, wired purely via the vehicle JSON's pilot-seat Rocket weapon).
 public class HueyM60GunshipModel extends VehicleModel<HueyM60GunshipEntity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/huey_m60_gunship.geo.json");
+
 
     @Override
     public ResourceLocation getModelResource(HueyM60GunshipEntity animatable) {
-        return new ResourceLocation(squadmc.MODID, "geo/huey_m60_gunship.geo.json");
+        return MODEL;
     }
 
     @Override

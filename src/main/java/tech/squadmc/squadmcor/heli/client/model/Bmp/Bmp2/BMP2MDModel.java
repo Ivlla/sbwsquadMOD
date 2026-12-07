@@ -13,12 +13,14 @@ import net.minecraft.resources.ResourceLocation;
 import org.jetbrains.annotations.Nullable;
 
 public class BMP2MDModel extends FCPVehicleModel<BMP2MDEntity> {
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/bmp2md.geo.json");
+
 
     private static final String CANNON_WEAPON = "Cannon";
 
     @Override
     public ResourceLocation getModelResource(BMP2MDEntity animatable) {
-        return new ResourceLocation(squadmc.MODID, "geo/bmp2md.geo.json");
+        return MODEL;
     }
 
     @Override

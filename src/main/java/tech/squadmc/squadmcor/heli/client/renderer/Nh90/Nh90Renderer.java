@@ -9,12 +9,14 @@ import tech.squadmc.squadmcor.heli.entity.vehicle.Nh90.Nh90Entity;
 import tech.squadmc.squadmcor.squadmc;
 
 public class Nh90Renderer extends VehicleRenderer<Nh90Entity> {
+    private static final ResourceLocation DEFAULT_TEXTURE = new ResourceLocation(squadmc.MODID, "textures/entity/nh90_default.png");
+
     public Nh90Renderer(EntityRendererProvider.Context renderManager) {
         super(renderManager, new Nh90Model());
     }
 
     @Override
     public ResourceLocation getTextureLocation(Nh90Entity entity) {
-        return tech.squadmc.squadmcor.client.skin.VehicleSkinTexture.resolve(entity, new ResourceLocation(squadmc.MODID, "textures/entity/nh90_default.png"));
+        return tech.squadmc.squadmcor.client.skin.VehicleSkinTexture.resolve(entity, DEFAULT_TEXTURE);
     }
 }

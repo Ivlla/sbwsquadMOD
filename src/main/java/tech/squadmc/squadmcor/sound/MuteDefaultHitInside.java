@@ -20,7 +20,7 @@ public class MuteDefaultHitInside {
     private static final Logger LOG = LogManager.getLogger("squadmc-mute");
 
     /** true = писать в лог все звуки внутри техники (с полным именем). Потом выключи. */
-    private static final boolean DEBUG_LOG_ALL = true;
+    private static final boolean DEBUG_LOG_ALL = false;
 
     // ВАЖНО: сравниваем полный ResourceLocation, а не e.getName().
     // e.getName() у Forge = только путь ("hit"), без "superbwarfare:".

@@ -12,7 +12,9 @@ import software.bernie.geckolib.cache.object.GeoBone;
 import software.bernie.geckolib.core.animation.AnimationState;
 
 public class ManHx60Model extends FCPVehicleModel<ManHx60Entity> {
-    @Override public ResourceLocation getModelResource(ManHx60Entity animatable) {return new ResourceLocation(squadmc.MODID, "geo/man_hx60.geo.json");}
+    private static final ResourceLocation MODEL = new ResourceLocation(squadmc.MODID, "geo/man_hx60.geo.json");
+
+    @Override public ResourceLocation getModelResource(ManHx60Entity animatable) {return MODEL;}
 
     @Override
     public void setCustomAnimations(ManHx60Entity vehicle, long instanceId, AnimationState<ManHx60Entity> animationState) {

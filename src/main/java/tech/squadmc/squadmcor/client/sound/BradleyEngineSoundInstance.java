@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.bradleyEntity;
 import tech.squadmc.squadmcor.init.ModSounds;
 
-public class BradleyEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source {
+public class BradleyEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source, EngineLoopManager.Loop {
     private final bradleyEntity vehicle;
     private final boolean isFirstPerson;
     private final boolean isIdle;

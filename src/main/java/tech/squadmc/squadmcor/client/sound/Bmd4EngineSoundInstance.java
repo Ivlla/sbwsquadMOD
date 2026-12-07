@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.bmd4Entity;
 import tech.squadmc.squadmcor.init.ModSounds;
 
-public class Bmd4EngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source {
+public class Bmd4EngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source, EngineLoopManager.Loop {
     private final bmd4Entity vehicle;
     private final boolean isFirstPerson;
     private final boolean isIdle;

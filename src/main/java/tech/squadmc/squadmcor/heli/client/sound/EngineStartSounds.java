@@ -1,5 +1,6 @@
 package tech.squadmc.squadmcor.heli.client.sound;
 
+import tech.squadmc.squadmcor.world.VehicleTracker;
 import tech.squadmc.squadmcor.client.sound.EngineAudibleRange;
 import com.atsuishio.superbwarfare.entity.vehicle.base.VehicleEntity;
 import net.minecraft.client.Minecraft;
@@ -68,8 +69,8 @@ public final class EngineStartSounds {
         if (event.phase != TickEvent.Phase.END) return;
         Minecraft mc = Minecraft.getInstance();
         if (mc.level == null || mc.isPaused()) return;
-        for (Entity entity : mc.level.entitiesForRendering()) {
-            if (entity instanceof VehicleEntity vehicle && EngineControl.appliesTo(vehicle)) update(mc, vehicle);
+        for (VehicleEntity vehicle : VehicleTracker.vehicles(mc.level)) {
+            if (EngineControl.appliesTo(vehicle)) update(mc, vehicle);
         }
     }
 

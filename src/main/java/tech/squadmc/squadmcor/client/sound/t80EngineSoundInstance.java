@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.t80Entity;
 import tech.squadmc.squadmcor.init.ModSounds;
 
-public class t80EngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source {
+public class t80EngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source, EngineLoopManager.Loop {
     private final t80Entity vehicle;
     private final boolean isFirstPerson;
     private final boolean isIdle;

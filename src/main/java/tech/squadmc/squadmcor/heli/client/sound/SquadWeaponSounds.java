@@ -1,6 +1,7 @@
 // Based on Frontline Combat Pack by Commissar_Mado (see FCP_LICENSE.txt). Modified for SquadMC.
 package tech.squadmc.squadmcor.heli.client.sound;
 
+import tech.squadmc.squadmcor.world.VehicleTracker;
 import com.atsuishio.superbwarfare.entity.vehicle.base.VehicleEntity;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
@@ -321,8 +322,7 @@ public final class SquadWeaponSounds {
     }
 
     private static void tickTurrets(Minecraft mc) {
-        for (Entity entity : mc.level.entitiesForRendering()) {
-            if (!(entity instanceof VehicleEntity vehicle)) continue;
+        for (VehicleEntity vehicle : VehicleTracker.vehicles(mc.level)) {
             if (vehicle.distanceToSqr(mc.player) > TURRET_RANGE * TURRET_RANGE) continue;
             SquadWeaponProfile profile = byVehicle.get(EngineControl.id(vehicle));
             if (profile == null) continue;

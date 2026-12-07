@@ -41,6 +41,9 @@ public final class FclScopeClient {
         }
     }
 
+    /** Reticle textures by name; drawn every frame while scoped. Render thread only. */
+    private static final java.util.Map<String, ResourceLocation> RETICLES = new java.util.HashMap<>();
+
     private static void draw(ForgeGui gui, GuiGraphics graphics, float partialTick, int width, int height) {
         Minecraft mc = Minecraft.getInstance();
         String reticle = activeReticle(mc);
@@ -56,7 +59,8 @@ public final class FclScopeClient {
         RenderSystem.defaultBlendFunc();
         RenderSystem.setShaderColor(1, 1, 1, 1);
         graphics.blit(MASK, x, 0, 0, 0, size, size, size, size);
-        graphics.blit(new ResourceLocation(squadmc.MODID, "textures/gui/fcl/" + reticle + ".png"), x, 0, 0, 0, size, size, size, size);
+        graphics.blit(RETICLES.computeIfAbsent(reticle,
+                name -> new ResourceLocation(squadmc.MODID, "textures/gui/fcl/" + name + ".png")), x, 0, 0, 0, size, size, size, size);
         RenderSystem.disableBlend();
     }
 

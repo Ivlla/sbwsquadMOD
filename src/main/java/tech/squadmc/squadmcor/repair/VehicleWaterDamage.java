@@ -6,7 +6,7 @@ import com.google.gson.JsonObject;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.FluidTags;
-import net.minecraft.world.entity.Entity;
+import tech.squadmc.squadmcor.world.VehicleTracker;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -31,8 +31,8 @@ public final class VehicleWaterDamage {
     public static void onLevelTick(TickEvent.LevelTickEvent event) {
         if (event.phase != TickEvent.Phase.END || !(event.level instanceof ServerLevel level)) return;
         if (level.getGameTime() % INTERVAL_TICKS != 0) return;
-        for (Entity entity : level.getAllEntities()) {
-            if (!(entity instanceof VehicleEntity vehicle) || vehicle.isWreck()) continue;
+        for (VehicleEntity vehicle : VehicleTracker.vehicles(level)) {
+            if (vehicle.isWreck()) continue;
             if (canFloat(vehicle) || !isFullySubmerged(level, vehicle)) continue;
             vehicle.setHealth(vehicle.getHealth() - vehicle.getMaxHealth() * DAMAGE_FRACTION);
         }

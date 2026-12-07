@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.FenekEntity;
 import tech.squadmc.squadmcor.init.ModSounds;
 
-public class FenekEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source {
+public class FenekEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source, EngineLoopManager.Loop {
     private final FenekEntity vehicle;
     private final boolean isFirstPerson;
     private final boolean isIdle;

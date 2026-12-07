@@ -7,7 +7,7 @@ import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.DingoEntity;
 import tech.squadmc.squadmcor.init.ModSounds;
 
-public class DingoEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source {
+public class DingoEngineSoundInstance extends AbstractTickableSoundInstance implements EngineAudibleRange.Source, EngineLoopManager.Loop {
     private final DingoEntity vehicle;
     private final boolean isFirstPerson;
     private final boolean isIdle;
