@@ -4635,15 +4635,7 @@
   "squad.weapons.kpvt.1p_tail": {
     "sounds": [
       {
-        "name": "squadmc:squad/weapons/kpvt/1p_tail_01",
-        "stream": false
-      },
-      {
-        "name": "squadmc:squad/weapons/kpvt/1p_tail_02",
-        "stream": false
-      },
-      {
-        "name": "squadmc:squad/weapons/kpvt/1p_tail_03",
+        "name": "squadmc:squad/weapons/kpvt/1p_tail",
         "stream": false
       }
     ]
@@ -4659,15 +4651,7 @@
   "squad.weapons.kpvt.3p_close_tail": {
     "sounds": [
       {
-        "name": "squadmc:squad/weapons/kpvt/3p_close_tail_01",
-        "stream": false
-      },
-      {
-        "name": "squadmc:squad/weapons/kpvt/3p_close_tail_02",
-        "stream": false
-      },
-      {
-        "name": "squadmc:squad/weapons/kpvt/3p_close_tail_03",
+        "name": "squadmc:squad/weapons/kpvt/3p_close_tail",
         "stream": false
       }
     ]
@@ -4683,15 +4667,7 @@
   "squad.weapons.kpvt.3p_mid_tail": {
     "sounds": [
       {
-        "name": "squadmc:squad/weapons/kpvt/3p_mid_tail_01",
-        "stream": false
-      },
-      {
-        "name": "squadmc:squad/weapons/kpvt/3p_mid_tail_02",
-        "stream": false
-      },
-      {
-        "name": "squadmc:squad/weapons/kpvt/3p_mid_tail_03",
+        "name": "squadmc:squad/weapons/kpvt/3p_mid_tail",
         "stream": false
       }
     ]
@@ -4707,15 +4683,7 @@
   "squad.weapons.kpvt.3p_far_tail": {
     "sounds": [
       {
-        "name": "squadmc:squad/weapons/kpvt/3p_far_tail_01",
-        "stream": false
-      },
-      {
-        "name": "squadmc:squad/weapons/kpvt/3p_far_tail_02",
-        "stream": false
-      },
-      {
-        "name": "squadmc:squad/weapons/kpvt/3p_far_tail_03",
+        "name": "squadmc:squad/weapons/kpvt/3p_far_tail",
         "stream": false
       }
     ]
@@ -5734,6 +5702,14 @@
     "sounds": [
       {
         "name": "squadmc:squad/weapons/mg3/3p_tail_12",
+        "stream": false
+      }
+    ]
+  },
+  "squad.weapons.kpvt.1p_start": {
+    "sounds": [
+      {
+        "name": "squadmc:squad/weapons/kpvt/1p_start",
         "stream": false
       }
     ]
