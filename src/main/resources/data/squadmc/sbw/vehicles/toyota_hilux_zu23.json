@@ -345,7 +345,7 @@
         "Fire1P": "squadmc:squad.silent",
         "Fire3P": "squadmc:squad.silent",
         "Fire3PFar": "squadmc:squad.silent",
-        "Fire3PVeryFar": "superbwarfare:mi_28_cannon_veryfar",
+        "Fire3PVeryFar": "squadmc:squad.silent",
         "Change": "superbwarfare:into_cannon",
         "VehicleReload": "fcp:m2_reload"
       },
