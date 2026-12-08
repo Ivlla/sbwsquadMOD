@@ -18,7 +18,7 @@
     "tail": [
      {
       "sound": "squadmc:squad.weapons.kpvt.1p_tail",
-      "gain": 1.0,
+      "gain": 0.3,
       "spatial": false
      }
     ]
@@ -29,62 +29,62 @@
       "sound": "squadmc:squad.weapons.kpvt.3p_close_loop",
       "gain": 1.0,
       "fade": [
-       0,
-       0,
-       70,
-       150
+       0.0,
+       0.0,
+       35.0,
+       75.0
       ]
      },
      {
       "sound": "squadmc:squad.weapons.kpvt.3p_mid_loop",
-      "gain": 1.0,
+      "gain": 0.7,
       "fade": [
-       50,
-       110,
-       380,
-       560
+       25.0,
+       55.0,
+       190.0,
+       280.0
       ]
      },
      {
       "sound": "squadmc:squad.weapons.kpvt.3p_far_loop",
-      "gain": 1.0,
+      "gain": 0.5,
       "fade": [
-       380,
-       560,
-       1024,
-       1024
+       190.0,
+       280.0,
+       512,
+       512
       ]
      }
     ],
     "tail": [
      {
       "sound": "squadmc:squad.weapons.kpvt.3p_close_tail",
-      "gain": 1.0,
+      "gain": 0.4,
       "fade": [
-       0,
-       0,
-       70,
-       150
+       0.0,
+       0.0,
+       35.0,
+       75.0
       ]
      },
      {
       "sound": "squadmc:squad.weapons.kpvt.3p_mid_tail",
-      "gain": 1.0,
+      "gain": 0.2,
       "fade": [
-       50,
-       110,
-       380,
-       560
+       25.0,
+       55.0,
+       190.0,
+       280.0
       ]
      },
      {
       "sound": "squadmc:squad.weapons.kpvt.3p_far_tail",
-      "gain": 1.0,
+      "gain": 0.1,
       "fade": [
-       380,
-       560,
-       1024,
-       1024
+       190.0,
+       280.0,
+       512,
+       512
       ]
      }
     ]
@@ -97,21 +97,21 @@
     "start": [
      {
       "sound": "squadmc:squad.weapons.pkt.1p_start",
-      "gain": 1.5,
+      "gain": 1.0,
       "spatial": false
      }
     ],
     "loop": [
      {
       "sound": "squadmc:squad.weapons.pkt.1p_loop",
-      "gain": 1.5,
+      "gain": 1.0,
       "spatial": false
      }
     ],
     "tail": [
      {
       "sound": "squadmc:squad.weapons.pkt.1p_tail",
-      "gain": 1.5,
+      "gain": 0.3,
       "spatial": false
      }
     ]
@@ -120,76 +120,76 @@
     "start": [
      {
       "sound": "squadmc:squad.weapons.pkt.3p_close_start",
-      "gain": 4.0,
+      "gain": 1.2,
       "fade": [
        0.0,
        0.0,
-       81.92,
-       153.6
+       40.96,
+       76.8
       ]
      }
     ],
     "loop": [
      {
       "sound": "squadmc:squad.weapons.pkt.3p_close_loop",
-      "gain": 5.7,
+      "gain": 1.5,
       "fade": [
        0.0,
        0.0,
-       81.92,
-       153.6
+       40.96,
+       76.8
       ]
      },
      {
       "sound": "squadmc:squad.weapons.pkt.3p_mid_loop",
-      "gain": 1.4,
+      "gain": 0.6,
       "fade": [
-       30.72,
-       51.2,
-       420,
-       620
+       15.36,
+       25.6,
+       210.0,
+       310.0
       ]
      },
      {
       "sound": "squadmc:squad.weapons.pkt.3p_far_loop",
-      "gain": 1.0,
+      "gain": 0.4,
       "fade": [
-       420,
-       620,
-       1024,
-       1024
+       210.0,
+       310.0,
+       512,
+       512
       ]
      }
     ],
     "tail": [
      {
       "sound": "squadmc:squad.weapons.pkt.3p_close_tail",
-      "gain": 5.7,
+      "gain": 0.4,
       "fade": [
        0.0,
        0.0,
-       81.92,
-       153.6
+       40.96,
+       76.8
       ]
      },
      {
       "sound": "squadmc:squad.weapons.pkt.3p_mid_tail",
-      "gain": 1.4,
+      "gain": 0.15,
       "fade": [
-       30.72,
-       51.2,
-       420,
-       620
+       15.36,
+       25.6,
+       210.0,
+       310.0
       ]
      },
      {
       "sound": "squadmc:squad.weapons.pkt.3p_far_tail",
-      "gain": 1.0,
+      "gain": 0.08,
       "fade": [
-       420,
-       620,
-       1024,
-       1024
+       210.0,
+       310.0,
+       512,
+       512
       ]
      }
     ]
