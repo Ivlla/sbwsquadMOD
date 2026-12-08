@@ -1,7 +1,7 @@
 {
   "ID": "squadmc:sprut",
   "Type": "Tank",
-  "MaxHealth": 975,
+  "MaxHealth": 1704,
   "MaxEnergy": 20000000,
   "Mass": 18,
   "UpStep": 2.25,
@@ -129,15 +129,7 @@
       "MinYaw": 0,
       "MaxYaw": 0,
       "MinPitch": 0,
-      "MaxPitch": 0,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.0,
-          0.5,
-          -5.827
-        ]
-      }
+      "MaxPitch": 0
     },
     {
       "HidePassenger": true,
@@ -168,15 +160,7 @@
         "Cannon",
         "MachineGun",
         "SmokeGrenades"
-      ],
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.75,
-          0.5,
-          -5.827
-        ]
-      }
+      ]
     },
     {
       "HidePassenger": true,
@@ -211,15 +195,7 @@
       },
       "Weapons": [
         "PassengerMachineGun"
-      ],
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.75,
-          0.5,
-          -5.827
-        ]
-      }
+      ]
     }
   ],
   "Weapons": {

@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:stryker_mortar",
-  "MaxHealth": 915,
+  "MaxHealth": 920,
   "MaxEnergy": 5000000,
   "TurretPos": [
     0.0052,
@@ -175,15 +175,7 @@
       "MinYaw": -45,
       "MaxYaw": 45,
       "MinPitch": -10,
-      "MaxPitch": 10,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.5,
-          0.5,
-          -5.25
-        ]
-      }
+      "MaxPitch": 10
     },
     {
       "IsEnclosed": true,
@@ -216,15 +208,7 @@
       "MinPitch": 45,
       "MaxPitch": 85,
       "MinYaw": -180,
-      "MaxYaw": 180,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.45,
-          0.5,
-          -5.25
-        ]
-      }
+      "MaxYaw": 180
     },
     {
       "Orientation": 90.0,
@@ -240,15 +224,7 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.75,
-          0.5,
-          -5.25
-        ]
-      }
+      "MaxYaw": 95
     },
     {
       "IsEnclosed": true,
@@ -263,15 +239,7 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0,
-          0.5,
-          -5.25
-        ]
-      }
+      "MaxYaw": 95
     },
     {
       "IsEnclosed": true,
@@ -286,15 +254,7 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.5,
-          0.5,
-          -5.25
-        ]
-      }
+      "MaxYaw": 95
     },
     {
       "IsEnclosed": true,
@@ -310,15 +270,7 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -85,
-      "MaxYaw": 85,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.75,
-          0.5,
-          -5.25
-        ]
-      }
+      "MaxYaw": 85
     },
     {
       "IsEnclosed": true,
@@ -334,15 +286,7 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -85,
-      "MaxYaw": 85,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.75,
-          0.5,
-          -5.25
-        ]
-      }
+      "MaxYaw": 85
     },
     {
       "IsEnclosed": true,
@@ -357,15 +301,7 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -85,
-      "MaxYaw": 85,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0,
-          0.5,
-          -5.25
-        ]
-      }
+      "MaxYaw": 85
     }
   ],
   "EngineType": "Wheel",

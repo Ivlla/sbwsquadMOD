@@ -1,7 +1,7 @@
 {
   "ID": "squadmc:t72av",
   "Type": "Tank",
-  "MaxHealth": 1615,
+  "MaxHealth": 1165,
   "MaxEnergy": 5000000,
   "Mass": 60,
   "UpStep": 2.2,
@@ -97,14 +97,6 @@
         "MaxPitch": 10,
         "MinYaw": -45,
         "MaxYaw": 45
-      },
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.0,
-          0.5,
-          -5.85
-        ]
       }
     },
     {
@@ -143,15 +135,7 @@
         "Cannon",
         "MachineGun",
         "SmokeGrenades"
-      ],
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.35,
-          0.5,
-          -5.85
-        ]
-      }
+      ]
     },
     {
       "IsEnclosed": false,
@@ -187,15 +171,7 @@
       },
       "Weapons": [
         "CordMG"
-      ],
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.0,
-          0.5,
-          -5.85
-        ]
-      }
+      ]
     }
   ],
   "Weapons": {

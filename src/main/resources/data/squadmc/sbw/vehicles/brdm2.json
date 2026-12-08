@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:brdm2",
-  "MaxHealth": 695,
+  "MaxHealth": 1166,
   "MaxEnergy": 5500000,
   "OBB": [
     {
@@ -130,15 +130,7 @@
       "MinYaw": -65,
       "MaxYaw": 65,
       "MinPitch": -15,
-      "MaxPitch": 32.5,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0,
-          0.5,
-          -3.803
-        ]
-      }
+      "MaxPitch": 32.5
     },
     {
       "BanHand": true,
@@ -172,28 +164,14 @@
         0
       ],
       "MinPitch": -15,
-      "MaxPitch": 32.5,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0,
-          0.5,
-          -3.803
-        ]
-      }
+      "MaxPitch": 32.5
     },
     {
       "HidePassenger": true,
       "IsEnclosed": true,
       "BanHand": true,
       "CameraPos": {
-        "UseFixedCameraPos": true,
-        "Transform": "Vehicle",
-        "Position": [
-          1.15,
-          1.6,
-          0.2
-        ]
+        "UseSimulate3P": true
       },
       "CanRotateHead": true,
       "Transform": "Vehicle",
@@ -201,31 +179,14 @@
         0,
         1,
         0
-      ],
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0,
-          0.5,
-          -3.803
-        ]
-      },
-      "Orientation": -90.0,
-      "MinPitch": -15,
-      "MaxPitch": 20
+      ]
     },
     {
       "HidePassenger": true,
       "IsEnclosed": true,
       "BanHand": true,
       "CameraPos": {
-        "UseFixedCameraPos": true,
-        "Transform": "Vehicle",
-        "Position": [
-          -1.15,
-          1.6,
-          0.2
-        ]
+        "UseSimulate3P": true
       },
       "CanRotateHead": true,
       "Transform": "Vehicle",
@@ -233,18 +194,7 @@
         0,
         1,
         0
-      ],
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0,
-          0.5,
-          -3.803
-        ]
-      },
-      "Orientation": 90.0,
-      "MinPitch": -15,
-      "MaxPitch": 20
+      ]
     }
   ],
   "Weapons": {

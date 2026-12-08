@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:rg_33",
-  "MaxHealth": 515,
+  "MaxHealth": 858,
   "MaxEnergy": 30000000,
   "OBB": [
     {
@@ -158,14 +158,6 @@
           2.75,
           1.4
         ]
-      },
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.65,
-          0.5,
-          -5.729
-        ]
       }
     },
     {
@@ -190,15 +182,7 @@
       "MaxPitch": 40,
       "Weapons": [
         "PassengerMachineGun"
-      ],
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0,
-          0.5,
-          -5.729
-        ]
-      }
+      ]
     },
     {
       "IsEnclosed": true,
@@ -220,14 +204,6 @@
           2.75,
           1.4
         ]
-      },
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.65,
-          0.5,
-          -5.729
-        ]
       }
     },
     {
@@ -243,15 +219,7 @@
       "MaxPitch": 60,
       "MinYaw": -95,
       "MaxYaw": 95,
-      "BanHand": true,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.55,
-          0.5,
-          -5.729
-        ]
-      }
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -266,15 +234,7 @@
       "MaxPitch": 60,
       "MinYaw": -95,
       "MaxYaw": 95,
-      "BanHand": true,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.55,
-          0.5,
-          -5.729
-        ]
-      }
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -289,15 +249,7 @@
       "MaxPitch": 60,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.5,
-          0.5,
-          -5.729
-        ]
-      }
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -312,15 +264,7 @@
       "MaxPitch": 60,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.5,
-          0.5,
-          -5.729
-        ]
-      }
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -335,15 +279,7 @@
       "MaxPitch": 60,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.5,
-          0.5,
-          -5.729
-        ]
-      }
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -358,15 +294,7 @@
       "MaxPitch": 60,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.5,
-          0.5,
-          -5.729
-        ]
-      }
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -381,15 +309,7 @@
       "MaxPitch": 60,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.5,
-          0.5,
-          -5.729
-        ]
-      }
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -404,15 +324,7 @@
       "MaxPitch": 60,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.5,
-          0.5,
-          -5.729
-        ]
-      }
+      "BanHand": true
     }
   ],
   "Weapons": {

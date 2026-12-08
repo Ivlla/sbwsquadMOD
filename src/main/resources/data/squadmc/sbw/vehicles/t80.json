@@ -1,7 +1,7 @@
 {
   "ID": "squadmc:t80",
   "Type": "Tank",
-  "MaxHealth": 1540,
+  "MaxHealth": 3059,
   "MaxEnergy": 5000000,
   "Mass": 60,
   "UpStep": 2.2,
@@ -129,14 +129,6 @@
         "MaxPitch": 10,
         "MinYaw": -45,
         "MaxYaw": 45
-      },
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.0,
-          0.5,
-          -4.95
-        ]
       }
     },
     {
@@ -175,15 +167,7 @@
         "Cannon",
         "MachineGun",
         "SmokeGrenades"
-      ],
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.773,
-          0.5,
-          -4.95
-        ]
-      }
+      ]
     },
     {
       "IsEnclosed": false,
@@ -219,15 +203,7 @@
       },
       "Weapons": [
         "CordMG"
-      ],
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.62,
-          0.5,
-          -4.95
-        ]
-      }
+      ]
     }
   ],
   "Weapons": {
@@ -493,7 +469,7 @@
     "minecraft:mob_attack * 2.5",
     "minecraft:mob_attack_no_aggro * 2",
     "minecraft:mob_projectile * 1.5",
-    "All * 0.21",
+    "All * 0.18",
     "minecraft:explosion * 6",
     "minecraft:player_explosion * 6",
     "superbwarfare:custom_explosion * 2",
@@ -508,8 +484,8 @@
     "superbwarfare:vehicle_strike * 4",
     "@superbwarfare:mortar_shell * 0.5",
     "@superbwarfare:gun_grenade * 1.25",
-    "@#superbwarfare:at_rocket * 1.1",
-    "All - 3"
+    "@#superbwarfare:at_rocket * 3.5",
+    "All - 4"
   ],
   "DestroyInfo": {
     "ExplosionDamage": 200,

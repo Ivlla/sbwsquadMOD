@@ -1,7 +1,7 @@
 {
   "ID": "squadmc:t64",
   "Type": "Tank",
-  "MaxHealth": 1685,
+  "MaxHealth": 1219,
   "MaxEnergy": 5000000,
   "Mass": 42.4,
   "UpStep": 2.2,
@@ -97,14 +97,6 @@
         "MaxPitch": 10,
         "MinYaw": -45,
         "MaxYaw": 45
-      },
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.0,
-          0.5,
-          -5.85
-        ]
       }
     },
     {
@@ -143,15 +135,7 @@
         "Cannon",
         "MachineGun",
         "SmokeGrenades"
-      ],
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.373,
-          0.5,
-          -5.85
-        ]
-      }
+      ]
     },
     {
       "IsEnclosed": false,
@@ -187,15 +171,7 @@
       },
       "Weapons": [
         "CordMG"
-      ],
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.054,
-          0.5,
-          -5.85
-        ]
-      }
+      ]
     }
   ],
   "Weapons": {

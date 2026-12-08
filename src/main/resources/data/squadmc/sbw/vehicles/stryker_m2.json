@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:stryker_m2",
-  "MaxHealth": 915,
+  "MaxHealth": 920,
   "MaxEnergy": 5000000,
   "TurretPos": [
     -0.664887,
@@ -177,15 +177,7 @@
       "MinYaw": -45,
       "MaxYaw": 45,
       "MinPitch": -10,
-      "MaxPitch": 10,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.5,
-          0.5,
-          -5.25
-        ]
-      }
+      "MaxPitch": 10
     },
     {
       "IsEnclosed": true,
@@ -212,15 +204,7 @@
         "Rotation": "Barrel"
       },
       "MinPitch": -10,
-      "MaxPitch": 40,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.5,
-          0.5,
-          -5.25
-        ]
-      }
+      "MaxPitch": 40
     },
     {
       "IsEnclosed": true,
@@ -232,27 +216,16 @@
         -0.9
       ],
       "CameraPos": {
-        "UseFixedCameraPos": true,
-        "Transform": "Vehicle",
-        "Position": [
-          1.65,
-          2.3,
-          -0.8
+        "UseSimulate3P": true,
+        "Simulate3PPos": [
+          6,
+          1
         ]
       },
-      "MinPitch": -15,
-      "MaxPitch": 20,
+      "MinPitch": -60,
+      "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.5,
-          0.5,
-          -5.25
-        ]
-      },
-      "Orientation": -90.0
+      "MaxYaw": 95
     },
     {
       "IsEnclosed": true,
@@ -265,27 +238,16 @@
         -0.9
       ],
       "CameraPos": {
-        "UseFixedCameraPos": true,
-        "Transform": "Vehicle",
-        "Position": [
-          1.65,
-          2.3,
-          -1.9
+        "UseSimulate3P": true,
+        "Simulate3PPos": [
+          6,
+          1
         ]
       },
-      "MinPitch": -15,
-      "MaxPitch": 20,
+      "MinPitch": -60,
+      "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0,
-          0.5,
-          -5.25
-        ]
-      },
-      "Orientation": -90.0
+      "MaxYaw": 95
     },
     {
       "IsEnclosed": true,
@@ -297,27 +259,16 @@
         -0.9
       ],
       "CameraPos": {
-        "UseFixedCameraPos": true,
-        "Transform": "Vehicle",
-        "Position": [
-          1.65,
-          2.3,
-          -3.0
+        "UseSimulate3P": true,
+        "Simulate3PPos": [
+          6,
+          1
         ]
       },
-      "MinPitch": -15,
-      "MaxPitch": 20,
+      "MinPitch": -60,
+      "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.5,
-          0.5,
-          -5.25
-        ]
-      },
-      "Orientation": -90.0
+      "MaxYaw": 95
     },
     {
       "IsEnclosed": true,
@@ -329,27 +280,17 @@
         -2.1
       ],
       "CameraPos": {
-        "UseFixedCameraPos": true,
-        "Transform": "Vehicle",
-        "Position": [
-          -1.65,
-          2.3,
-          -0.8
+        "UseSimulate3P": true,
+        "Simulate3PPos": [
+          6,
+          1
         ]
       },
-      "Orientation": 90.0,
-      "MinPitch": -15,
-      "MaxPitch": 20,
+      "Orientation": 90,
+      "MinPitch": -60,
+      "MaxPitch": 60,
       "MinYaw": -85,
-      "MaxYaw": 85,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.75,
-          0.5,
-          -5.25
-        ]
-      }
+      "MaxYaw": 85
     },
     {
       "IsEnclosed": true,
@@ -361,27 +302,17 @@
         -2.1
       ],
       "CameraPos": {
-        "UseFixedCameraPos": true,
-        "Transform": "Vehicle",
-        "Position": [
-          -1.65,
-          2.3,
-          -1.9
+        "UseSimulate3P": true,
+        "Simulate3PPos": [
+          6,
+          1
         ]
       },
-      "Orientation": 90.0,
-      "MinPitch": -15,
-      "MaxPitch": 20,
+      "Orientation": -90,
+      "MinPitch": -60,
+      "MaxPitch": 60,
       "MinYaw": -85,
-      "MaxYaw": 85,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.75,
-          0.5,
-          -5.25
-        ]
-      }
+      "MaxYaw": 85
     },
     {
       "IsEnclosed": true,
@@ -393,27 +324,16 @@
         -3.25
       ],
       "CameraPos": {
-        "UseFixedCameraPos": true,
-        "Transform": "Vehicle",
-        "Position": [
-          -1.65,
-          2.3,
-          -3.0
+        "UseSimulate3P": true,
+        "Simulate3PPos": [
+          6,
+          1
         ]
       },
-      "MinPitch": -15,
-      "MaxPitch": 20,
+      "MinPitch": -60,
+      "MaxPitch": 60,
       "MinYaw": -85,
-      "MaxYaw": 85,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0,
-          0.5,
-          -5.25
-        ]
-      },
-      "Orientation": 90.0
+      "MaxYaw": 85
     }
   ],
   "EngineType": "Wheel",

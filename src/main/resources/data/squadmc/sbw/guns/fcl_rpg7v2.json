@@ -41,7 +41,7 @@
    "Ammo": "squadmc:fcl_rpg7v2_pg7vr",
    "Projectile": "superbwarfare:rpg_rocket_standard",
    "Override": {
-    "Damage": 550,
+    "Damage": 700,
     "ExplosionDamage": 60,
     "ExplosionRadius": 5,
     "Velocity": 3.15,
