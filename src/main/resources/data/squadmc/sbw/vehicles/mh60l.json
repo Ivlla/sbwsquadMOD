@@ -136,7 +136,15 @@
       "Weapons": [
         "Hellfire",
         "Rocket"
-      ]
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -4.35,
+          0.5,
+          3.1
+        ]
+      }
     },
     {
       "HasThermalImaging": false,
@@ -164,7 +172,15 @@
       "MaxYaw": 75,
       "Weapons": [
         "Hellfire2"
-      ]
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          4.35,
+          0.5,
+          3.1
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -182,7 +198,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          4.35,
+          0.5,
+          1.9
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -200,7 +224,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -4.35,
+          0.5,
+          1.9
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -218,7 +250,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          4.35,
+          0.5,
+          1.9
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -236,7 +276,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          4.35,
+          0.5,
+          0.3
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -254,7 +302,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -4.35,
+          0.5,
+          0.3
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -272,7 +328,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          4.35,
+          0.5,
+          -1.45
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -290,7 +354,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -4.35,
+          0.5,
+          -1.45
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -308,7 +380,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          4.35,
+          0.5,
+          0.3
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -326,7 +406,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -4.35,
+          0.5,
+          0.3
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -344,7 +432,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          4.35,
+          0.5,
+          -1.45
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -362,7 +458,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -4.35,
+          0.5,
+          -1.45
+        ]
+      }
     }
   ],
   "Weapons": {

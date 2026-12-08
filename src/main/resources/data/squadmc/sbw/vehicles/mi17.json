@@ -139,7 +139,15 @@
           -10
         ]
       },
-      "CanRotateHead": false
+      "CanRotateHead": false,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.85,
+          0.5,
+          2.86
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -164,7 +172,15 @@
       "MinPitch": -65,
       "MaxPitch": 15,
       "MinYaw": -75,
-      "MaxYaw": 75
+      "MaxYaw": 75,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.85,
+          0.5,
+          2.86
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -188,7 +204,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.85,
+          0.5,
+          0.4
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -212,7 +236,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.85,
+          0.5,
+          0.4
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -236,7 +268,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.85,
+          0.5,
+          -0.4
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -260,7 +300,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.85,
+          0.5,
+          -0.4
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -284,7 +332,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.85,
+          0.5,
+          -1.2
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -308,7 +364,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.85,
+          0.5,
+          -1.2
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -332,7 +396,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.85,
+          0.5,
+          -2.0
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -356,7 +428,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.85,
+          0.5,
+          -2.0
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -380,7 +460,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.85,
+          0.5,
+          -2.8
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -404,7 +492,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.85,
+          0.5,
+          -2.8
+        ]
+      }
     }
   ],
   "EngineType": "Helicopter",

@@ -31,7 +31,15 @@
       "Pose": "Tow",
       "Weapons": [
         "TOW"
-      ]
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.5,
+          0.5,
+          -2.7
+        ]
+      }
     }
   ],
   "Weapons": {

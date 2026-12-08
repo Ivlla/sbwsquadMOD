@@ -16,7 +16,15 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95
+      "MaxYaw": 95,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.6,
+          0.5,
+          -0.125
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -29,7 +37,15 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95
+      "MaxYaw": 95,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.6,
+          0.5,
+          -0.909
+        ]
+      }
     }
   ],
   "EngineType": "Wheel",

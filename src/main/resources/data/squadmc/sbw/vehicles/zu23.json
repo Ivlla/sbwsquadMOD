@@ -29,7 +29,15 @@
         "Direction": "Barrel"
       },
       "MinPitch": -5,
-      "MaxPitch": 85
+      "MaxPitch": 85,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.7,
+          0.5,
+          -2.7
+        ]
+      }
     }
   ],
   "Weapons": {

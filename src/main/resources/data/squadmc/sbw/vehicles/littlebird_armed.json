@@ -89,9 +89,9 @@
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
-          1.503609,
-          0.110425,
-          0.152315
+          -1.429,
+          0.5,
+          -0.123
         ]
       }
     },
@@ -115,7 +115,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.429,
+          0.5,
+          -0.123
+        ]
+      }
     }
   ],
   "Weapons": {

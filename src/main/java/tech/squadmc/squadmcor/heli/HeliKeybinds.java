@@ -13,17 +13,17 @@ import tech.squadmc.squadmcor.squadmc;
 /** Клавиша двигателя вертолёта: удерживать, чтобы запустить или заглушить. */
 @Mod.EventBusSubscriber(modid = squadmc.MODID, value = Dist.CLIENT, bus = Mod.EventBusSubscriber.Bus.MOD)
 public final class HeliKeybinds {
-    public static final KeyMapping ENGINE_TOGGLE = new KeyMapping(
-            "key.squadmc.engine_toggle",
+    public static final KeyMapping ENGINE_START = new KeyMapping(
+            "key.squadmc.engine_start",
             KeyConflictContext.IN_GAME,
             InputConstants.Type.KEYSYM,
-            GLFW.GLFW_KEY_H,
+            GLFW.GLFW_KEY_R,
             "key.categories.squadmc_heli");
 
     private HeliKeybinds() {}
 
     @SubscribeEvent
     public static void onRegisterKeys(RegisterKeyMappingsEvent event) {
-        event.register(ENGINE_TOGGLE);
+        event.register(ENGINE_START);
     }
 }

@@ -28,6 +28,8 @@ import net.minecraftforge.fml.common.Mod;
 import org.lwjgl.glfw.GLFW;
 import tech.squadmc.squadmcor.heli.entity.vehicle.engine.EngineControl;
 import tech.squadmc.squadmcor.squadmc;
+import tech.squadmc.squadmcor.client.SpikeClient;
+import tech.squadmc.squadmcor.network.SpikeNetwork;
 
 import javax.annotation.Nullable;
 import java.util.Map;
@@ -47,7 +49,7 @@ public final class ThermalVision {
     private static final float LIT_ITEM_HEAT = 0.9F;
 
     public static final KeyMapping TOGGLE = new KeyMapping("key.squadmc.thermal", KeyConflictContext.IN_GAME,
-            InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_B, "key.categories.squadmc_heli");
+            InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_Y, "key.categories.squadmc_heli");
 
     private static final Map<VehicleEntity, Float> VEHICLE_HEAT = new WeakHashMap<>();
     @Nullable
@@ -139,8 +141,13 @@ public final class ThermalVision {
             }
 
             ThermalSight available = sightFor(mc.player);
+            // Прицел Спайка: тепловизор хранится на самом оружии (NBT), поэтому при каждом заходе
+            // в прицел он сам включается, если в прошлый раз был включён.
+            boolean spike = available == null && SpikeClient.isScoped();
             while (TOGGLE.consumeClick()) {
-                if (active != null) {
+                if (spike) {
+                    toggleSpike(mc);
+                } else if (active != null) {
                     setActive(mc, null);
                     play(mc, "thermal.flir_off");
                 } else if (available != null) {
@@ -148,7 +155,21 @@ public final class ThermalVision {
                     play(mc, "thermal.flir_on");
                 }
             }
-            if (active != null && active != available) setActive(mc, null);
+            if (spike) {
+                ThermalSight wanted = SpikeNetwork.thermalOn(mc.player.getMainHandItem()) ? ThermalSight.SPIKE : null;
+                if (wanted != active) setActive(mc, wanted);
+            } else if (active != null && active != available) {
+                setActive(mc, null);
+            }
+        }
+
+        private static void toggleSpike(Minecraft mc) {
+            ItemStack stack = mc.player.getMainHandItem();
+            boolean on = !SpikeNetwork.thermalOn(stack);
+            // Сразу у себя, чтобы не ждать ответа сервера; сервер запишет то же самое в настоящий предмет.
+            stack.getOrCreateTag().putBoolean(SpikeNetwork.THERMAL_TAG, on);
+            SpikeNetwork.CHANNEL.sendToServer(new SpikeNetwork.ThermalToggle(mc.player.getInventory().selected, on));
+            play(mc, on ? "thermal.flir_on" : "thermal.flir_off");
         }
 
         @SubscribeEvent

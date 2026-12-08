@@ -1,5 +1,7 @@
 package tech.squadmc.squadmcor.client.hud;
 
+import tech.squadmc.squadmcor.client.hud.RangefinderHud;
+
 import com.atsuishio.superbwarfare.event.ClientEventHandler;
 import com.mojang.blaze3d.systems.RenderSystem;
 import net.minecraft.client.Minecraft;
@@ -76,15 +78,10 @@ public class Btr80ReticleOverlay {
 
     private static void drawDriverHud(GuiGraphics guiGraphics, Minecraft mc, btr80Entity btr, int width, int height) {
         double speed = btr.getDeltaMovement().horizontalDistance() * 72.0D;
-        String speedText = String.format("SPEED: %.0f km/h", speed);
 
-        int healthPercent = (int) ((btr.getHealth() / btr.getMaxHealth()) * 100);
-        String healthText = String.format("HEALTH: %d%%", healthPercent);
 
         int color = 0x66FF00; // Р—РµР»РµРЅС‹Р№ С†РІРµС‚ HUD
 
-        guiGraphics.drawString(mc.font, speedText, 60, height - 40, color, false);
-        guiGraphics.drawString(mc.font, healthText, width - 110, height - 40, color, false);
     }
 
     private static void drawGunnerHud(GuiGraphics guiGraphics, Minecraft mc, Player player, int width, int height) {
@@ -95,7 +92,7 @@ public class Btr80ReticleOverlay {
         String distText = distance > 500 ? "LGR: >500m" : String.format("LGR: %.0fm", distance);
 
         // Р”Р°Р»СЊРЅРѕРјРµСЂ РІС‹РІРѕРґРёС‚СЃСЏ РїРѕРґ С†РµРЅС‚СЂР°Р»СЊРЅС‹Рј РїРµСЂРµРєСЂРµСЃС‚РёРµРј РїСЂРёС†РµР»Р°
-        guiGraphics.drawCenteredString(mc.font, distText, width / 2, height / 2 + 50, color);
+        RangefinderHud.draw(guiGraphics, mc, "btr80", distText, width, height, color);
     }
 
     private static double calculateDistance(Player player) {

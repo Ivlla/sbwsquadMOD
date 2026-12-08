@@ -63,6 +63,21 @@ public final class VehicleRepair {
             return Math.round(100F * health(v) / max(v));
         }
 
+        /** Доля ремонта 0..1 для кольца ремонта. */
+        public float fraction(VehicleEntity v) {
+            return percent(v) / 100F;
+        }
+
+        /** Иконка части в кольце ремонта. */
+        public tech.squadmc.squadmcor.network.RepairProgressPacket.Icon icon(VehicleEntity v) {
+            return switch (this) {
+                case TURRET -> tech.squadmc.squadmcor.network.RepairProgressPacket.Icon.TURRET;
+                case LEFT, RIGHT -> isTracked(v) ? tech.squadmc.squadmcor.network.RepairProgressPacket.Icon.TRACK
+                        : tech.squadmc.squadmcor.network.RepairProgressPacket.Icon.WHEEL;
+                case ENGINE, SUB_ENGINE -> tech.squadmc.squadmcor.network.RepairProgressPacket.Icon.ENGINE;
+            };
+        }
+
         public Component displayName(VehicleEntity v) {
             boolean tracked = isTracked(v);
             String key = switch (this) {

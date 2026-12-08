@@ -117,6 +117,14 @@
           2.172,
           0.273
         ]
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.725,
+          0.5,
+          0.273
+        ]
       }
     },
     {
@@ -139,6 +147,14 @@
           2.172,
           0.273
         ]
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.725,
+          0.5,
+          0.273
+        ]
       }
     },
     {
@@ -153,7 +169,15 @@
         0.531,
         0.7595,
         -0.895
-      ]
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.725,
+          0.5,
+          -0.895
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -167,7 +191,15 @@
         -0.531,
         0.7595,
         -0.895
-      ]
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.725,
+          0.5,
+          -0.895
+        ]
+      }
     }
   ],
   "Weapons": {

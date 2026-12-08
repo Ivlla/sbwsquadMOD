@@ -65,16 +65,11 @@ public class UralRetricleOverlay {
     private static void drawDriverHud(GuiGraphics guiGraphics, Minecraft mc, VehicleEntity vehicle, int width, int height) {
         // Р Р°СЃС‡РµС‚ СЃРєРѕСЂРѕСЃС‚Рё
         double speed = vehicle.getDeltaMovement().horizontalDistance() * 72.0D;
-        String speedText = String.format("SPEED: %.0f km/h", speed);
 
         // Р Р°СЃС‡РµС‚ Р·РґРѕСЂРѕРІСЊСЏ РІ РїСЂРѕС†РµРЅС‚Р°С…
-        int healthPercent = (int) ((vehicle.getHealth() / vehicle.getMaxHealth()) * 100);
-        String healthText = String.format("HEALTH: %d%%", healthPercent);
 
         int color = 0x66FF00; // Р—РµР»РµРЅС‹Р№ С†РІРµС‚ С‚РµРєСЃС‚Р° HUD
 
         // Р’С‹РІРѕРґ РёРЅС„РѕСЂРјР°С†РёРё РЅР° СЌРєСЂР°РЅ (СЃРєРѕСЂРѕСЃС‚СЊ СЃР»РµРІР°, Р·РґРѕСЂРѕРІСЊРµ СЃРїСЂР°РІР°)
-        guiGraphics.drawString(mc.font, speedText, 60, height - 40, color, false);
-        guiGraphics.drawString(mc.font, healthText, width - 110, height - 40, color, false);
     }
 }

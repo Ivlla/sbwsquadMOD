@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:mtlb_zu23",
-  "MaxHealth": 1290,
+  "MaxHealth": 1025,
   "MaxEnergy": 5000000,
   "TurretPos": [
     -0.094,
@@ -106,6 +106,14 @@
         "MaxPitch": 10,
         "MinYaw": -45,
         "MaxYaw": 45
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.3,
+          0.5,
+          -4.6
+        ]
       }
     },
     {
@@ -134,7 +142,15 @@
         "Direction": "Barrel"
       },
       "MinPitch": -5,
-      "MaxPitch": 85
+      "MaxPitch": 85,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.7,
+          0.5,
+          -4.6
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -146,7 +162,15 @@
       ],
       "MinPitch": -10,
       "MaxPitch": 60,
-      "Orientation": -90.0
+      "Orientation": -90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -0.58,
+          0.5,
+          -4.6
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -158,7 +182,15 @@
       ],
       "MinPitch": -10,
       "MaxPitch": 60,
-      "Orientation": -90.0
+      "Orientation": -90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -0.58,
+          0.5,
+          -4.6
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -170,7 +202,15 @@
       ],
       "MinPitch": -10,
       "MaxPitch": 60,
-      "Orientation": -90.0
+      "Orientation": -90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -0.58,
+          0.5,
+          -4.6
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -182,7 +222,15 @@
       ],
       "MinPitch": -10,
       "MaxPitch": 60,
-      "Orientation": 90.0
+      "Orientation": 90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.68,
+          0.5,
+          -4.6
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -194,7 +242,15 @@
       ],
       "MinPitch": -10,
       "MaxPitch": 60,
-      "Orientation": 90.0
+      "Orientation": 90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.68,
+          0.5,
+          -4.6
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -206,7 +262,15 @@
       ],
       "MinPitch": -10,
       "MaxPitch": 60,
-      "Orientation": 90.0
+      "Orientation": 90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.68,
+          0.5,
+          -4.6
+        ]
+      }
     }
   ],
   "EngineType": "Track",

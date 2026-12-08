@@ -25,6 +25,9 @@ import software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache
 import software.bernie.geckolib.core.animation.AnimatableManager;
 import software.bernie.geckolib.util.GeckoLibUtil;
 import tech.squadmc.squadmcor.repair.VehicleRepair.Part;
+import net.minecraftforge.network.PacketDistributor;
+import tech.squadmc.squadmcor.network.ModNetworking;
+import tech.squadmc.squadmcor.network.RepairProgressPacket;
 
 import javax.annotation.Nullable;
 import java.util.function.Consumer;
@@ -73,7 +76,7 @@ public class RepairTorchItem extends Item implements GeoItem {
         VehicleEntity vehicle = target.vehicle;
         if (vehicle.isWreck()) return;
         if (isEnemy(vehicle, player)) {
-            message(player, Component.translatable("message.squadmc.repair.enemy"));
+            progress(player, RepairProgressPacket.Icon.HULL, 1F, RepairProgressPacket.BLOCKED);
             return;
         }
 
@@ -81,21 +84,21 @@ public class RepairTorchItem extends Item implements GeoItem {
         boolean worked;
         if (part != null) {
             VehicleRepair.repairPart(vehicle, part, PART_PER_TICK, target.hit);
-            message(player, Component.translatable("message.squadmc.repair.part", part.displayName(vehicle),
-                    part.percent(vehicle)));
+            progress(player, part.icon(vehicle), part.fraction(vehicle), RepairProgressPacket.REPAIRING);
             worked = true;
         } else {
             float heal = VehicleRepair.torchHullHeal(vehicle, vehicle.getMaxHealth() * HULL_PER_TICK);
             worked = heal > 0F;
+            float hull = vehicle.getHealth() / vehicle.getMaxHealth();
             if (worked) {
                 vehicle.heal(heal);
-                message(player, Component.translatable("message.squadmc.repair.body",
-                        Math.round(100F * vehicle.getHealth() / vehicle.getMaxHealth())));
-            } else if (vehicle.getHealth() < vehicle.getMaxHealth()) {
-                message(player, Component.translatable("message.squadmc.repair.body_limit"));
-            } else {
-                message(player, Component.translatable("message.squadmc.repair.full"));
+                progress(player, RepairProgressPacket.Icon.HULL, vehicle.getHealth() / vehicle.getMaxHealth(),
+                        RepairProgressPacket.REPAIRING);
+            } else if (hull < 1F) {
+                // Корпус выше предела горелки: красное кольцо, чинить дальше можно только на станции.
+                progress(player, RepairProgressPacket.Icon.HULL, hull, RepairProgressPacket.BLOCKED);
             }
+            // Всё целое - ничего не показываем.
         }
         if (worked) effects(server, target.hit, remaining);
     }
@@ -157,8 +160,10 @@ public class RepairTorchItem extends Item implements GeoItem {
         return best;
     }
 
-    private static void message(Player player, Component text) {
-        player.displayClientMessage(text, true);
+    /** Вместо текста над хотбаром: кольцо ремонта у игрока на экране (client.hud.RepairHud). */
+    private static void progress(ServerPlayer player, RepairProgressPacket.Icon icon, float fraction, byte state) {
+        ModNetworking.CHANNEL.send(PacketDistributor.PLAYER.with(() -> player),
+                new RepairProgressPacket(icon, fraction, state));
     }
 
     private static void effects(ServerLevel level, Vec3 pos, int tick) {

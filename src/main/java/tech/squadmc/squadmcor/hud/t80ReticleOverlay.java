@@ -1,5 +1,7 @@
 package tech.squadmc.squadmcor.hud;
 
+import tech.squadmc.squadmcor.client.hud.RangefinderHud;
+
 import com.atsuishio.superbwarfare.event.ClientEventHandler;
 import com.mojang.blaze3d.systems.RenderSystem;
 import net.minecraft.client.Minecraft;
@@ -82,15 +84,10 @@ public class t80ReticleOverlay {
 
     private static void drawDriverHud(GuiGraphics guiGraphics, Minecraft mc, t80Entity t80, int width, int height) {
         double speed = t80.getDeltaMovement().horizontalDistance() * 72.0D;
-        String speedText = String.format("SPEED: %.0f km/h", speed);
 
-        int healthPercent = (int) ((t80.getHealth() / t80.getMaxHealth()) * 100);
-        String healthText = String.format("HEALTH: %d%%", healthPercent);
 
         int color = 0x66FF00;
 
-        guiGraphics.drawString(mc.font, speedText, 60, height - 40, color, false);
-        guiGraphics.drawString(mc.font, healthText, width - 110, height - 40, color, false);
     }
 
     private static void drawCommanderHud(GuiGraphics guiGraphics, Minecraft mc, t80Entity t80, Player player, int width, int height) {
@@ -98,7 +95,7 @@ public class t80ReticleOverlay {
 
         double distance = calculateDistance(player);
         String distText = distance > 800 ? "LGR: >800m" : String.format("LGR: %.0fm", distance);
-        guiGraphics.drawCenteredString(mc.font, distText, width / 2, height / 2 + 50, color);
+        RangefinderHud.draw(guiGraphics, mc, "t80", distText, width, height, color);
     }
 
     private static void drawGunnerHud(GuiGraphics guiGraphics, Minecraft mc, Player player, int width, int height) {
@@ -107,7 +104,7 @@ public class t80ReticleOverlay {
         double distance = calculateDistance(player);
         String distText = distance > 800 ? "LGR: >800m" : String.format("LGR: %.0fm", distance);
 
-        guiGraphics.drawCenteredString(mc.font, distText, width / 2, height / 2 + 50, color);
+        RangefinderHud.draw(guiGraphics, mc, "t80", distText, width, height, color);
     }
 
     private static double calculateDistance(Player player) {

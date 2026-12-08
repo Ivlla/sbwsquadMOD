@@ -151,9 +151,9 @@
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
-          -2.5,
+          2.85,
           0.5,
-          2.5
+          1.4
         ]
       }
     },
@@ -194,9 +194,9 @@
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
-          -2.5,
+          -2.85,
           0.5,
-          3.5625
+          2.9
         ]
       }
     }

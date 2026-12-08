@@ -49,7 +49,7 @@
   "entity.squadmc.venom": "UH-1Y Venom",
   "entity.squadmc.venom_gunship": "UH-1Y Venom (Gunship)",
   "entity.squadmc.venom_door_guns": "UH-1Y Venom (Door Guns)",
-  "key.squadmc.engine_toggle": "Vehicle engine start/stop",
+  "key.squadmc.engine_start": "Vehicle engine start/stop",
   "key.categories.squadmc_heli": "SquadMC Helicopters",
   "entity.squadmc.huey_rockets": "UH-1H Huey (Rockets)",
   "entity.squadmc.huey_door_gunner_m60": "UH-1H Huey (M60 Gunner)",

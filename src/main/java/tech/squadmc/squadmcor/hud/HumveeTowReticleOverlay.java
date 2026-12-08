@@ -1,5 +1,7 @@
 package tech.squadmc.squadmcor.client.hud;
 
+import tech.squadmc.squadmcor.client.hud.RangefinderHud;
+
 import com.atsuishio.superbwarfare.entity.vehicle.base.VehicleEntity;
 import com.atsuishio.superbwarfare.event.ClientEventHandler;
 import com.mojang.blaze3d.systems.RenderSystem;
@@ -89,15 +91,10 @@ public class HumveeTowReticleOverlay {
 
     private static void drawDriverHud(GuiGraphics guiGraphics, Minecraft mc, VehicleEntity vehicle, int width, int height) {
         double speed = vehicle.getDeltaMovement().horizontalDistance() * 72.0D;
-        String speedText = String.format("SPEED: %.0f km/h", speed);
 
-        int healthPercent = (int) ((vehicle.getHealth() / vehicle.getMaxHealth()) * 100);
-        String healthText = String.format("HEALTH: %d%%", healthPercent);
 
         int color = 0x66FF00;
 
-        guiGraphics.drawString(mc.font, speedText, 60, height - 40, color, false);
-        guiGraphics.drawString(mc.font, healthText, width - 110, height - 40, color, false);
     }
 
     private static void drawGunnerHud(GuiGraphics guiGraphics, Minecraft mc, Player player, int width, int height) {
@@ -106,7 +103,7 @@ public class HumveeTowReticleOverlay {
         double distance = calculateDistance(player);
         String distText = distance > 500 ? "LGR: >500m" : String.format("LGR: %.0fm", distance);
 
-        guiGraphics.drawCenteredString(mc.font, distText, width / 2, height / 2 + 50, color);
+        RangefinderHud.draw(guiGraphics, mc, "humveetow", distText, width, height, color);
     }
 
     private static double calculateDistance(Player player) {

@@ -17,7 +17,7 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 
 /**
- * The driver's engine key (default H).
+ * The driver's engine key (default R).
  *
  * Engine off: hold to start - HOLD goes to the server every tick while the key is down, and
  * letting go before the engine catches aborts the start. Engine running: hold for half a second to shut it down.
@@ -102,8 +102,8 @@ public final class EngineKeyHandler {
     }
 
     private static boolean isKeyDown(Minecraft mc) {
-        if (tech.squadmc.squadmcor.heli.HeliKeybinds.ENGINE_TOGGLE.isDown()) return true;
-        InputConstants.Key key = tech.squadmc.squadmcor.heli.HeliKeybinds.ENGINE_TOGGLE.getKey();
+        if (tech.squadmc.squadmcor.heli.HeliKeybinds.ENGINE_START.isDown()) return true;
+        InputConstants.Key key = tech.squadmc.squadmcor.heli.HeliKeybinds.ENGINE_START.getKey();
         return key.getType() == InputConstants.Type.KEYSYM && key.getValue() != InputConstants.UNKNOWN.getValue()
                 && InputConstants.isKeyDown(mc.getWindow().getWindow(), key.getValue());
     }

@@ -1,5 +1,7 @@
 package tech.squadmc.squadmcor.hud;
 
+import tech.squadmc.squadmcor.client.hud.RangefinderHud;
+
 import com.atsuishio.superbwarfare.event.ClientEventHandler;
 import com.mojang.blaze3d.systems.RenderSystem;
 import net.minecraft.client.Minecraft;
@@ -72,7 +74,7 @@ public class towReticleOverlay {
         String distText = distance > 1000 ? "LGR: >1000m" : String.format("LGR: %.0fm", distance);
 
         // РўРµРєСЃС‚ РІС‹РІРѕРґРёС‚СЃСЏ РїРѕ С†РµРЅС‚СЂСѓ СЌРєСЂР°РЅР° С‡СѓС‚СЊ РЅРёР¶Рµ РїРµСЂРµРєСЂРµСЃС‚РёСЏ
-        guiGraphics.drawCenteredString(mc.font, distText, width / 2, height / 2 + 50, color);
+        RangefinderHud.draw(guiGraphics, mc, "tow", distText, width, height, color);
     }
 
     private static double calculateDistance(Player player) {

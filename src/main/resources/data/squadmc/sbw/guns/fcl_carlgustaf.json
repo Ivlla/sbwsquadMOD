@@ -2,7 +2,7 @@
  "Spread": 4,
  "RecoilX": 0.008,
  "RecoilY": 0.018,
- "Damage": 350,
+ "Damage": 420,
  "Projectile": "superbwarfare:rpg_rocket_standard",
  "ExplosionDamage": 60,
  "ExplosionRadius": 6,
@@ -24,7 +24,7 @@
    "Ammo": "squadmc:fcl_carlgustaf_heat551crs",
    "Projectile": "superbwarfare:rpg_rocket_standard",
    "Override": {
-    "Damage": 350,
+    "Damage": 420,
     "ExplosionDamage": 60,
     "ExplosionRadius": 6,
     "Velocity": 5.5,
@@ -41,7 +41,7 @@
    "Ammo": "squadmc:fcl_carlgustaf_heat758",
    "Projectile": "superbwarfare:rpg_rocket_standard",
    "Override": {
-    "Damage": 700,
+    "Damage": 560,
     "ExplosionDamage": 70,
     "ExplosionRadius": 5,
     "Velocity": 3.15,
@@ -58,7 +58,7 @@
    "Ammo": "squadmc:fcl_carlgustaf_hedp502",
    "Projectile": "superbwarfare:rpg_rocket_standard",
    "Override": {
-    "Damage": 350,
+    "Damage": 300,
     "ExplosionDamage": 120,
     "ExplosionRadius": 8,
     "Velocity": 5.5,

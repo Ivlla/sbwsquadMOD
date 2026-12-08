@@ -54,7 +54,9 @@ public enum ThermalSight {
     /** FLIR Venom: чёрное — горячее. */
     HELI_BLACK("heli_black", "FLIR"),
     /** FLIR NH90: голубовато-белый. */
-    HELI_BLUE("heli_blue", "FLIR");
+    HELI_BLUE("heli_blue", "FLIR"),
+    /** ПТРК Spike: тот же экран, что у Абрамса (зелёный люминофор). */
+    SPIKE("abrams_tis", "TIS");
 
     private static final Map<String, ThermalSight> VEHICLES = Map.ofEntries(
             Map.entry("m1a2", ABRAMS_TIS),

@@ -186,7 +186,15 @@
       "IsEnclosed": true,
       "Weapons": [
         "Rocket"
-      ]
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.85,
+          0.5,
+          2.8
+        ]
+      }
     },
     {
       "HasThermalImaging": false,
@@ -211,7 +219,15 @@
       "MinYaw": -75,
       "MaxYaw": 75,
       "BanHand": true,
-      "IsEnclosed": true
+      "IsEnclosed": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.85,
+          0.5,
+          2.8
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -239,7 +255,15 @@
         "MinigunRight"
       ],
       "Crosshair": "@Empty",
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.85,
+          0.5,
+          -0.4
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -267,7 +291,15 @@
         "MinigunLeft"
       ],
       "Crosshair": "@Empty",
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.85,
+          0.5,
+          -0.4
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -284,7 +316,15 @@
       "MinYaw": -75,
       "MaxYaw": 75,
       "BanHand": true,
-      "IsEnclosed": true
+      "IsEnclosed": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.85,
+          0.5,
+          1.2
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -301,7 +341,15 @@
       "MinYaw": -75,
       "MaxYaw": 75,
       "BanHand": true,
-      "IsEnclosed": true
+      "IsEnclosed": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.85,
+          0.5,
+          1.2
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -318,7 +366,15 @@
       "MinYaw": -75,
       "MaxYaw": 75,
       "BanHand": true,
-      "IsEnclosed": true
+      "IsEnclosed": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.85,
+          0.5,
+          1.2
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -334,7 +390,15 @@
       "MinPitch": -50,
       "MaxPitch": 15,
       "MinYaw": -75,
-      "MaxYaw": 75
+      "MaxYaw": 75,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.85,
+          0.5,
+          0.8
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -350,7 +414,15 @@
       "MinPitch": -50,
       "MaxPitch": 15,
       "MinYaw": -75,
-      "MaxYaw": 75
+      "MaxYaw": 75,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.85,
+          0.5,
+          0.8
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -366,7 +438,15 @@
       "MinPitch": -50,
       "MaxPitch": 15,
       "MinYaw": -75,
-      "MaxYaw": 75
+      "MaxYaw": 75,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.85,
+          0.5,
+          0.2
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -382,7 +462,15 @@
       "MinPitch": -50,
       "MaxPitch": 15,
       "MinYaw": -75,
-      "MaxYaw": 75
+      "MaxYaw": 75,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.85,
+          0.5,
+          0.2
+        ]
+      }
     }
   ],
   "EngineType": "Helicopter",

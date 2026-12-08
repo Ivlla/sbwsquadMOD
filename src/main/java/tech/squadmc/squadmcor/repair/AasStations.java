@@ -52,9 +52,14 @@ public final class AasStations {
             if (!(entity instanceof VehicleEntity vehicle) || vehicle.isWreck()) continue;
             if (VehicleRepair.isFullyRepaired(vehicle) || !nearServiceBlock(level, vehicle)) continue;
             VehicleRepair.repairAll(vehicle, REPAIR_PER_SECOND);
-            if (vehicle.getFirstPassenger() instanceof Player driver) {
-                driver.displayClientMessage(Component.translatable("message.squadmc.repair.station",
-                        Math.round(100F * vehicle.getHealth() / vehicle.getMaxHealth())), true);
+            if (vehicle.getFirstPassenger() instanceof net.minecraft.server.level.ServerPlayer driver) {
+                // Вместо текста над хотбаром - кольцо ремонта с иконкой регена (белый плюс).
+                tech.squadmc.squadmcor.network.ModNetworking.CHANNEL.send(
+                        net.minecraftforge.network.PacketDistributor.PLAYER.with(() -> driver),
+                        new tech.squadmc.squadmcor.network.RepairProgressPacket(
+                                tech.squadmc.squadmcor.network.RepairProgressPacket.Icon.REGEN,
+                                vehicle.getHealth() / vehicle.getMaxHealth(),
+                                tech.squadmc.squadmcor.network.RepairProgressPacket.REPAIRING));
             }
         }
     }

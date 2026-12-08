@@ -1,5 +1,7 @@
 package tech.squadmc.squadmcor.client.hud;
 
+import tech.squadmc.squadmcor.client.hud.RangefinderHud;
+
 import com.atsuishio.superbwarfare.entity.vehicle.base.VehicleEntity;
 import com.atsuishio.superbwarfare.event.ClientEventHandler;
 import com.mojang.blaze3d.systems.RenderSystem;
@@ -66,9 +68,6 @@ public class Bmp2mReticleOverlay {
 
     private static void drawDriverHud(GuiGraphics graphics, Minecraft mc, VehicleEntity vehicle, int width, int height) {
         double speed = vehicle.getDeltaMovement().horizontalDistance() * 72.0;
-        int health = (int) (vehicle.getHealth() / vehicle.getMaxHealth() * 100);
-        graphics.drawString(mc.font, String.format("SPEED: %.0f km/h", speed), 60, height - 40, 0x66FF00, false);
-        graphics.drawString(mc.font, String.format("HEALTH: %d%%", health), width - 110, height - 40, 0x66FF00, false);
     }
 
     private static void drawRange(GuiGraphics graphics, Minecraft mc, Player player, int width, int height) {
@@ -77,6 +76,6 @@ public class Bmp2mReticleOverlay {
                 ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, player));
         double distance = eye.distanceTo(hit.getLocation());
         String text = distance > 500 ? "LGR: >500m" : String.format("LGR: %.0fm", distance);
-        graphics.drawCenteredString(mc.font, text, width / 2, height / 2 + 50, 0x66FF00);
+        RangefinderHud.draw(graphics, mc, "bmp2m", text, width, height, 0x66FF00);
     }
 }

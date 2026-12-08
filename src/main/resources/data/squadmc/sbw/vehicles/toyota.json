@@ -107,7 +107,15 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95
+      "MaxYaw": 95,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.77,
+          0.5,
+          0.25
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -121,7 +129,15 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95
+      "MaxYaw": 95,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.77,
+          0.5,
+          0.25
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -135,7 +151,15 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95
+      "MaxYaw": 95,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.77,
+          0.5,
+          -0.9
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -149,11 +173,20 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95
+      "MaxYaw": 95,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0,
+          0.5,
+          -4.69
+        ]
+      }
     },
     {
       "IsEnclosed": false,
       "Transform": "Vehicle",
+      "BanHand": true,
       "Position": [
         -0.5,
         0.3,
@@ -162,7 +195,15 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95
+      "MaxYaw": 95,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.77,
+          0.5,
+          -0.9
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -176,7 +217,15 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -85,
-      "MaxYaw": 85
+      "MaxYaw": 85,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.77,
+          0.5,
+          -2.1
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -190,7 +239,15 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -85,
-      "MaxYaw": 85
+      "MaxYaw": 85,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.77,
+          0.5,
+          -2.1
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -203,7 +260,15 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -85,
-      "MaxYaw": 85
+      "MaxYaw": 85,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0,
+          0.5,
+          -4.69
+        ]
+      }
     }
   ],
   "Weapons": {

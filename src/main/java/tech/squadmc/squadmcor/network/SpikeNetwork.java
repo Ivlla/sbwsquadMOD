@@ -17,7 +17,7 @@ import java.util.function.Supplier;
 import java.util.UUID;
 
 public final class SpikeNetwork {
-    private static final String VERSION = "2";
+    private static final String VERSION = "3";
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
             new ResourceLocation(squadmc.MODID, "spike_control"),
             () -> VERSION, VERSION::equals, VERSION::equals);
@@ -31,6 +31,39 @@ public final class SpikeNetwork {
         CHANNEL.messageBuilder(ShotFired.class, 1, NetworkDirection.PLAY_TO_CLIENT)
                 .encoder(ShotFired::encode).decoder(ShotFired::decode)
                 .consumerMainThread(ShotFired::handle).add();
+        CHANNEL.messageBuilder(ThermalToggle.class, 2, NetworkDirection.PLAY_TO_SERVER)
+                .encoder(ThermalToggle::encode).decoder(ThermalToggle::decode)
+                .consumerMainThread(ThermalToggle::handle).add();
+    }
+
+    /** NBT-флаг на самом Спайке: включён ли тепловизор. Оружие помнит его между заходами в прицел. */
+    public static final String THERMAL_TAG = "SquadSpikeThermal";
+
+    public static boolean thermalOn(net.minecraft.world.item.ItemStack stack) {
+        return stack.hasTag() && stack.getTag().getBoolean(THERMAL_TAG);
+    }
+
+    /** Клиент - серверу: игрок включил или выключил тепловизор Спайка в слоте хотбара. */
+    public record ThermalToggle(int slot, boolean on) {
+        private static void encode(ThermalToggle message, FriendlyByteBuf buffer) {
+            buffer.writeVarInt(message.slot);
+            buffer.writeBoolean(message.on);
+        }
+
+        private static ThermalToggle decode(FriendlyByteBuf buffer) {
+            return new ThermalToggle(buffer.readVarInt(), buffer.readBoolean());
+        }
+
+        private static void handle(ThermalToggle message, Supplier<NetworkEvent.Context> context) {
+            ServerPlayer sender = context.get().getSender();
+            if (sender != null && message.slot >= 0 && message.slot < 9) {
+                var stack = sender.getInventory().getItem(message.slot);
+                if (stack.getItem() instanceof tech.squadmc.squadmcor.item.SpikeItem) {
+                    stack.getOrCreateTag().putBoolean(THERMAL_TAG, message.on);
+                }
+            }
+            context.get().setPacketHandled(true);
+        }
     }
 
     // Only input state is sent. Position, look direction, damage and ownership

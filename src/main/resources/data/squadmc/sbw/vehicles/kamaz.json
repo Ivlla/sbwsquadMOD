@@ -135,7 +135,15 @@
       "MaxPitch": 60,
       "MinYaw": -95,
       "MaxYaw": 95,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.917,
+          0.5,
+          2.65
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -149,7 +157,15 @@
       "MaxPitch": 60,
       "MinYaw": -95,
       "MaxYaw": 95,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.917,
+          0.5,
+          2.65
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -163,7 +179,15 @@
       "MaxPitch": 60,
       "MinYaw": -95,
       "MaxYaw": 95,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.917,
+          0.5,
+          2.65
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -177,7 +201,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.85,
+          0.5,
+          -5.05
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -191,7 +223,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -0.85,
+          0.5,
+          -5.05
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -205,7 +245,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.85,
+          0.5,
+          -5.05
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -219,7 +267,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -0.85,
+          0.5,
+          -5.05
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -233,7 +289,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.85,
+          0.5,
+          -5.05
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -247,7 +311,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -0.85,
+          0.5,
+          -5.05
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -261,7 +333,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.85,
+          0.5,
+          -5.05
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -275,7 +355,15 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true
+      "BanHand": true,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -0.85,
+          0.5,
+          -5.05
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -288,7 +376,15 @@
       "MinPitch": -50,
       "MaxPitch": 15,
       "MinYaw": -75,
-      "MaxYaw": 75
+      "MaxYaw": 75,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.85,
+          0.5,
+          -5.05
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -301,7 +397,15 @@
       "MinPitch": -50,
       "MaxPitch": 15,
       "MinYaw": -75,
-      "MaxYaw": 75
+      "MaxYaw": 75,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -0.85,
+          0.5,
+          -5.05
+        ]
+      }
     }
   ],
   "EngineType": "Wheel",

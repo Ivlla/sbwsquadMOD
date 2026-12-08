@@ -31,18 +31,24 @@ import java.util.UUID;
 
 @Mod.EventBusSubscriber(modid = squadmc.MODID, value = Dist.CLIENT)
 public final class SpikeClient {
-    private static final ResourceLocation HUD = sbw("javelin_hud");
-    private static final ResourceLocation TOP = sbw("top");
-    private static final ResourceLocation LOADED = sbw("missile_green");
-    private static final ResourceLocation EMPTY = sbw("missile_red");
+    // Прицел Спайка - свои картинки мода: assets/squadmc/textures/overlay/spike/*.png
+    private static final ResourceLocation HUD = spike("spike_hud");
+    private static final ResourceLocation TOP = spike("top");
+    private static final ResourceLocation LOADED = spike("missile_green");
+    private static final ResourceLocation EMPTY = spike("missile_red");
     private static boolean wasHolding;
     private static boolean shotLatched;
     private static boolean seekVisible;
 
     private SpikeClient() {}
 
-    private static ResourceLocation sbw(String name) {
-        return new ResourceLocation("superbwarfare", "textures/overlay/javelin/" + name + ".png");
+    private static ResourceLocation spike(String name) {
+        return new ResourceLocation(squadmc.MODID, "textures/overlay/spike/" + name + ".png");
+    }
+
+    /** Игрок смотрит в прицел Спайка (для тепловизора). */
+    public static boolean isScoped() {
+        return inScope(Minecraft.getInstance());
     }
 
     private static boolean inScope(Minecraft mc) {

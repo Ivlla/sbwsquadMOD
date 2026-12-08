@@ -137,10 +137,7 @@ public final class HeliClientFx {
         if (mc.screen != null || !(mc.player.getVehicle() instanceof com.atsuishio.superbwarfare.entity.vehicle.base.VehicleEntity heli)
                 || heli.getFirstPassenger() != mc.player || !EngineControl.appliesTo(heli)) return;
         byte state = EngineControl.state(heli);
-        if (state == EngineControl.OFF) {
-            mc.gui.setOverlayMessage(Component.translatable("message.squadmc.heli_engine_hold",
-                    HeliKeybinds.ENGINE_TOGGLE.getTranslatedKeyMessage()), false);
-        } else if (state == EngineControl.STARTING) {
+        if (state == EngineControl.STARTING) {
             int percent = Math.round(EngineKeyHandler.startProgress(heli, 0F) * 100F);
             mc.gui.setOverlayMessage(Component.translatable("message.squadmc.heli_engine_starting", percent), false);
         }

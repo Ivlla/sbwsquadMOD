@@ -53,7 +53,15 @@
         0.75,
         0.8,
         1
-      ]
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          2.0,
+          0.5,
+          -0.2
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -63,7 +71,15 @@
         -1.2
       ],
       "MinYaw": -90,
-      "MaxYaw": 90
+      "MaxYaw": 90,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -2.0,
+          0.5,
+          -1.2
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -73,7 +89,15 @@
         -1.2
       ],
       "MinYaw": -90,
-      "MaxYaw": 90
+      "MaxYaw": 90,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          2.0,
+          0.5,
+          -1.2
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -83,7 +107,15 @@
         -2.2
       ],
       "MinYaw": -90,
-      "MaxYaw": 90
+      "MaxYaw": 90,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -2.0,
+          0.5,
+          -2.2
+        ]
+      }
     },
     {
       "Transform": "Vehicle",
@@ -93,7 +125,15 @@
         -2.2
       ],
       "MinYaw": -90,
-      "MaxYaw": 90
+      "MaxYaw": 90,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          2.0,
+          0.5,
+          -2.2
+        ]
+      }
     }
   ],
   "TurretPos": [

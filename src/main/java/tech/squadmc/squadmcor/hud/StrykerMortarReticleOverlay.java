@@ -68,15 +68,10 @@ public class StrykerMortarReticleOverlay {
 
     private static void drawDriverHud(GuiGraphics guiGraphics, Minecraft mc, StrykerMortalEntity stryker_mortar, int width, int height) {
         double speed = stryker_mortar.getDeltaMovement().horizontalDistance() * 72.0D;
-        String speedText = String.format("SPEED: %.0f km/h", speed);
 
-        int healthPercent = (int) ((stryker_mortar.getHealth() / stryker_mortar.getMaxHealth()) * 100);
-        String healthText = String.format("HEALTH: %d%%", healthPercent);
 
         int color = 0x1B8C31;
 
-        guiGraphics.drawString(mc.font, speedText, 60, height - 40, color, false);
-        guiGraphics.drawString(mc.font, healthText, width - 110, height - 40, color, false);
     }
 
     private static void drawStrykerHud(GuiGraphics guiGraphics, Minecraft mc, StrykerMortalEntity stryker_mortar, Player player, int width, int height) {

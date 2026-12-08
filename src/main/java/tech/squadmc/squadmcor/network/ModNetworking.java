@@ -6,7 +6,7 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import tech.squadmc.squadmcor.squadmc;
 
 public class ModNetworking {
-    private static final String PROTOCOL_VERSION = "4";
+    private static final String PROTOCOL_VERSION = "5";
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
             new ResourceLocation(squadmc.MODID, "main"),
             () -> PROTOCOL_VERSION,
@@ -35,5 +35,6 @@ public class ModNetworking {
                 tech.squadmc.squadmcor.heli.HeliFirePacket::toBytes,
                 tech.squadmc.squadmcor.heli.HeliFirePacket::new,
                 tech.squadmc.squadmcor.heli.HeliFirePacket::handle);
+        CHANNEL.registerMessage(packetId++, RepairProgressPacket.class, RepairProgressPacket::toBytes, RepairProgressPacket::new, RepairProgressPacket::handle);
     }
 }

@@ -1,7 +1,7 @@
 {
   "ID": "squadmc:m1a2",
   "Type": "Tank",
-  "MaxHealth": 942,
+  "MaxHealth": 1320,
   "MaxEnergy": 5000000,
   "Mass": 60,
   "UpStep": 2.25,
@@ -159,7 +159,15 @@
       "MinYaw": 0,
       "MaxYaw": 0,
       "MinPitch": 0,
-      "MaxPitch": 0
+      "MaxPitch": 0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0,
+          0.5,
+          -5.888
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -191,7 +199,15 @@
         "Cannon",
         "MachineGun",
         "SmokeGrenades"
-      ]
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -0.75,
+          0.5,
+          -5.888
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -227,7 +243,15 @@
       },
       "Weapons": [
         "PassengerMachineGun"
-      ]
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -0.75,
+          0.5,
+          -5.888
+        ]
+      }
     }
   ],
   "Weapons": {

@@ -131,7 +131,15 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95
+      "MaxYaw": 95,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          2.116,
+          0.5,
+          2.828
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -145,7 +153,15 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95
+      "MaxYaw": 95,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -2.116,
+          0.5,
+          2.828
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -159,7 +175,15 @@
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
-      "MaxYaw": 95
+      "MaxYaw": 95,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.063,
+          0.5,
+          -5.388
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -174,7 +198,15 @@
       "MaxPitch": 60,
       "MinYaw": -95,
       "MaxYaw": 95,
-      "Orientation": -90.0
+      "Orientation": -90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.063,
+          0.5,
+          -5.388
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -189,7 +221,15 @@
       "MaxPitch": 60,
       "MinYaw": -95,
       "MaxYaw": 95,
-      "Orientation": -90.0
+      "Orientation": -90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.063,
+          0.5,
+          -5.388
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -204,7 +244,15 @@
       "MaxPitch": 60,
       "MinYaw": -95,
       "MaxYaw": 95,
-      "Orientation": -90.0
+      "Orientation": -90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.063,
+          0.5,
+          -5.388
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -219,7 +267,15 @@
       "MaxPitch": 60,
       "MinYaw": -95,
       "MaxYaw": 95,
-      "Orientation": 90.0
+      "Orientation": 90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.063,
+          0.5,
+          -5.388
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -234,7 +290,15 @@
       "MaxPitch": 60,
       "MinYaw": -95,
       "MaxYaw": 95,
-      "Orientation": 90.0
+      "Orientation": 90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.063,
+          0.5,
+          -5.388
+        ]
+      }
     }
   ],
   "EngineType": "Wheel",
@@ -320,7 +384,7 @@
   },
   "EngineSound": "superbwarfare:truck_engine",
   "HornSound": "superbwarfare:truck_horn",
-  "HudType": "@Land",
+  "HudType": "@Empty",
   "TerrainCompat": [
     [
       1.1875,

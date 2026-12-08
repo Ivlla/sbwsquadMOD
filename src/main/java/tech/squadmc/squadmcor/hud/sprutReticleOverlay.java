@@ -1,5 +1,7 @@
 package tech.squadmc.squadmcor.hud;
 
+import tech.squadmc.squadmcor.client.hud.RangefinderHud;
+
 import com.atsuishio.superbwarfare.event.ClientEventHandler;
 import com.mojang.blaze3d.systems.RenderSystem;
 import net.minecraft.client.Minecraft;
@@ -103,28 +105,23 @@ public class sprutReticleOverlay {
 
     private static void drawDriverHud(GuiGraphics guiGraphics, Minecraft mc, sprutEntity sprut, int width, int height) {
         double speed = sprut.getDeltaMovement().horizontalDistance() * 72.0D;
-        String speedText = String.format("SPD: %.0f mph", speed);
 
-        int healthPercent = (int) ((sprut.getHealth() / sprut.getMaxHealth()) * 100);
-        String healthText = String.format("SYS: %d%%", healthPercent);
 
         int color = 0x66FF00; // РћСЂР°РЅР¶РµРІРѕ-РєСЂР°СЃРЅС‹Р№ С†РІРµС‚ РёРЅРґРёРєР°С‚РѕСЂРѕРІ
 
-        guiGraphics.drawString(mc.font, speedText, 60, height - 40, color, false);
-        guiGraphics.drawString(mc.font, healthText, width - 110, height - 40, color, false);
     }
     private static void drawCommanderHud(GuiGraphics guiGraphics, Minecraft mc, sprutEntity sprut, Player player, int width, int height) {
         int color = 0x66FF00;
         double distance = calculateDistance(player);
         String distText = distance > 1200 ? "LRF: >1200m" : String.format("LRF: %.0fm", distance);
-        guiGraphics.drawCenteredString(mc.font, distText, width / 2, height / 2 + 50, color);
+        RangefinderHud.draw(guiGraphics, mc, "sprut", distText, width, height, color);
     }
 
     private static void drawGunnerHud(GuiGraphics guiGraphics, Minecraft mc, Player player, int width, int height) {
         int color = 0x66FF000;
         double distance = calculateDistance(player);
         String distText = distance > 1000 ? "LRF: >1000Рј" : String.format("LRF: %.0fРј", distance);
-        guiGraphics.drawCenteredString(mc.font, distText, width / 2, height / 2 + 50, color);
+        RangefinderHud.draw(guiGraphics, mc, "sprut", distText, width, height, color);
     }
 
     private static double calculateDistance(Player player) {

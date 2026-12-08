@@ -29,7 +29,15 @@
       "CanRotateBody": false,
       "Weapons": [
         "MachineGun"
-      ]
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0,
+          0.5,
+          -2.7
+        ]
+      }
     }
   ],
   "Weapons": {

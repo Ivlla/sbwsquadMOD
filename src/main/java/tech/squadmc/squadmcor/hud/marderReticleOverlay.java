@@ -1,5 +1,7 @@
 package tech.squadmc.squadmcor.client.hud;
 
+import tech.squadmc.squadmcor.client.hud.RangefinderHud;
+
 import com.atsuishio.superbwarfare.event.ClientEventHandler;
 import com.mojang.blaze3d.systems.RenderSystem;
 import net.minecraft.client.Minecraft;
@@ -72,22 +74,17 @@ public class marderReticleOverlay {
 
     private static void drawDriverHud(GuiGraphics guiGraphics, Minecraft mc, marder1a3Entity marder, int width, int height) {
         double speed = marder.getDeltaMovement().horizontalDistance() * 72.0D;
-        String speedText = String.format("SPD: %.0f km/h", speed);
 
-        int healthPercent = (int) ((marder.getHealth() / marder.getMaxHealth()) * 100);
-        String healthText = String.format("SYS: %d%%", healthPercent);
 
         int color = 0x00FFCC;
 
-        guiGraphics.drawString(mc.font, speedText, 60, height - 40, color, false);
-        guiGraphics.drawString(mc.font, healthText, width - 110, height - 40, color, false);
     }
 
     private static void drawGunnerHud(GuiGraphics guiGraphics, Minecraft mc, Player player, int width, int height) {
         int color = 0x00FFCC;
         double distance = calculateDistance(player);
         String distText = distance > 1000 ? "LRF: >1000m" : String.format("LRF: %.0fm", distance);
-        guiGraphics.drawCenteredString(mc.font, distText, width / 2, height / 2 + 50, color);
+        RangefinderHud.draw(guiGraphics, mc, "marder", distText, width, height, color);
     }
 
     private static double calculateDistance(Player player) {

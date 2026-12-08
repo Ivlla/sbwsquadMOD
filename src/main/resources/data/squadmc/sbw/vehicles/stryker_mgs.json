@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:stryker_mgs",
-  "MaxHealth": 920,
+  "MaxHealth": 915,
   "MaxEnergy": 5000000,
   "TurretPos": [
     0.014944,
@@ -195,7 +195,15 @@
       "MinYaw": -55,
       "MaxYaw": 55,
       "MinPitch": -3,
-      "MaxPitch": 15
+      "MaxPitch": 15,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.425,
+          0.5,
+          -4.65
+        ]
+      }
     },
     {
       "HidePassenger": true,
@@ -222,7 +230,15 @@
         0
       ],
       "MinPitch": -3,
-      "MaxPitch": 32.5
+      "MaxPitch": 32.5,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0,
+          0.5,
+          -4.65
+        ]
+      }
     },
     {
       "IsEnclosed": false,
@@ -250,7 +266,15 @@
       "MaxPitch": 20,
       "MinYaw": -5,
       "MaxYaw": 160,
-      "Pose": "MachineGunStand"
+      "Pose": "MachineGunStand",
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.0,
+          0.5,
+          -4.65
+        ]
+      }
     }
   ],
   "EngineType": "Wheel",
