@@ -168,7 +168,7 @@
       "Orientation": 90,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -191,7 +191,7 @@
       "Orientation": 90,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -214,7 +214,7 @@
       "Orientation": 90,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -237,7 +237,7 @@
       "Orientation": 90,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -283,7 +283,7 @@
       "Orientation": -90,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -306,7 +306,7 @@
       "Orientation": -90,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -329,7 +329,7 @@
       "Orientation": -90,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -352,7 +352,7 @@
       "Orientation": -90,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -427,7 +427,9 @@
     "@superbwarfare:mortar_shell * 1",
     "@superbwarfare:gun_grenade * 1.25",
     "@#superbwarfare:at_rocket * 1.1",
-    "All - 0.5"
+    "All - 0.5",
+    "tacz:bullet * 0.4",
+    "tacz:bullet_ignore_armor * 0.4"
   ],
   "VehicleContainerType": "Medium",
   "DestroyInfo": {

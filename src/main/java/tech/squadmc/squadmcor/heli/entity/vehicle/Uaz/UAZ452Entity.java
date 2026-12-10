@@ -13,6 +13,9 @@ public class UAZ452Entity extends HeliVehicleBase {
 
     private static final EntityDataAccessor<Float> STEERING_ANGLE = SynchedEntityData.defineId(UAZ452Entity.class, EntityDataSerializers.FLOAT);
 
+    /** Радио в кабине: 0 - выключено, 1 - ополчение, 2 - повстанцы (считает сервер по фракции AAS). */
+    private static final EntityDataAccessor<Byte> RADIO = SynchedEntityData.defineId(UAZ452Entity.class, EntityDataSerializers.BYTE);
+
     private float prevSteeringAngle = 0f;
 
     private float wheelRotation = 0f;
@@ -25,6 +28,11 @@ public class UAZ452Entity extends HeliVehicleBase {
     protected void defineSynchedData() {
         super.defineSynchedData();
         this.entityData.define(STEERING_ANGLE, 0f);
+        this.entityData.define(RADIO, (byte) 0);
+    }
+
+    public byte getRadioMode() {
+        return this.entityData.get(RADIO);
     }
 
     public float getSteeringAngle() {
@@ -70,6 +78,11 @@ public class UAZ452Entity extends HeliVehicleBase {
     public void baseTick() {
         super.baseTick();
 
+        if (!this.level().isClientSide && this.tickCount % 20 == 0) {
+            byte mode = tech.squadmc.squadmcor.radio.AasFactions.radioMode(this);
+            if (mode != getRadioMode()) this.entityData.set(RADIO, mode);
+        }
+
         prevSteeringAngle = getSteeringAngle();
         float currentAngle = getSteeringAngle();
 
@@ -102,3 +115,4 @@ public class UAZ452Entity extends HeliVehicleBase {
         wheelRotation += (float) (speed * 20f);
     }
 }
+

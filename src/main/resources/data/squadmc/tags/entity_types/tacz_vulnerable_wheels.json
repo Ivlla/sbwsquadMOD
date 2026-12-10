@@ -3,23 +3,15 @@
   "values": [
     "squadmc:fmtv",
     "squadmc:ural_green",
+    "squadmc:ural_green_no_tent",
+    "squadmc:fmtv_no_tent",
+    "squadmc:m939_no_tent",
     "squadmc:grad",
     "squadmc:kamaz",
     "squadmc:kamaz_no_tent",
     "squadmc:m939",
     "squadmc:man_hx60",
     "squadmc:man_hx60_no_tent",
-    "squadmc:humvee",
-    "squadmc:humvee_m2",
-    "squadmc:humvee_tow",
-    "squadmc:gaz_tigr",
-    "squadmc:gaz_tigr_mg",
-    "squadmc:gaz_tigr_rws",
-    "squadmc:fenek",
-    "squadmc:dingo",
-    "squadmc:dingo_gmg",
-    "squadmc:dingo_m2",
-    "squadmc:dingo_mg3",
     "squadmc:toyota",
     "squadmc:toyota_hilux_zu23",
     "squadmc:uaz",
@@ -28,3 +20,4 @@
     "squadmc:motuo"
   ]
 }
+

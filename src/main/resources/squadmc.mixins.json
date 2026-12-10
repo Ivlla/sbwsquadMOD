@@ -17,7 +17,9 @@
     "VehicleShootFxMixin",
     "VehicleWaterStepMixin",
     "CustomExplosionTerrainMixin",
-    "MortarExplosionRadiusMixin"
+    "MortarExplosionRadiusMixin",
+    "EntityDismountMixin",
+    "VehicleDismountMixin"
   ],
   "client": [
     "VehicleModelDamageMixin",
@@ -40,3 +42,4 @@
   },
   "refmap": "squadmc.refmap.json"
 }
+

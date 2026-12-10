@@ -61,8 +61,8 @@
   "entity.squadmc.ch47": "CH-47 Chinook",
   "entity.squadmc.m939": "M939",
   "entity.squadmc.man_hx60": "MAN HX60",
-  "entity.squadmc.kamaz_no_tent": "KamAZ (Open Bed)",
-  "entity.squadmc.man_hx60_no_tent": "MAN HX60 (Open Bed)",
+  "entity.squadmc.kamaz_no_tent": "KamAZ",
+  "entity.squadmc.man_hx60_no_tent": "MAN HX60",
   "item.squadmc.repair_torch": "Repair Torch",
   "message.squadmc.repair.part": "Repairing %s: %s%%",
   "message.squadmc.repair.body": "Repairing hull: %s%% (up to 50%%)",
@@ -180,5 +180,8 @@
   "entity.squadmc.dingo": "Dingo",
   "entity.squadmc.dingo_gmg": "Dingo GMG",
   "entity.squadmc.dingo_m2": "Dingo M2",
-  "entity.squadmc.dingo_mg3": "Dingo MG3"
+  "entity.squadmc.dingo_mg3": "Dingo MG3",
+  "entity.squadmc.ural_green_no_tent": "Ural-4320",
+  "entity.squadmc.fmtv_no_tent": "FMTV",
+  "entity.squadmc.m939_no_tent": "M939"
 }

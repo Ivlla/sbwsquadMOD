@@ -143,7 +143,11 @@
           0.5,
           6.5
         ]
-      }
+      },
+      "Weapons": [
+        "Nothing"
+      ],
+      "Crosshair": "@Empty"
     },
     {
       "IsEnclosed": true,
@@ -628,6 +632,13 @@
       "RPM": 0,
       "Magazine": 0,
       "Damage": 0
+    },
+    "Nothing": {
+      "Name": "",
+      "Crosshair": "@Empty",
+      "RPM": 0,
+      "Magazine": 0,
+      "Damage": 0
     }
   },
   "EngineType": "Helicopter",
@@ -703,5 +714,6 @@
       0.01,
       -5.22
     ]
-  ]
+  ],
+  "HUDColor": "0x66FF00"
 }

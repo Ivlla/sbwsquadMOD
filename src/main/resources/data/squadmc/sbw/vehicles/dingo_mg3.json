@@ -135,36 +135,32 @@
   ],
   "Seats": [
     {
+      "IsEnclosed": true,
+      "Transform": "Vehicle",
+      "MinPitch": -60,
+      "MaxPitch": 60,
+      "MinYaw": -95,
+      "MaxYaw": 95,
       "BanHand": true,
-      "HidePassenger": true,
-      "Weapons": [
-        "@Empty"
+      "Position": [
+        0.531,
+        0.7595,
+        0.273
       ],
       "CameraPos": {
-        "Transform": "Vehicle",
         "UseFixedCameraPos": true,
         "Position": [
-          0,
-          1.85,
-          1.7
+          0.531,
+          2.172,
+          0.273
         ]
       },
-      "Transform": "Vehicle",
-      "Position": [
-        0,
-        0.5,
-        1.2
-      ],
-      "MinYaw": -65,
-      "MaxYaw": 65,
-      "MinPitch": -15,
-      "MaxPitch": 32.5,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
-          1.812,
+          1.725,
           0.5,
-          1.2
+          0.273
         ]
       }
     },
@@ -212,15 +208,89 @@
           0
         ]
       }
+    },
+    {
+      "IsEnclosed": true,
+      "Transform": "Vehicle",
+      "MinPitch": -60,
+      "MaxPitch": 60,
+      "MinYaw": -95,
+      "MaxYaw": 95,
+      "BanHand": true,
+      "Position": [
+        -0.531,
+        0.7595,
+        0.273
+      ],
+      "CameraPos": {
+        "UseFixedCameraPos": true,
+        "Position": [
+          -0.531,
+          2.172,
+          0.273
+        ]
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.725,
+          0.5,
+          0.273
+        ]
+      }
+    },
+    {
+      "IsEnclosed": true,
+      "Transform": "Vehicle",
+      "MinPitch": -60,
+      "MaxPitch": 60,
+      "MinYaw": -95,
+      "MaxYaw": 95,
+      "BanHand": true,
+      "Position": [
+        0.531,
+        0.7595,
+        -0.895
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.725,
+          0.5,
+          -0.895
+        ]
+      }
+    },
+    {
+      "IsEnclosed": true,
+      "Transform": "Vehicle",
+      "MinPitch": -60,
+      "MaxPitch": 60,
+      "MinYaw": -95,
+      "MaxYaw": 95,
+      "BanHand": true,
+      "Position": [
+        -0.531,
+        0.7595,
+        -0.895
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.725,
+          0.5,
+          -0.895
+        ]
+      }
     }
   ],
   "Weapons": {
     "MachineGun": {
-      "Icon": "fcp:textures/screens/vehicle_weapon/7_62mm.png",
+      "Icon": "superbwarfare:textures/overlay/vehicle/weapon/icons/gun_7_62mm.png",
       "DefaultFireMode": "Auto",
       "AvailableFireModes": "Auto",
       "Spread": 0.5,
-      "Crosshair": "@Empty",
+      "Crosshair": "@VehicleCommonGun",
       "CrosshairColor": "0x00ff66",
       "Projectile": "superbwarfare:projectile",
       "DefaultZoom": 3,

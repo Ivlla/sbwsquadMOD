@@ -69,6 +69,7 @@ public final class HeliRenderers {
         event.registerEntityRenderer(HeliEntities.DINGO_M2.get(), DingoM2Renderer::new);
         event.registerEntityRenderer(HeliEntities.DINGO_MG3.get(), DingoMg3Renderer::new);
         event.registerEntityRenderer(HeliEntities.M939.get(), M939Renderer::new);
+        event.registerEntityRenderer(HeliEntities.M939_NO_TENT.get(), M939Renderer::new);
         event.registerEntityRenderer(HeliEntities.MAN_HX60.get(), ManHx60Renderer::new);
         event.registerEntityRenderer(HeliEntities.KAMAZ_NO_TENT.get(), KamazRenderer::new);
         event.registerEntityRenderer(HeliEntities.MAN_HX60_NO_TENT.get(), ManHx60Renderer::new);
@@ -98,3 +99,4 @@ public final class HeliRenderers {
         event.registerEntityRenderer(HeliEntities.HUEY_DOOR_GUNNER_M134.get(), HueyDoorGunnerM134Renderer::new);
     }
 }
+

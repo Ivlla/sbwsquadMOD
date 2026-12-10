@@ -5649,5 +5649,24 @@
         "stream": false
       }
     ]
+  },
+  "uaz_radio_militia": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "squadmc:radio/militia",
+        "stream": true
+      }
+    ]
+  },
+  "uaz_radio_insurgents": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "squadmc:radio/insurgents",
+        "stream": true
+      }
+    ]
   }
 }
+

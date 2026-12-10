@@ -163,7 +163,11 @@
           0.5,
           2.4
         ]
-      }
+      },
+      "Weapons": [
+        "Nothing"
+      ],
+      "Crosshair": "@Empty"
     },
     {
       "Transform": "Vehicle",
@@ -448,6 +452,13 @@
         "Change": "superbwarfare:into_cannon"
       },
       "SoundRadius": 48
+    },
+    "Nothing": {
+      "Name": "",
+      "Crosshair": "@Empty",
+      "RPM": 0,
+      "Magazine": 0,
+      "Damage": 0
     }
   },
   "EngineType": "Helicopter",
@@ -523,5 +534,6 @@
       -0.01,
       -1
     ]
-  ]
+  ],
+  "HUDColor": "0x66FF00"
 }

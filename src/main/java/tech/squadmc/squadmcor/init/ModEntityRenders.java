@@ -14,7 +14,7 @@ import tech.squadmc.squadmcor.squadmc;
 @EventBusSubscriber(modid = squadmc.MODID, bus = Bus.MOD, value = {Dist.CLIENT})
 public class ModEntityRenders {
 
-    // 1. Р РµРіРёСЃС‚СЂР°С†РёСЏ СЂРµРЅРґРµСЂРѕРІ СЃСѓС‰РЅРѕСЃС‚РµР№
+    // 1. Р В Р ВµР С–Р С‘РЎРѓРЎвЂљРЎР‚Р В°РЎвЂ Р С‘РЎРЏ РЎР‚Р ВµР Р…Р Т‘Р ВµРЎР‚Р С•Р Р† РЎРѓРЎС“РЎвЂ°Р Р…Р С•РЎРѓРЎвЂљР ВµР в„–
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(ModEntities.BTR82.get(), btr82Renderer::new);
@@ -49,6 +49,8 @@ public class ModEntityRenders {
         event.registerEntityRenderer(ModEntities.MOTOU.get(), MotorcycleRender::new);
         event.registerEntityRenderer(ModEntities.URAL.get(), UralRender::new);
         event.registerEntityRenderer(ModEntities.FMTV.get(), FMTVRender::new);
+        event.registerEntityRenderer(ModEntities.URAL_NO_TENT.get(), UralRender::new);
+        event.registerEntityRenderer(ModEntities.FMTV_NO_TENT.get(), FMTVRender::new);
         event.registerEntityRenderer(ModEntities.STRYKER_MORTAR.get(), StrykerMortarRender::new);
         event.registerEntityRenderer(ModEntities.STRYKER_M2.get(), StrykerM2Render::new);
         event.registerEntityRenderer(ModEntities.STRYKER_MGS.get(), tech.squadmc.squadmcor.client.renderer.entity.StrykerMgsRenderer::new);
@@ -69,3 +71,4 @@ public class ModEntityRenders {
     }
 
 }
+

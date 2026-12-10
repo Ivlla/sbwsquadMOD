@@ -5,6 +5,8 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.UralEntity;
 import org.jetbrains.annotations.Nullable;
+import software.bernie.geckolib.cache.object.GeoBone;
+import software.bernie.geckolib.core.animation.AnimationState;
 
 public class UralModel extends VehicleModel<UralEntity> {
     private static final ResourceLocation CACHED_RESOURCE_0 = new ResourceLocation("squadmc", "geo/ural.geo.json");
@@ -25,6 +27,17 @@ public class UralModel extends VehicleModel<UralEntity> {
     @Override
     public ResourceLocation getAnimationResource(UralEntity animatable) {
         return CACHED_RESOURCE_2;
+    }
+
+    @Override
+    public void setCustomAnimations(UralEntity vehicle, long instanceId, AnimationState<UralEntity> animationState) {
+        super.setCustomAnimations(vehicle, instanceId, animationState);
+        this.getBone("tent").ifPresent(bone -> setHiddenDeep(bone, !vehicle.hasTent()));
+    }
+
+    private static void setHiddenDeep(GeoBone bone, boolean hidden) {
+        bone.setHidden(hidden);
+        for (GeoBone child : bone.getChildBones()) setHiddenDeep(child, hidden);
     }
 
     @Override
@@ -55,3 +68,4 @@ public class UralModel extends VehicleModel<UralEntity> {
         }
     }
 }
+

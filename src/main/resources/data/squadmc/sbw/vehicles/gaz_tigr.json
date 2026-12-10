@@ -102,7 +102,7 @@
         0.7,
         0.45625
       ],
-      "BanHand": false,
+      "BanHand": true,
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
@@ -124,7 +124,7 @@
         0.7,
         0.45625
       ],
-      "BanHand": false,
+      "BanHand": true,
       "MinPitch": -10,
       "MaxPitch": 60,
       "MinYaw": -95,
@@ -147,7 +147,7 @@
         0.7,
         -0.80043125
       ],
-      "BanHand": false,
+      "BanHand": true,
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
@@ -170,7 +170,7 @@
         0.7,
         -1.67543125
       ],
-      "BanHand": false,
+      "BanHand": true,
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
@@ -193,7 +193,7 @@
         0.7,
         -2.48793125
       ],
-      "BanHand": false,
+      "BanHand": true,
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
@@ -216,7 +216,7 @@
         0.7,
         -1.67543125
       ],
-      "BanHand": false,
+      "BanHand": true,
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
@@ -239,7 +239,7 @@
         0.7,
         -2.48793125
       ],
-      "BanHand": false,
+      "BanHand": true,
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,

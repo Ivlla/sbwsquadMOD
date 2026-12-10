@@ -18,7 +18,7 @@ public class M939Entity extends HeliVehicleBase {
     private float prevSteeringAngle = 0f;
     private float wheelRotation = 0f;
     private float prevWheelRotation = 0f;
-    public M939Entity(EntityType<M939Entity> type, Level world) {super(type, world);}
+    public M939Entity(EntityType<? extends M939Entity> type, Level world) {super(type, world);}
     @Override protected void defineSynchedData() {super.defineSynchedData(); this.entityData.define(STEERING_ANGLE, 0f); this.entityData.define(TENT, true);}
     public boolean hasTent() {return this.entityData.get(TENT);}
     public void setTent(boolean v) {this.entityData.set(TENT, v);}
@@ -47,3 +47,4 @@ public class M939Entity extends HeliVehicleBase {
         if (fwd > 0) wheelRotation += (float) (speed * 20f); else if (fwd < 0) wheelRotation -= (float) (speed * 20f);
     }
 }
+

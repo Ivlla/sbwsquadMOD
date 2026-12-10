@@ -139,14 +139,14 @@
   "entity.squadmc.humvee_m2": "HMMWV «Хамви» (M2)",
   "entity.squadmc.humvee_tow": "HMMWV «Хамви» (TOW)",
   "entity.squadmc.kamaz": "КамАЗ",
-  "entity.squadmc.kamaz_no_tent": "КамАЗ (без тента)",
+  "entity.squadmc.kamaz_no_tent": "КамАЗ",
   "entity.squadmc.lav25": "LAV-25",
   "entity.squadmc.leopard_2a7v": "«Леопард» 2A7V",
   "entity.squadmc.m1a2": "M1A2 «Абрамс»",
   "entity.squadmc.m2empl": "M2 «Браунинг» 12,7 мм",
   "entity.squadmc.m939": "M939",
   "entity.squadmc.man_hx60": "MAN HX60",
-  "entity.squadmc.man_hx60_no_tent": "MAN HX60 (без тента)",
+  "entity.squadmc.man_hx60_no_tent": "MAN HX60",
   "entity.squadmc.motorboat": "Моторная лодка",
   "entity.squadmc.motuo": "Мотоцикл",
   "entity.squadmc.mtlb": "МТ-ЛБ",
@@ -172,5 +172,8 @@
   "entity.squadmc.dingo": "Dingo",
   "entity.squadmc.dingo_gmg": "Dingo с АГС",
   "entity.squadmc.dingo_m2": "Dingo с M2",
-  "entity.squadmc.dingo_mg3": "Dingo с MG3"
+  "entity.squadmc.dingo_mg3": "Dingo с MG3",
+  "entity.squadmc.ural_green_no_tent": "Урал-4320",
+  "entity.squadmc.fmtv_no_tent": "FMTV",
+  "entity.squadmc.m939_no_tent": "M939"
 }

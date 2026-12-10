@@ -139,7 +139,8 @@
           0.5,
           2.828
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -161,7 +162,8 @@
           0.5,
           2.828
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -171,7 +173,7 @@
         1.6,
         0.203
       ],
-      "BanHand": true,
+      "BanHand": false,
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
@@ -183,7 +185,8 @@
           0.5,
           -5.388
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -193,7 +196,7 @@
         1.6,
         -0.984
       ],
-      "BanHand": true,
+      "BanHand": false,
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
@@ -206,7 +209,8 @@
           0.5,
           -5.388
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -216,7 +220,7 @@
         1.6,
         -2.047
       ],
-      "BanHand": true,
+      "BanHand": false,
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
@@ -229,7 +233,8 @@
           0.5,
           -5.388
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -239,7 +244,7 @@
         1.6,
         0.203
       ],
-      "BanHand": true,
+      "BanHand": false,
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
@@ -252,7 +257,8 @@
           0.5,
           -5.388
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -262,7 +268,7 @@
         1.6,
         -0.984
       ],
-      "BanHand": true,
+      "BanHand": false,
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
@@ -275,7 +281,8 @@
           0.5,
           -5.388
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -285,7 +292,7 @@
         1.6,
         -2.047
       ],
-      "BanHand": true,
+      "BanHand": false,
       "MinPitch": -60,
       "MaxPitch": 60,
       "MinYaw": -95,
@@ -298,7 +305,104 @@
           0.5,
           -5.388
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
+    },
+    {
+      "IsEnclosed": false,
+      "Transform": "Vehicle",
+      "Position": [
+        -1.063,
+        1.6,
+        -3.1
+      ],
+      "BanHand": false,
+      "MinPitch": -60,
+      "MaxPitch": 60,
+      "MinYaw": -95,
+      "MaxYaw": 95,
+      "Orientation": -90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.063,
+          0.5,
+          -3.1
+        ]
+      },
+      "DamageAbsorbRate": 0
+    },
+    {
+      "IsEnclosed": false,
+      "Transform": "Vehicle",
+      "Position": [
+        -1.063,
+        1.6,
+        -4.15
+      ],
+      "BanHand": false,
+      "MinPitch": -60,
+      "MaxPitch": 60,
+      "MinYaw": -95,
+      "MaxYaw": 95,
+      "Orientation": -90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -1.063,
+          0.5,
+          -4.15
+        ]
+      },
+      "DamageAbsorbRate": 0
+    },
+    {
+      "IsEnclosed": false,
+      "Transform": "Vehicle",
+      "Position": [
+        1.063,
+        1.6,
+        -3.1
+      ],
+      "BanHand": false,
+      "MinPitch": -60,
+      "MaxPitch": 60,
+      "MinYaw": -95,
+      "MaxYaw": 95,
+      "Orientation": 90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.063,
+          0.5,
+          -3.1
+        ]
+      },
+      "DamageAbsorbRate": 0
+    },
+    {
+      "IsEnclosed": false,
+      "Transform": "Vehicle",
+      "Position": [
+        1.063,
+        1.6,
+        -4.15
+      ],
+      "BanHand": false,
+      "MinPitch": -60,
+      "MaxPitch": 60,
+      "MinYaw": -95,
+      "MaxYaw": 95,
+      "Orientation": 90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          1.063,
+          0.5,
+          -4.15
+        ]
+      },
+      "DamageAbsorbRate": 0
     }
   ],
   "EngineType": "Wheel",
@@ -342,7 +446,9 @@
     "@superbwarfare:mortar_shell * 1",
     "@superbwarfare:gun_grenade * 1.25",
     "@#superbwarfare:at_rocket * 1.1",
-    "All - 0.5"
+    "All - 0.5",
+    "tacz:bullet * 1.0",
+    "tacz:bullet_ignore_armor * 1.0"
   ],
   "VehicleContainerType": "Huge",
   "DestroyInfo": {

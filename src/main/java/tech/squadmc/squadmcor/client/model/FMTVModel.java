@@ -5,6 +5,8 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import tech.squadmc.squadmcor.entity.FMTVEntity;
 import org.jetbrains.annotations.Nullable;
+import software.bernie.geckolib.cache.object.GeoBone;
+import software.bernie.geckolib.core.animation.AnimationState;
 
 public class FMTVModel extends VehicleModel<FMTVEntity> {
     private static final ResourceLocation CACHED_RESOURCE_0 = new ResourceLocation("squadmc", "geo/fmtv.geo.json");
@@ -25,6 +27,17 @@ public class FMTVModel extends VehicleModel<FMTVEntity> {
     @Override
     public ResourceLocation getAnimationResource(FMTVEntity animatable) {
         return CACHED_RESOURCE_2;
+    }
+
+    @Override
+    public void setCustomAnimations(FMTVEntity vehicle, long instanceId, AnimationState<FMTVEntity> animationState) {
+        super.setCustomAnimations(vehicle, instanceId, animationState);
+        this.getBone("tent").ifPresent(bone -> setHiddenDeep(bone, !vehicle.hasTent()));
+    }
+
+    private static void setHiddenDeep(GeoBone bone, boolean hidden) {
+        bone.setHidden(hidden);
+        for (GeoBone child : bone.getChildBones()) setHiddenDeep(child, hidden);
     }
 
     @Override
@@ -55,3 +68,4 @@ public class FMTVModel extends VehicleModel<FMTVEntity> {
         }
     }
 }
+

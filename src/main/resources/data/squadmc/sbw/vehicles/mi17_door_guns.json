@@ -147,7 +147,11 @@
           0.5,
           2.86
         ]
-      }
+      },
+      "Weapons": [
+        "Nothing"
+      ],
+      "Crosshair": "@Empty"
     },
     {
       "IsEnclosed": true,
@@ -675,7 +679,15 @@
         "VehicleReload3p": "squadmc:squad.weapons.common.pkp_doorgun_reload_3p"
       },
       "SoundRadius": 4
+    },
+    "Nothing": {
+      "Name": "",
+      "Crosshair": "@Empty",
+      "RPM": 0,
+      "Magazine": 0,
+      "Damage": 0
     }
   },
-  "SmokeDecoy": false
+  "SmokeDecoy": false,
+  "HUDColor": "0x66FF00"
 }

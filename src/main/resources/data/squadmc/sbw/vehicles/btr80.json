@@ -1,6 +1,6 @@
 {
   "ID": "squadmc:btr80",
-  "MaxHealth": 1074,
+  "MaxHealth": 855,
   "MaxEnergy": 5000000,
   "Mass": 13.6,
   "UpStep": 1.5,
@@ -176,12 +176,20 @@
         "Position": [
           0.3,
           2.1,
-          2.5
+          2.8
         ],
         "MinPitch": -10,
         "MaxPitch": 10,
         "MinYaw": -45,
         "MaxYaw": 45
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          2.4,
+          0.5,
+          0.0
+        ]
       }
     },
     {
@@ -217,7 +225,15 @@
         0.55,
         0.73,
         1
-      ]
+      ],
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -2.4,
+          0.5,
+          0.0
+        ]
+      }
     },
     {
       "IsEnclosed": true,
@@ -229,7 +245,16 @@
       ],
       "MinPitch": -10,
       "MaxPitch": 60,
-      "Orientation": 90.0
+      "Orientation": 90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          2.4,
+          0.5,
+          0.0
+        ]
+      },
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -241,7 +266,16 @@
       ],
       "MinPitch": -10,
       "MaxPitch": 60,
-      "Orientation": 90.0
+      "Orientation": 90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -2.4,
+          0.5,
+          0.0
+        ]
+      },
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -253,7 +287,16 @@
       ],
       "MinPitch": -10,
       "MaxPitch": 60,
-      "Orientation": 90.0
+      "Orientation": 90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          2.4,
+          0.5,
+          0.0
+        ]
+      },
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -265,7 +308,16 @@
       ],
       "MinPitch": -10,
       "MaxPitch": 60,
-      "Orientation": -90.0
+      "Orientation": -90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -2.4,
+          0.5,
+          0.0
+        ]
+      },
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -277,7 +329,16 @@
       ],
       "MinPitch": -10,
       "MaxPitch": 60,
-      "Orientation": -90.0
+      "Orientation": -90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          2.4,
+          0.5,
+          0.0
+        ]
+      },
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -289,7 +350,16 @@
       ],
       "MinPitch": -10,
       "MaxPitch": 60,
-      "Orientation": -90.0
+      "Orientation": -90.0,
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          -2.4,
+          0.5,
+          0.0
+        ]
+      },
+      "BanHand": true
     }
   ],
   "Weapons": {

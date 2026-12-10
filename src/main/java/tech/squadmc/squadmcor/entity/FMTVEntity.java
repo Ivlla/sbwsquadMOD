@@ -28,6 +28,11 @@ public class FMTVEntity extends SquadBaseVehicleEntity {
         this.entityData.define(STEERING_ANGLE, 0.0F);
     }
 
+    /** Есть ли тент: у варианта без тента переопределяется в FMTVNoTentEntity. */
+    public boolean hasTent() {
+        return true;
+    }
+
     public float getSteeringAngle() {
         return this.entityData.get(STEERING_ANGLE);
     }
@@ -82,7 +87,7 @@ public class FMTVEntity extends SquadBaseVehicleEntity {
         boolean turningRight = this.rightInputDown();
 
         if (turningLeft && !turningRight) {
-            currentAngle = Math.min(45.0F, currentAngle + 1.5F); // РўСЏР¶РµР»С‹Р№ РіСЂСѓР·РѕРІРёРє РїРѕРІРѕСЂР°С‡РёРІР°РµС‚ С‡СѓС‚СЊ РјРµРґР»РµРЅРЅРµРµ
+            currentAngle = Math.min(45.0F, currentAngle + 1.5F); // Р СћРЎРЏР В¶Р ВµР В»РЎвЂ№Р в„– Р С–РЎР‚РЎС“Р В·Р С•Р Р†Р С‘Р С” Р С—Р С•Р Р†Р С•РЎР‚Р В°РЎвЂЎР С‘Р Р†Р В°Р ВµРЎвЂљ РЎвЂЎРЎС“РЎвЂљРЎРЉ Р СР ВµР Т‘Р В»Р ВµР Р…Р Р…Р ВµР Вµ
             this.setSteeringAngle(currentAngle);
         } else if (turningRight && !turningLeft) {
             currentAngle = Math.max(-45.0F, currentAngle - 1.5F);
@@ -93,7 +98,7 @@ public class FMTVEntity extends SquadBaseVehicleEntity {
         }
 
         if (isMoving && Math.abs(currentAngle) > 1.0F) {
-            float turnAmount = currentAngle * 0.007F * (float)speed; // Р Р°РґРёСѓСЃ РїРѕРІРѕСЂРѕС‚Р° Р±РѕР»СЊС€Рµ, С‡РµРј Сѓ Humvee
+            float turnAmount = currentAngle * 0.007F * (float)speed; // Р В Р В°Р Т‘Р С‘РЎС“РЎРѓ Р С—Р С•Р Р†Р С•РЎР‚Р С•РЎвЂљР В° Р В±Р С•Р В»РЎРЉРЎв‚¬Р Вµ, РЎвЂЎР ВµР С РЎС“ Humvee
             this.setYRot(this.getYRot() + turnAmount);
         }
 
@@ -101,10 +106,11 @@ public class FMTVEntity extends SquadBaseVehicleEntity {
         this.wheelRotation += (float)(speed * 18.0F);
 
         if (this.level().isClientSide) {
-            // РСЃРїРѕР»СЊР·СѓРµРј РѕР±С‰РёР№ РјРµРЅРµРґР¶РµСЂ Р·РІСѓРєРѕРІ РЈСЂР°Р»Р°
+            // Р ВРЎРѓР С—Р С•Р В»РЎРЉР В·РЎС“Р ВµР С Р С•Р В±РЎвЂ°Р С‘Р в„– Р СР ВµР Р…Р ВµР Т‘Р В¶Р ВµРЎР‚ Р В·Р Р†РЎС“Р С”Р С•Р Р† Р Р€РЎР‚Р В°Р В»Р В°
             net.minecraftforge.fml.DistExecutor.unsafeRunWhenOn(net.minecraftforge.api.distmarker.Dist.CLIENT, () -> () ->
                     tech.squadmc.squadmcor.client.sound.FMTVSoundManager.updateSounds(this)
             );
         }
     }
 }
+

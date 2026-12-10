@@ -185,12 +185,17 @@
         0
       ],
       "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          2.0,
+          3.0,
+          -0.6
         ]
-      }
+      },
+      "Orientation": -90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
     },
     {
       "HidePassenger": true,
@@ -202,12 +207,17 @@
         0
       ],
       "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          2.0,
+          3.0,
+          -1.6
         ]
-      }
+      },
+      "Orientation": -90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
     },
     {
       "HidePassenger": true,
@@ -219,12 +229,17 @@
         0
       ],
       "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          2.0,
+          3.0,
+          -2.6
         ]
-      }
+      },
+      "Orientation": -90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
     },
     {
       "HidePassenger": true,
@@ -236,12 +251,17 @@
         0
       ],
       "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          -2.0,
+          3.0,
+          -0.6
         ]
-      }
+      },
+      "Orientation": 90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
     },
     {
       "HidePassenger": true,
@@ -253,12 +273,17 @@
         0
       ],
       "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          -2.0,
+          3.0,
+          -1.6
         ]
-      }
+      },
+      "Orientation": 90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
     },
     {
       "HidePassenger": true,
@@ -270,12 +295,17 @@
         0
       ],
       "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          -2.0,
+          3.0,
+          -2.6
         ]
-      }
+      },
+      "Orientation": 90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
     }
   ],
   "EngineType": "Track",

@@ -1,7 +1,7 @@
 {
   "ID": "squadmc:bradley",
   "Type": "APC",
-  "MaxHealth": 1470,
+  "MaxHealth": 1175,
   "MaxEnergy": 5000000,
   "Mass": 30.5,
   "UpStep": 2.25,
@@ -103,6 +103,14 @@
         "MaxPitch": 10,
         "MinYaw": -45,
         "MaxYaw": 45
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.3,
+          0.5,
+          -4.325
+        ]
       }
     },
     {
@@ -136,22 +144,13 @@
         0.55,
         0.73,
         1
-      ]
-    },
-    {
-      "HidePassenger": true,
-      "BanHand": true,
-      "Transform": "Vehicle",
-      "Position": [
-        0,
-        1.2,
-        0
       ],
-      "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0.4,
+          0.5,
+          -4.325
         ]
       }
     },
@@ -165,12 +164,25 @@
         0
       ],
       "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          1.97,
+          2.0,
+          -1.0
         ]
-      }
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0,
+          0.5,
+          -4.325
+        ]
+      },
+      "Orientation": -90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
     },
     {
       "HidePassenger": true,
@@ -182,12 +194,25 @@
         0
       ],
       "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          1.97,
+          2.0,
+          -2.0
         ]
-      }
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0,
+          0.5,
+          -4.325
+        ]
+      },
+      "Orientation": -90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
     },
     {
       "HidePassenger": true,
@@ -199,12 +224,25 @@
         0
       ],
       "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          1.97,
+          2.0,
+          -2.9
         ]
-      }
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0,
+          0.5,
+          -4.325
+        ]
+      },
+      "Orientation": -90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
     },
     {
       "HidePassenger": true,
@@ -216,12 +254,25 @@
         0
       ],
       "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          -1.97,
+          2.0,
+          -1.0
         ]
-      }
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0,
+          0.5,
+          -4.325
+        ]
+      },
+      "Orientation": 90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
     },
     {
       "HidePassenger": true,
@@ -233,12 +284,85 @@
         0
       ],
       "CameraPos": {
-        "UseSimulate3P": true,
-        "Simulate3PPos": [
-          6,
-          1
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          -1.97,
+          2.0,
+          -2.0
         ]
-      }
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0,
+          0.5,
+          -4.325
+        ]
+      },
+      "Orientation": 90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
+    },
+    {
+      "HidePassenger": true,
+      "BanHand": true,
+      "Transform": "Vehicle",
+      "Position": [
+        0,
+        1.2,
+        0
+      ],
+      "CameraPos": {
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          -1.97,
+          2.0,
+          -2.9
+        ]
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0,
+          0.5,
+          -4.325
+        ]
+      },
+      "Orientation": 90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
+    },
+    {
+      "HidePassenger": true,
+      "BanHand": true,
+      "Transform": "Vehicle",
+      "Position": [
+        0,
+        1.2,
+        0
+      ],
+      "CameraPos": {
+        "UseFixedCameraPos": true,
+        "Transform": "Vehicle",
+        "Position": [
+          -1.97,
+          2.0,
+          -3.8
+        ]
+      },
+      "DismountInfo": {
+        "Transform": "Vehicle",
+        "Position": [
+          0,
+          0.5,
+          -4.325
+        ]
+      },
+      "Orientation": 90.0,
+      "MinPitch": -15,
+      "MaxPitch": 20
     }
   ],
   "EngineType": "Track",

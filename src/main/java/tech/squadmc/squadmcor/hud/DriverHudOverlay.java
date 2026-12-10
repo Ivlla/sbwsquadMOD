@@ -24,49 +24,60 @@ import java.util.Map;
 import java.util.Set;
 
 /**
- * Триплекс поверх экрана для мест, у которых нет своего прицела.
+ * РўСЂРёРїР»РµРєСЃ РїРѕРІРµСЂС… СЌРєСЂР°РЅР° РґР»СЏ РјРµСЃС‚, Сѓ РєРѕС‚РѕСЂС‹С… РЅРµС‚ СЃРІРѕРµРіРѕ РїСЂРёС†РµР»Р°.
  *
- * Водители MT-LB / M113 и десант тяжёлой техники. Камера десанта стоит на борту машины
- * (CameraPos в data/squadmc/sbw/vehicles/*.json) и смотрит строго наружу от борта, повернуть её нельзя:
- * боец смотрит в смотровой прибор. Поверх накладывается картинка триплекса, вид от 3-го лица запрещён.
- * Техника с проработанным салоном (БТР-80/82, БМП-1/2, БМП-2МД) сюда не входит.
+ * Р’РѕРґРёС‚РµР»Рё MT-LB / M113 Рё РґРµСЃР°РЅС‚ С‚СЏР¶С‘Р»РѕР№ С‚РµС…РЅРёРєРё. РљР°РјРµСЂР° РґРµСЃР°РЅС‚Р° СЃС‚РѕРёС‚ РЅР° Р±РѕСЂС‚Сѓ РјР°С€РёРЅС‹
+ * (CameraPos РІ data/squadmc/sbw/vehicles/*.json) Рё СЃРјРѕС‚СЂРёС‚ СЃС‚СЂРѕРіРѕ РЅР°СЂСѓР¶Сѓ РѕС‚ Р±РѕСЂС‚Р°, РїРѕРІРµСЂРЅСѓС‚СЊ РµС‘ РЅРµР»СЊР·СЏ:
+ * Р±РѕРµС† СЃРјРѕС‚СЂРёС‚ РІ СЃРјРѕС‚СЂРѕРІРѕР№ РїСЂРёР±РѕСЂ. РџРѕРІРµСЂС… РЅР°РєР»Р°РґС‹РІР°РµС‚СЃСЏ РєР°СЂС‚РёРЅРєР° С‚СЂРёРїР»РµРєСЃР°, РІРёРґ РѕС‚ 3-РіРѕ Р»РёС†Р° Р·Р°РїСЂРµС‰С‘РЅ.
+ * РўРµС…РЅРёРєР° СЃ РїСЂРѕСЂР°Р±РѕС‚Р°РЅРЅС‹Рј СЃР°Р»РѕРЅРѕРј (Р‘РўР -80/82, Р‘РњРџ-1/2, Р‘РњРџ-2РњР”) СЃСЋРґР° РЅРµ РІС…РѕРґРёС‚.
  */
 @Mod.EventBusSubscriber(modid = squadmc.MODID, value = Dist.CLIENT)
 public class DriverHudOverlay {
 
     private static final ResourceLocation TRIPLEX = new ResourceLocation(squadmc.MODID, "textures/overlay/triplex.png");
 
-    /** Наклон взгляда десанта, градусы (плюс - вниз). */
+    /** РќР°РєР»РѕРЅ РІР·РіР»СЏРґР° РґРµСЃР°РЅС‚Р°, РіСЂР°РґСѓСЃС‹ (РїР»СЋСЃ - РІРЅРёР·). */
     private static final float PASSENGER_PITCH = 3F;
     /**
-     * Поворот взгляда левого борта относительно носа машины. Правый борт - с обратным знаком.
-     * Если окажется, что левый борт смотрит внутрь машины, поменяй на 90.
+     * РџРѕРІРѕСЂРѕС‚ РІР·РіР»СЏРґР° Р»РµРІРѕРіРѕ Р±РѕСЂС‚Р° РѕС‚РЅРѕСЃРёС‚РµР»СЊРЅРѕ РЅРѕСЃР° РјР°С€РёРЅС‹. РџСЂР°РІС‹Р№ Р±РѕСЂС‚ - СЃ РѕР±СЂР°С‚РЅС‹Рј Р·РЅР°РєРѕРј.
+     * Р•СЃР»Рё РѕРєР°Р¶РµС‚СЃСЏ, С‡С‚Рѕ Р»РµРІС‹Р№ Р±РѕСЂС‚ СЃРјРѕС‚СЂРёС‚ РІРЅСѓС‚СЂСЊ РјР°С€РёРЅС‹, РїРѕРјРµРЅСЏР№ РЅР° 90.
      */
     private static final float LEFT_SIDE_YAW = -90F;
 
-    /** Водители и прочие места экипажа с триплексом, счёт мест с 0. Камеру им не блокируем. */
+    /** Р’РѕРґРёС‚РµР»Рё Рё РїСЂРѕС‡РёРµ РјРµСЃС‚Р° СЌРєРёРїР°Р¶Р° СЃ С‚СЂРёРїР»РµРєСЃРѕРј, СЃС‡С‘С‚ РјРµСЃС‚ СЃ 0. РљР°РјРµСЂСѓ РёРј РЅРµ Р±Р»РѕРєРёСЂСѓРµРј. */
     private static final Map<String, Set<Integer>> CREW_SEATS = Map.of(
             "mtlb", Set.of(0, 1),
-            "mtlb_zu23", Set.of(0),
-            "m113", Set.of(0));
+            "mtlb_zu23", Set.of(0, 2),
+            "m113", Set.of(0),
+            "m113_a2", Set.of(0));
 
-    /** Десант: техника -> место -> борт (true - левый). Совпадает с CameraPos в json техники. */
+    /** Р”РµСЃР°РЅС‚: С‚РµС…РЅРёРєР° -> РјРµСЃС‚Рѕ -> Р±РѕСЂС‚ (true - Р»РµРІС‹Р№). РЎРѕРІРїР°РґР°РµС‚ СЃ CameraPos РІ json С‚РµС…РЅРёРєРё. */
     private static final Map<String, Map<Integer, Boolean>> PASSENGER_SEATS = new HashMap<>();
 
     static {
-        // Первая половина мест на левом борту, остальные на правом (как в json).
+        // РџРµСЂРІР°СЏ РїРѕР»РѕРІРёРЅР° РјРµСЃС‚ РЅР° Р»РµРІРѕРј Р±РѕСЂС‚Сѓ, РѕСЃС‚Р°Р»СЊРЅС‹Рµ РЅР° РїСЂР°РІРѕРј (РєР°Рє РІ json).
         sides("mtlb", 2, 7);
-        sides("bmd4", 2, 8);
-        sides("bmp2m", 3, 10);
-        sides("bradley", 2, 7);
+        // МТ-ЛБ ЗУ: место 2 - наводчик ЗУ, место 3 - как второе место обычного МТ-ЛБ, десант с 4 по 9.
+        sides("mtlb_zu23", 3, 8);
+        sides("bmd4", 2, 6);
+        sides("bmp2m", 3, 7);
+        explicit("bradley", 2, true, true, true, false, false, false, false);
         sides("lav25", 2, 7);
-        sides("m113", 2, 5);
-        sides("m113_a2", 2, 5);
+        // 13 мест: места 7-13 повторяют камеры мест 3-6 (потом 3-5), как в json.
+        explicit("m113", 2, true, true, false, false, true, true, false, false, true, true, false);
+        explicit("m113_a2", 2, true, true, false, false, true, true, false, false, true, true, false);
         sides("marder1a3", 2, 7);
         sides("puma", 2, 7);
         sides("stryker_m2", 2, 7);
         sides("brdm2", 2, 3);
         PASSENGER_SEATS.put("fenek", Map.of(3, false));
+    }
+
+    /** Борт каждого места подряд, начиная с first (true - левый). */
+    private static void explicit(String vehicle, int first, boolean... left) {
+        Map<Integer, Boolean> seats = new HashMap<>();
+        for (int i = 0; i < left.length; i++) seats.put(first + i, left[i]);
+        PASSENGER_SEATS.put(vehicle, seats);
     }
 
     private static void sides(String vehicle, int first, int last) {
@@ -81,7 +92,7 @@ public class DriverHudOverlay {
         return EntityType.getKey(vehicle.getType()).getPath();
     }
 
-    /** Борт места десанта: TRUE - левый, FALSE - правый, null - не десант с бортовой камерой. */
+    /** Р‘РѕСЂС‚ РјРµСЃС‚Р° РґРµСЃР°РЅС‚Р°: TRUE - Р»РµРІС‹Р№, FALSE - РїСЂР°РІС‹Р№, null - РЅРµ РґРµСЃР°РЅС‚ СЃ Р±РѕСЂС‚РѕРІРѕР№ РєР°РјРµСЂРѕР№. */
     private static Boolean passengerSide(VehicleEntity vehicle, int seat) {
         Map<Integer, Boolean> seats = PASSENGER_SEATS.get(id(vehicle));
         return seats == null ? null : seats.get(seat);
@@ -92,13 +103,13 @@ public class DriverHudOverlay {
         return seats != null && seats.contains(seat);
     }
 
-    /** Куда смотрит десантник: нос машины плюс поворот к своему борту. */
+    /** РљСѓРґР° СЃРјРѕС‚СЂРёС‚ РґРµСЃР°РЅС‚РЅРёРє: РЅРѕСЃ РјР°С€РёРЅС‹ РїР»СЋСЃ РїРѕРІРѕСЂРѕС‚ Рє СЃРІРѕРµРјСѓ Р±РѕСЂС‚Сѓ. */
     private static float passengerYaw(VehicleEntity vehicle, boolean left, float partial) {
         float vehicleYaw = Mth.rotLerp(partial, vehicle.yRotO, vehicle.getYRot());
         return vehicleYaw + (left ? LEFT_SIDE_YAW : -LEFT_SIDE_YAW);
     }
 
-    /** Ставит игроку взгляд наружу от борта, чтобы мышь его не сдвигала. */
+    /** РЎС‚Р°РІРёС‚ РёРіСЂРѕРєСѓ РІР·РіР»СЏРґ РЅР°СЂСѓР¶Сѓ РѕС‚ Р±РѕСЂС‚Р°, С‡С‚РѕР±С‹ РјС‹С€СЊ РµРіРѕ РЅРµ СЃРґРІРёРіР°Р»Р°. */
     private static void lockLook(LocalPlayer player, VehicleEntity vehicle, boolean left, float partial) {
         float yaw = passengerYaw(vehicle, left, partial);
         player.setYRot(yaw);
@@ -131,7 +142,7 @@ public class DriverHudOverlay {
         if (left != null) lockLook(mc.player, vehicle, left, event.renderTickTime);
     }
 
-    /** Последним из всех: что бы ни повернуло камеру раньше, у десанта она смотрит наружу от борта. */
+    /** РџРѕСЃР»РµРґРЅРёРј РёР· РІСЃРµС…: С‡С‚Рѕ Р±С‹ РЅРё РїРѕРІРµСЂРЅСѓР»Рѕ РєР°РјРµСЂСѓ СЂР°РЅСЊС€Рµ, Сѓ РґРµСЃР°РЅС‚Р° РѕРЅР° СЃРјРѕС‚СЂРёС‚ РЅР°СЂСѓР¶Сѓ РѕС‚ Р±РѕСЂС‚Р°. */
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onCameraAngles(ViewportEvent.ComputeCameraAngles event) {
         Minecraft mc = Minecraft.getInstance();
@@ -150,7 +161,7 @@ public class DriverHudOverlay {
         int seat = vehicle.getSeatIndex(mc.player);
         boolean passenger = passengerSide(vehicle, seat) != null;
         if (!passenger && !crew(vehicle, seat)) return;
-        // Десант всегда в триплексе; экипаж - только от 1-го лица или в зуме.
+        // Р”РµСЃР°РЅС‚ РІСЃРµРіРґР° РІ С‚СЂРёРїР»РµРєСЃРµ; СЌРєРёРїР°Р¶ - С‚РѕР»СЊРєРѕ РѕС‚ 1-РіРѕ Р»РёС†Р° РёР»Рё РІ Р·СѓРјРµ.
         if (!passenger && !mc.options.getCameraType().isFirstPerson() && !ClientEventHandler.zoomVehicle) return;
 
         int width = mc.getWindow().getGuiScaledWidth();
@@ -164,3 +175,4 @@ public class DriverHudOverlay {
         RenderSystem.disableBlend();
     }
 }
+

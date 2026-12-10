@@ -13,27 +13,27 @@ import tech.squadmc.squadmcor.network.RepairProgressPacket;
 import tech.squadmc.squadmcor.squadmc;
 
 /**
- * Кольцо ремонта вместо текста над хотбаром: иконка чинимой части и дуга по часовой от верха,
- * которая заполняется по мере ремонта. Без текста и процентов.
- * Данные приходят с сервера (RepairProgressPacket); если пакеты перестали приходить - кольцо гаснет.
+ * РљРѕР»СЊС†Рѕ СЂРµРјРѕРЅС‚Р° РІРјРµСЃС‚Рѕ С‚РµРєСЃС‚Р° РЅР°Рґ С…РѕС‚Р±Р°СЂРѕРј: РёРєРѕРЅРєР° С‡РёРЅРёРјРѕР№ С‡Р°СЃС‚Рё Рё РґСѓРіР° РїРѕ С‡Р°СЃРѕРІРѕР№ РѕС‚ РІРµСЂС…Р°,
+ * РєРѕС‚РѕСЂР°СЏ Р·Р°РїРѕР»РЅСЏРµС‚СЃСЏ РїРѕ РјРµСЂРµ СЂРµРјРѕРЅС‚Р°. Р‘РµР· С‚РµРєСЃС‚Р° Рё РїСЂРѕС†РµРЅС‚РѕРІ.
+ * Р”Р°РЅРЅС‹Рµ РїСЂРёС…РѕРґСЏС‚ СЃ СЃРµСЂРІРµСЂР° (RepairProgressPacket); РµСЃР»Рё РїР°РєРµС‚С‹ РїРµСЂРµСЃС‚Р°Р»Рё РїСЂРёС…РѕРґРёС‚СЊ - РєРѕР»СЊС†Рѕ РіР°СЃРЅРµС‚.
  */
 @Mod.EventBusSubscriber(modid = squadmc.MODID, value = Dist.CLIENT)
 public final class RepairHud {
 
-    // ---- настройки ----
-    /** Радиус и толщина кольца. */
+    // ---- РЅР°СЃС‚СЂРѕР№РєРё ----
+    /** Р Р°РґРёСѓСЃ Рё С‚РѕР»С‰РёРЅР° РєРѕР»СЊС†Р°. */
     private static final float RADIUS = 13F;
     private static final float THICKNESS = 2.5F;
-    /** Размер иконки внутри. */
+    /** Р Р°Р·РјРµСЂ РёРєРѕРЅРєРё РІРЅСѓС‚СЂРё. */
     private static final int ICON_SIZE = 14;
     private static final int ICON_TEXTURE_SIZE = 32;
-    /** Центр кольца от низа экрана: пешком (там, где был текст) и сидя в технике (над панелью колец). */
+    /** Р¦РµРЅС‚СЂ РєРѕР»СЊС†Р° РѕС‚ РЅРёР·Р° СЌРєСЂР°РЅР°: РїРµС€РєРѕРј (С‚Р°Рј, РіРґРµ Р±С‹Р» С‚РµРєСЃС‚) Рё СЃРёРґСЏ РІ С‚РµС…РЅРёРєРµ (РЅР°Рґ РїР°РЅРµР»СЊСЋ РєРѕР»РµС†). */
     private static final float FROM_BOTTOM_ON_FOOT = 75F;
     private static final float FROM_BOTTOM_IN_VEHICLE = 120F;
-    /** Сколько кольцо видно после последнего обновления, мс (станция шлёт раз в секунду). */
+    /** РЎРєРѕР»СЊРєРѕ РєРѕР»СЊС†Рѕ РІРёРґРЅРѕ РїРѕСЃР»Рµ РїРѕСЃР»РµРґРЅРµРіРѕ РѕР±РЅРѕРІР»РµРЅРёСЏ, РјСЃ (СЃС‚Р°РЅС†РёСЏ С€Р»С‘С‚ СЂР°Р· РІ СЃРµРєСѓРЅРґСѓ). */
     private static final long VISIBLE_MS = 1500L;
     private static final long FADE_MS = 300L;
-    /** Насколько быстро дуга догоняет новое значение. */
+    /** РќР°СЃРєРѕР»СЊРєРѕ Р±С‹СЃС‚СЂРѕ РґСѓРіР° РґРѕРіРѕРЅСЏРµС‚ РЅРѕРІРѕРµ Р·РЅР°С‡РµРЅРёРµ. */
     private static final float RESPONSE = 12F;
 
     private static final int WHITE = 0xFFFFFFFF;
@@ -43,7 +43,7 @@ public final class RepairHud {
     private static final String DIR = "textures/overlay/circles/";
     private static final ResourceLocation[] ICONS = {
             icon("hp"), icon("turret"), icon("track"), icon("wheel"), icon("engine_on"), icon("regen")};
-    /** Иконка регена: текстура 16x16, рисуется 1 к 1, чтобы плюс был чёткий. */
+    /** РРєРѕРЅРєР° СЂРµРіРµРЅР°: С‚РµРєСЃС‚СѓСЂР° 16x16, СЂРёСЃСѓРµС‚СЃСЏ 1 Рє 1, С‡С‚РѕР±С‹ РїР»СЋСЃ Р±С‹Р» С‡С‘С‚РєРёР№. */
     private static final int REGEN_SIZE = 16;
 
     private static RepairProgressPacket.Icon icon = RepairProgressPacket.Icon.HULL;
@@ -60,7 +60,7 @@ public final class RepairHud {
         return new ResourceLocation(squadmc.MODID, DIR + name + ".png");
     }
 
-    /** Из пакета, в клиентском потоке. */
+    /** РР· РїР°РєРµС‚Р°, РІ РєР»РёРµРЅС‚СЃРєРѕРј РїРѕС‚РѕРєРµ. */
     public static void update(RepairProgressPacket.Icon newIcon, float progress, byte newState) {
         long now = System.currentTimeMillis();
         boolean fresh = now - lastUpdate > VISIBLE_MS || newIcon != icon;
@@ -100,7 +100,9 @@ public final class RepairHud {
 
         RenderSystem.enableBlend();
         RenderSystem.defaultBlendFunc();
-        RenderSystem.setShaderColor(1F, 1F, 1F, alpha);
+        // Иконка того же цвета, что и дуга (красная, когда ремонт заблокирован).
+        int tint = state == RepairProgressPacket.BLOCKED ? RED : WHITE;
+        RenderSystem.setShaderColor(((tint >> 16) & 0xFF) / 255F, ((tint >> 8) & 0xFF) / 255F, (tint & 0xFF) / 255F, alpha);
         boolean regen = icon == RepairProgressPacket.Icon.REGEN;
         int size = regen ? REGEN_SIZE : ICON_SIZE;
         int texture = regen ? REGEN_SIZE : ICON_TEXTURE_SIZE;
@@ -111,3 +113,4 @@ public final class RepairHud {
         RenderSystem.disableBlend();
     }
 }
+

@@ -98,7 +98,7 @@
   ],
   "Seats": [
     {
-      "IsEnclosed": true,
+      "IsEnclosed": false,
       "Transform": "Vehicle",
       "Weapons": [],
       "BanHand": true,
@@ -118,10 +118,11 @@
           0.5,
           1.075
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
-      "IsEnclosed": true,
+      "IsEnclosed": false,
       "Transform": "Vehicle",
       "BanHand": true,
       "Position": [
@@ -140,7 +141,8 @@
           0.5,
           1.075
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     }
   ],
   "Weapons": {
@@ -192,7 +194,9 @@
     "@superbwarfare:mortar_shell * 1",
     "@superbwarfare:gun_grenade * 1.25",
     "@#superbwarfare:at_rocket * 1.1",
-    "All - 0.5"
+    "All - 0.5",
+    "tacz:bullet * 0.75",
+    "tacz:bullet_ignore_armor * 0.75"
   ],
   "VehicleContainerType": "Medium",
   "DestroyInfo": {

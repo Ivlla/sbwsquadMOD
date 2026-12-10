@@ -1,6 +1,8 @@
 package tech.squadmc.squadmcor.client.thermal;
 
+import com.atsuishio.superbwarfare.data.gun.GunData;
 import com.atsuishio.superbwarfare.entity.vehicle.base.VehicleEntity;
+import com.atsuishio.superbwarfare.event.ClientEventHandler;
 import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
@@ -29,6 +31,8 @@ import org.lwjgl.glfw.GLFW;
 import tech.squadmc.squadmcor.heli.entity.vehicle.engine.EngineControl;
 import tech.squadmc.squadmcor.squadmc;
 import tech.squadmc.squadmcor.client.SpikeClient;
+import tech.squadmc.squadmcor.item.launcher.FclLauncherItem;
+import tech.squadmc.squadmcor.item.launcher.FclLauncherSpec;
 import tech.squadmc.squadmcor.network.SpikeNetwork;
 
 import javax.annotation.Nullable;
@@ -36,14 +40,14 @@ import java.util.Map;
 import java.util.WeakHashMap;
 
 /**
- * Тепловизор. Холодный мир рисуется серой лайтмапой, а тёплые сущности попадают в столбец лайтмапы
- * без синего канала, где уровень света равен нагреву. Шейдер отличает их по этому признаку и строит
- * картинку прицела. Картинка зависит от прибора конкретной техники, см. {@link ThermalSight}.
+ * РўРµРїР»РѕРІРёР·РѕСЂ. РҐРѕР»РѕРґРЅС‹Р№ РјРёСЂ СЂРёСЃСѓРµС‚СЃСЏ СЃРµСЂРѕР№ Р»Р°Р№С‚РјР°РїРѕР№, Р° С‚С‘РїР»С‹Рµ СЃСѓС‰РЅРѕСЃС‚Рё РїРѕРїР°РґР°СЋС‚ РІ СЃС‚РѕР»Р±РµС† Р»Р°Р№С‚РјР°РїС‹
+ * Р±РµР· СЃРёРЅРµРіРѕ РєР°РЅР°Р»Р°, РіРґРµ СѓСЂРѕРІРµРЅСЊ СЃРІРµС‚Р° СЂР°РІРµРЅ РЅР°РіСЂРµРІСѓ. РЁРµР№РґРµСЂ РѕС‚Р»РёС‡Р°РµС‚ РёС… РїРѕ СЌС‚РѕРјСѓ РїСЂРёР·РЅР°РєСѓ Рё СЃС‚СЂРѕРёС‚
+ * РєР°СЂС‚РёРЅРєСѓ РїСЂРёС†РµР»Р°. РљР°СЂС‚РёРЅРєР° Р·Р°РІРёСЃРёС‚ РѕС‚ РїСЂРёР±РѕСЂР° РєРѕРЅРєСЂРµС‚РЅРѕР№ С‚РµС…РЅРёРєРё, СЃРј. {@link ThermalSight}.
  */
 public final class ThermalVision {
-    /** Прогрев работающего двигателя примерно за 20 секунд. */
+    /** РџСЂРѕРіСЂРµРІ СЂР°Р±РѕС‚Р°СЋС‰РµРіРѕ РґРІРёРіР°С‚РµР»СЏ РїСЂРёРјРµСЂРЅРѕ Р·Р° 20 СЃРµРєСѓРЅРґ. */
     private static final float WARM_UP_PER_TICK = 1F / 400F;
-    /** Остывание заглушённого двигателя примерно за 90 секунд. */
+    /** РћСЃС‚С‹РІР°РЅРёРµ Р·Р°РіР»СѓС€С‘РЅРЅРѕРіРѕ РґРІРёРіР°С‚РµР»СЏ РїСЂРёРјРµСЂРЅРѕ Р·Р° 90 СЃРµРєСѓРЅРґ. */
     private static final float COOL_DOWN_PER_TICK = 1F / 1800F;
     private static final float RUNNING_HEAT = 0.95F;
     private static final float LIT_ITEM_HEAT = 0.9F;
@@ -61,7 +65,7 @@ public final class ThermalVision {
         return active != null;
     }
 
-    /** Нагрев от 0 до 1. */
+    /** РќР°РіСЂРµРІ РѕС‚ 0 РґРѕ 1. */
     public static float heatOf(Entity entity) {
         if (entity instanceof VehicleEntity vehicle) return VEHICLE_HEAT.getOrDefault(vehicle, 0F);
         if (entity.isOnFire() || entity instanceof Projectile) return 1F;
@@ -84,7 +88,7 @@ public final class ThermalVision {
     private static void updateHeat(VehicleEntity vehicle) {
         boolean running = engineRunning(vehicle);
         Float known = VEHICLE_HEAT.get(vehicle);
-        // Машина, которую клиент видит впервые, уже могла прогреться.
+        // РњР°С€РёРЅР°, РєРѕС‚РѕСЂСѓСЋ РєР»РёРµРЅС‚ РІРёРґРёС‚ РІРїРµСЂРІС‹Рµ, СѓР¶Рµ РјРѕРіР»Р° РїСЂРѕРіСЂРµС‚СЊСЃСЏ.
         float heat = known == null ? (running ? RUNNING_HEAT : 0F) : known;
         heat = running ? Math.min(RUNNING_HEAT, heat + WARM_UP_PER_TICK) : Math.max(0F, heat - COOL_DOWN_PER_TICK);
         VEHICLE_HEAT.put(vehicle, heat);
@@ -93,11 +97,33 @@ public final class ThermalVision {
     @Nullable
     private static ThermalSight sightFor(Player player) {
         if (!(player.getVehicle() instanceof VehicleEntity vehicle)) return null;
-        ThermalSight sight = ThermalSight.of(EntityType.getKey(vehicle.getType()).getPath());
+        String id = EntityType.getKey(vehicle.getType()).getPath();
+        ThermalSight sight = ThermalSight.of(id);
         if (sight == null) return null;
         int seat = vehicle.getSeatIndex(player);
         boolean helicopter = EngineControl.isHelicopter(vehicle);
-        return (helicopter ? seat <= 1 : seat == vehicle.getTurretControllerIndex()) ? sight : null;
+        if (helicopter) return seat <= 1 ? sight : null;
+        return (seat == vehicle.getTurretControllerIndex() || ThermalSight.hasExtraSeat(id, seat)) ? sight : null;
+    }
+
+    /**
+     * Тепловизор ручных гранатомётов: РПГ-29М с оптикой (как у БМП-2М), PF-98 и Carl Gustaf M4 с оптикой
+     * (как у Абрамса). Работает, пока игрок смотрит в оптику; включается той же клавишей, что и у техники.
+     */
+    @Nullable
+    private static ThermalSight launcherSight(Minecraft mc) {
+        Player player = mc.player;
+        if (player == null || !player.isAlive() || player.isSpectator() || mc.screen != null
+                || !(player.getMainHandItem().getItem() instanceof FclLauncherItem launcher)
+                || !mc.options.getCameraType().isFirstPerson()
+                || !ClientEventHandler.zoom || ClientEventHandler.zoomPos <= 0.8
+                || ClientEventHandler.isEditing) return null;
+        if (player.getVehicle() instanceof VehicleEntity vehicle && vehicle.banHand(player)) return null;
+        ThermalSight sight;
+        if (launcher.spec == FclLauncherSpec.FCL_RPG29M_SCOPE) sight = ThermalSight.VESNA;
+        else if (launcher.spec == FclLauncherSpec.FCL_PF98 || launcher.spec == FclLauncherSpec.FCL_CARLGUSTAFM4_SCOPE) sight = ThermalSight.ABRAMS_TIS;
+        else return null;
+        return GunData.from(player.getMainHandItem()).reloading() ? null : sight;
     }
 
     private static void play(Minecraft mc, String sound) {
@@ -141,9 +167,10 @@ public final class ThermalVision {
             }
 
             ThermalSight available = sightFor(mc.player);
-            // Прицел Спайка: тепловизор хранится на самом оружии (NBT), поэтому при каждом заходе
-            // в прицел он сам включается, если в прошлый раз был включён.
+            // РџСЂРёС†РµР» РЎРїР°Р№РєР°: С‚РµРїР»РѕРІРёР·РѕСЂ С…СЂР°РЅРёС‚СЃСЏ РЅР° СЃР°РјРѕРј РѕСЂСѓР¶РёРё (NBT), РїРѕСЌС‚РѕРјСѓ РїСЂРё РєР°Р¶РґРѕРј Р·Р°С…РѕРґРµ
+            // РІ РїСЂРёС†РµР» РѕРЅ СЃР°Рј РІРєР»СЋС‡Р°РµС‚СЃСЏ, РµСЃР»Рё РІ РїСЂРѕС€Р»С‹Р№ СЂР°Р· Р±С‹Р» РІРєР»СЋС‡С‘РЅ.
             boolean spike = available == null && SpikeClient.isScoped();
+            if (available == null && !spike) available = launcherSight(mc);
             while (TOGGLE.consumeClick()) {
                 if (spike) {
                     toggleSpike(mc);
@@ -166,7 +193,7 @@ public final class ThermalVision {
         private static void toggleSpike(Minecraft mc) {
             ItemStack stack = mc.player.getMainHandItem();
             boolean on = !SpikeNetwork.thermalOn(stack);
-            // Сразу у себя, чтобы не ждать ответа сервера; сервер запишет то же самое в настоящий предмет.
+            // РЎСЂР°Р·Сѓ Сѓ СЃРµР±СЏ, С‡С‚РѕР±С‹ РЅРµ Р¶РґР°С‚СЊ РѕС‚РІРµС‚Р° СЃРµСЂРІРµСЂР°; СЃРµСЂРІРµСЂ Р·Р°РїРёС€РµС‚ С‚Рѕ Р¶Рµ СЃР°РјРѕРµ РІ РЅР°СЃС‚РѕСЏС‰РёР№ РїСЂРµРґРјРµС‚.
             stack.getOrCreateTag().putBoolean(SpikeNetwork.THERMAL_TAG, on);
             SpikeNetwork.CHANNEL.sendToServer(new SpikeNetwork.ThermalToggle(mc.player.getInventory().selected, on));
             play(mc, on ? "thermal.flir_on" : "thermal.flir_off");
@@ -182,3 +209,4 @@ public final class ThermalVision {
         }
     }
 }
+

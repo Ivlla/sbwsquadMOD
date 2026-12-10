@@ -60,7 +60,7 @@ public class DingoOverlay {
 
             if (seatIndex == 0) {
                 // Driver seat
-                guiGraphics.blit(TRIPLEX_TEXTURE, 0, 0, 0, 0, screenWidth, screenHeight, screenWidth, screenHeight);
+                // Триплекса у водителя динго больше нет.
                 drawDriverHud(guiGraphics, mc, dingo, screenWidth, screenHeight);
             } else if (seatIndex == 1 && dingo instanceof DingoArmedEntity) {
                 // Gunner seat
@@ -115,3 +115,4 @@ public class DingoOverlay {
         }
     }
 }
+

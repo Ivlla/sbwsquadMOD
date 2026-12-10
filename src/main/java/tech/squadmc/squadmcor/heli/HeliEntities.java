@@ -37,6 +37,7 @@ import tech.squadmc.squadmcor.heli.entity.vehicle.Kamaz.KamazEntity;
 import tech.squadmc.squadmcor.heli.entity.vehicle.Ch47.Ch47Entity;
 import tech.squadmc.squadmcor.heli.entity.vehicle.Rg33.RG33Entity;
 import tech.squadmc.squadmcor.heli.entity.vehicle.M939.M939Entity;
+import tech.squadmc.squadmcor.heli.entity.vehicle.M939.M939NoTentEntity;
 import tech.squadmc.squadmcor.heli.entity.vehicle.ManHx60.ManHx60Entity;
 import tech.squadmc.squadmcor.heli.entity.vehicle.Kamaz.KamazNoTentEntity;
 import tech.squadmc.squadmcor.heli.entity.vehicle.ManHx60.ManHx60NoTentEntity;
@@ -49,7 +50,7 @@ import tech.squadmc.squadmcor.heli.entity.vehicle.M113.M113A2Entity;
 import tech.squadmc.squadmcor.entity.DingoEntity;
 import tech.squadmc.squadmcor.entity.DingoArmedEntity;
 
-/** Вертолёты и ракеты Hellfire из Frontline Combat Pack. */
+/** Р’РµСЂС‚РѕР»С‘С‚С‹ Рё СЂР°РєРµС‚С‹ Hellfire РёР· Frontline Combat Pack. */
 public final class HeliEntities {
     private HeliEntities() {}
 
@@ -127,6 +128,9 @@ public final class HeliEntities {
             () -> EntityType.Builder.of(M939Entity::new, MobCategory.MISC).setTrackingRange(512).setUpdateInterval(1).fireImmune().sized(3f,3f).build("m939"));
     public static final RegistryObject<EntityType<ManHx60Entity>> MAN_HX60 = ModEntities.ENTITY_TYPES.register("man_hx60",
             () -> EntityType.Builder.of(ManHx60Entity::new, MobCategory.MISC).setTrackingRange(512).setUpdateInterval(1).fireImmune().sized(3f,3f).build("man_hx60"));
+    public static final RegistryObject<EntityType<M939NoTentEntity>> M939_NO_TENT = ModEntities.ENTITY_TYPES.register("m939_no_tent",
+            () -> EntityType.Builder.of(M939NoTentEntity::new, MobCategory.MISC).setTrackingRange(512).setUpdateInterval(1).fireImmune().sized(3f,3f).build("m939_no_tent"));
+
     public static final RegistryObject<EntityType<KamazNoTentEntity>> KAMAZ_NO_TENT = ModEntities.ENTITY_TYPES.register("kamaz_no_tent",
             () -> EntityType.Builder.of(KamazNoTentEntity::new, MobCategory.MISC).setTrackingRange(512).setUpdateInterval(1).fireImmune().sized(3f,2f).build("kamaz_no_tent"));
     public static final RegistryObject<EntityType<ManHx60NoTentEntity>> MAN_HX60_NO_TENT = ModEntities.ENTITY_TYPES.register("man_hx60_no_tent",
@@ -137,7 +141,7 @@ public final class HeliEntities {
     public static final RegistryObject<EntityType<Ah64Entity>> AH_64 = ModEntities.ENTITY_TYPES.register("ah_64",
             () -> EntityType.Builder.of(Ah64Entity::new, MobCategory.MISC).setTrackingRange(512).setUpdateInterval(1).fireImmune().sized(3.375f,2.5f).build("ah_64"));
 
-    /** Вызывается из конструктора мода, чтобы регистрации попали в DeferredRegister вовремя. */
+    /** Р’С‹Р·С‹РІР°РµС‚СЃСЏ РёР· РєРѕРЅСЃС‚СЂСѓРєС‚РѕСЂР° РјРѕРґР°, С‡С‚РѕР±С‹ СЂРµРіРёСЃС‚СЂР°С†РёРё РїРѕРїР°Р»Рё РІ DeferredRegister РІРѕРІСЂРµРјСЏ. */
     public static void init() {}
 
     public static void addToTab(CreativeModeTab.Output output) {
@@ -156,6 +160,7 @@ public final class HeliEntities {
         output.accept(ContainerBlockItem.createInstance(CH47.get()));
         output.accept(ContainerBlockItem.createInstance(RG_33.get()));
         output.accept(ContainerBlockItem.createInstance(M939.get()));
+        output.accept(ContainerBlockItem.createInstance(M939_NO_TENT.get()));
         output.accept(ContainerBlockItem.createInstance(MAN_HX60.get()));
         output.accept(ContainerBlockItem.createInstance(KAMAZ_NO_TENT.get()));
         output.accept(ContainerBlockItem.createInstance(MAN_HX60_NO_TENT.get()));
@@ -183,3 +188,4 @@ public final class HeliEntities {
         output.accept(ContainerBlockItem.createInstance(HUEY_DOOR_GUNNER_M134.get()));
     }
 }
+

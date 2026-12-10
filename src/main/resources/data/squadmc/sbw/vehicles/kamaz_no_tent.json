@@ -124,7 +124,7 @@
   "PassengerRenderScale": 0.85,
   "Seats": [
     {
-      "IsEnclosed": true,
+      "IsEnclosed": false,
       "Transform": "Vehicle",
       "Position": [
         0.55,
@@ -143,10 +143,11 @@
           0.5,
           2.65
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
-      "IsEnclosed": true,
+      "IsEnclosed": false,
       "Transform": "Vehicle",
       "Position": [
         0,
@@ -165,10 +166,11 @@
           0.5,
           2.65
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
-      "IsEnclosed": true,
+      "IsEnclosed": false,
       "Transform": "Vehicle",
       "Position": [
         -0.55,
@@ -187,7 +189,8 @@
           0.5,
           2.65
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "Transform": "Vehicle",
@@ -201,7 +204,7 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -209,7 +212,9 @@
           0.5,
           -5.05
         ]
-      }
+      },
+      "IsEnclosed": false,
+      "DamageAbsorbRate": 0
     },
     {
       "Transform": "Vehicle",
@@ -223,7 +228,7 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -231,7 +236,9 @@
           0.5,
           -5.05
         ]
-      }
+      },
+      "IsEnclosed": false,
+      "DamageAbsorbRate": 0
     },
     {
       "Transform": "Vehicle",
@@ -245,7 +252,7 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -253,7 +260,9 @@
           0.5,
           -5.05
         ]
-      }
+      },
+      "IsEnclosed": false,
+      "DamageAbsorbRate": 0
     },
     {
       "Transform": "Vehicle",
@@ -267,7 +276,7 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -275,7 +284,9 @@
           0.5,
           -5.05
         ]
-      }
+      },
+      "IsEnclosed": false,
+      "DamageAbsorbRate": 0
     },
     {
       "Transform": "Vehicle",
@@ -289,7 +300,7 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -297,7 +308,9 @@
           0.5,
           -5.05
         ]
-      }
+      },
+      "IsEnclosed": false,
+      "DamageAbsorbRate": 0
     },
     {
       "Transform": "Vehicle",
@@ -311,7 +324,7 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -319,7 +332,9 @@
           0.5,
           -5.05
         ]
-      }
+      },
+      "IsEnclosed": false,
+      "DamageAbsorbRate": 0
     },
     {
       "Transform": "Vehicle",
@@ -333,7 +348,7 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -341,7 +356,9 @@
           0.5,
           -5.05
         ]
-      }
+      },
+      "IsEnclosed": false,
+      "DamageAbsorbRate": 0
     },
     {
       "Transform": "Vehicle",
@@ -355,7 +372,7 @@
       "MaxPitch": 15,
       "MinYaw": -75,
       "MaxYaw": 75,
-      "BanHand": true,
+      "BanHand": false,
       "DismountInfo": {
         "Transform": "Vehicle",
         "Position": [
@@ -363,7 +380,9 @@
           0.5,
           -5.05
         ]
-      }
+      },
+      "IsEnclosed": false,
+      "DamageAbsorbRate": 0
     },
     {
       "Transform": "Vehicle",
@@ -384,7 +403,10 @@
           0.5,
           -5.05
         ]
-      }
+      },
+      "BanHand": false,
+      "IsEnclosed": false,
+      "DamageAbsorbRate": 0
     },
     {
       "Transform": "Vehicle",
@@ -405,7 +427,10 @@
           0.5,
           -5.05
         ]
-      }
+      },
+      "BanHand": false,
+      "IsEnclosed": false,
+      "DamageAbsorbRate": 0
     }
   ],
   "EngineType": "Wheel",
@@ -449,7 +474,9 @@
     "@superbwarfare:mortar_shell * 1",
     "@superbwarfare:gun_grenade * 1.25",
     "@#superbwarfare:at_rocket * 1.1",
-    "All - 0.5"
+    "All - 0.5",
+    "tacz:bullet * 1.0",
+    "tacz:bullet_ignore_armor * 1.0"
   ],
   "VehicleContainerType": "Medium",
   "DestroyInfo": {

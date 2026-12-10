@@ -29,7 +29,7 @@ public class ModEntities {
                     .clientTrackingRange(360)
                     .build("tda_dummy"));
 
-    // --- Объёмный дым техники (перенесено из aasgranate, полностью автономно) ---
+    // --- РћР±СЉС‘РјРЅС‹Р№ РґС‹Рј С‚РµС…РЅРёРєРё (РїРµСЂРµРЅРµСЃРµРЅРѕ РёР· aasgranate, РїРѕР»РЅРѕСЃС‚СЊСЋ Р°РІС‚РѕРЅРѕРјРЅРѕ) ---
     public static final RegistryObject<EntityType<VehicleSmokeCloudEntity>> VEHICLE_SMOKE_CLOUD =
             ENTITY_TYPES.register("vehicle_smoke_cloud", () -> EntityType.Builder.of(VehicleSmokeCloudEntity::new, MobCategory.MISC)
                     .sized(0.5F, 0.5F)
@@ -226,6 +226,18 @@ public class ModEntities {
                     .clientTrackingRange(360)
                     .build("ural_green"));
 
+    public static final RegistryObject<EntityType<UralNoTentEntity>> URAL_NO_TENT =
+            ENTITY_TYPES.register("ural_green_no_tent", () -> EntityType.Builder.<UralNoTentEntity>of(UralNoTentEntity::new, MobCategory.MISC)
+                    .sized(2.8F, 2.8F)
+                    .clientTrackingRange(360)
+                    .build("ural_green_no_tent"));
+
+    public static final RegistryObject<EntityType<FMTVNoTentEntity>> FMTV_NO_TENT =
+            ENTITY_TYPES.register("fmtv_no_tent", () -> EntityType.Builder.<FMTVNoTentEntity>of(FMTVNoTentEntity::new, MobCategory.MISC)
+                    .sized(2.8F, 2.8F)
+                    .clientTrackingRange(360)
+                    .build("fmtv_no_tent"));
+
     public static final RegistryObject<EntityType<FMTVEntity>> FMTV =
             ENTITY_TYPES.register("fmtv", () -> EntityType.Builder.<FMTVEntity>of(FMTVEntity::new, MobCategory.MISC)
                     .sized(2.8F, 2.8F)
@@ -336,3 +348,4 @@ public class ModEntities {
 
 
 }
+

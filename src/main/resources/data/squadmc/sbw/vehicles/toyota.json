@@ -115,7 +115,8 @@
           0.5,
           0.25
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -137,7 +138,8 @@
           0.5,
           0.25
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -159,7 +161,8 @@
           0.5,
           -0.9
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -181,7 +184,8 @@
           0.5,
           -4.69
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -203,7 +207,8 @@
           0.5,
           -0.9
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -225,7 +230,8 @@
           0.5,
           -2.1
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -247,7 +253,8 @@
           0.5,
           -2.1
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     },
     {
       "IsEnclosed": false,
@@ -268,7 +275,8 @@
           0.5,
           -4.69
         ]
-      }
+      },
+      "DamageAbsorbRate": 0
     }
   ],
   "Weapons": {
@@ -300,8 +308,6 @@
   "DamageModifiers": [
     "minecraft:arrow * 0.2",
     "minecraft:trident * 0.4",
-    "tacz:bullet * 0.3",
-    "tacz:bullet_ignore_armor * 0.3",
     "minecraft:mob_attack * 0.4",
     "minecraft:mob_attack_no_aggro * 0.4",
     "minecraft:mob_projectile * 0.4",
@@ -324,7 +330,9 @@
     "@superbwarfare:mortar_shell * 1",
     "@superbwarfare:gun_grenade * 1.25",
     "@#superbwarfare:at_rocket * 1.1",
-    "All - 0.5"
+    "All - 0.5",
+    "tacz:bullet * 0.75",
+    "tacz:bullet_ignore_armor * 0.75"
   ],
   "VehicleContainerType": "Medium",
   "DestroyInfo": {

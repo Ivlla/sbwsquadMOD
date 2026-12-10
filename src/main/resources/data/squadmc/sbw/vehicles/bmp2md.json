@@ -194,7 +194,8 @@
           0.5,
           -4.515
         ]
-      }
+      },
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -215,7 +216,8 @@
           0.5,
           -4.515
         ]
-      }
+      },
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -236,28 +238,8 @@
           0.5,
           -4.515
         ]
-      }
-    },
-    {
-      "IsEnclosed": true,
-      "HidePassenger": true,
-      "Transform": "Vehicle",
-      "Position": [
-        -0.38,
-        -0.25,
-        -1.6
-      ],
-      "Orientation": 90.0,
-      "MinPitch": -10,
-      "MaxPitch": 60,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          -0.38,
-          0.5,
-          -4.515
-        ]
-      }
+      },
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -278,7 +260,8 @@
           0.5,
           -4.515
         ]
-      }
+      },
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -299,7 +282,8 @@
           0.5,
           -4.515
         ]
-      }
+      },
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -320,28 +304,8 @@
           0.5,
           -4.515
         ]
-      }
-    },
-    {
-      "IsEnclosed": true,
-      "HidePassenger": true,
-      "Transform": "Vehicle",
-      "Position": [
-        0.38,
-        -0.25,
-        -1.6
-      ],
-      "Orientation": -90.0,
-      "MinPitch": -10,
-      "MaxPitch": 60,
-      "DismountInfo": {
-        "Transform": "Vehicle",
-        "Position": [
-          0.38,
-          0.5,
-          -4.515
-        ]
-      }
+      },
+      "BanHand": true
     }
   ],
   "EngineType": "Track",

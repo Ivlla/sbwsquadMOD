@@ -134,7 +134,11 @@
           0.5,
           2.86
         ]
-      }
+      },
+      "Weapons": [
+        "Nothing"
+      ],
+      "Crosshair": "@Empty"
     },
     {
       "IsEnclosed": true,
@@ -552,5 +556,15 @@
       2.18
     ]
   ],
-  "SmokeDecoy": false
+  "SmokeDecoy": false,
+  "Weapons": {
+    "Nothing": {
+      "Name": "",
+      "Crosshair": "@Empty",
+      "RPM": 0,
+      "Magazine": 0,
+      "Damage": 0
+    }
+  },
+  "HUDColor": "0x66FF00"
 }

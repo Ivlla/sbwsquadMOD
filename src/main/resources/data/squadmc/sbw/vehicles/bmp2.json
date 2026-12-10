@@ -152,7 +152,8 @@
       ],
       "Orientation": 90.0,
       "MinPitch": -10,
-      "MaxPitch": 60
+      "MaxPitch": 60,
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -164,7 +165,8 @@
       ],
       "Orientation": 90.0,
       "MinPitch": -10,
-      "MaxPitch": 60
+      "MaxPitch": 60,
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -176,7 +178,8 @@
       ],
       "Orientation": 90.0,
       "MinPitch": -10,
-      "MaxPitch": 60
+      "MaxPitch": 60,
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -188,7 +191,8 @@
       ],
       "Orientation": -90.0,
       "MinPitch": -10,
-      "MaxPitch": 60
+      "MaxPitch": 60,
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -200,7 +204,8 @@
       ],
       "Orientation": -90.0,
       "MinPitch": -10,
-      "MaxPitch": 60
+      "MaxPitch": 60,
+      "BanHand": true
     },
     {
       "IsEnclosed": true,
@@ -212,7 +217,8 @@
       ],
       "Orientation": -90.0,
       "MinPitch": -10,
-      "MaxPitch": 60
+      "MaxPitch": 60,
+      "BanHand": true
     }
   ],
   "EngineType": "Track",

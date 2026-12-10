@@ -147,7 +147,11 @@
           0.5,
           2.86
         ]
-      }
+      },
+      "Weapons": [
+        "Nothing"
+      ],
+      "Crosshair": "@Empty"
     },
     {
       "IsEnclosed": true,
@@ -586,5 +590,15 @@
   "TurretPitchRange": [
     -50,
     30
-  ]
+  ],
+  "Weapons": {
+    "Nothing": {
+      "Name": "",
+      "Crosshair": "@Empty",
+      "RPM": 0,
+      "Magazine": 0,
+      "Damage": 0
+    }
+  },
+  "HUDColor": "0x66FF00"
 }
