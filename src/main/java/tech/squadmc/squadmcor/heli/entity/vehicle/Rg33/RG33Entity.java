@@ -95,10 +95,6 @@ public class RG33Entity extends HeliVehicleBase {
             setSteeringAngle(currentAngle);
         }
 
-        if (isMoving && Math.abs(currentAngle) > 1f) {
-            float turnAmount = currentAngle * 0.008f * (float)speed;
-            this.setYRot(this.getYRot() + turnAmount);
-        }
 
         prevWheelRotation = wheelRotation;
         // Check if moving forward or backward
@@ -112,3 +108,4 @@ public class RG33Entity extends HeliVehicleBase {
         }
     }
 }
+

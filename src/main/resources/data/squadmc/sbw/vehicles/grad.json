@@ -511,7 +511,7 @@
     "EngineSoundVolume": 0.6
   },
   "UpStep": 1.5,
-  "Mass": 20.0,
+  "Mass": 100,
   "RotateOffsetHeight": 2.2,
   "DamageModifiers": [
     "minecraft:arrow * 0.2",
@@ -613,5 +613,5 @@
       -3.0
     ]
   ],
-  "InertiaRotateRate": 1.8
+  "InertiaRotateRate": 0.3
 }

@@ -13,7 +13,6 @@
     "VehicleEntityRepairMixin",
     "VehicleEffectUtilsMixin",
     "RepairToolItemMixin",
-    "VehicleEngineUtilsMixin",
     "VehicleShootFxMixin",
     "VehicleWaterStepMixin",
     "CustomExplosionTerrainMixin",
@@ -42,4 +41,5 @@
   },
   "refmap": "squadmc.refmap.json"
 }
+
 

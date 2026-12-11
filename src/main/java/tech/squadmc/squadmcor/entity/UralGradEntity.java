@@ -68,7 +68,6 @@ public class UralGradEntity extends SquadBaseVehicleEntity {
         }
     }
 
-    /** Эффекты вылетают из той ракеты, которая ушла: она имеет номер на единицу больше остатка. */
     @Override
     public void playShootSound3p(@javax.annotation.Nullable net.minecraft.world.entity.LivingEntity living,
                                  @javax.annotation.Nullable com.atsuishio.superbwarfare.data.gun.GunData data,
@@ -105,10 +104,6 @@ public class UralGradEntity extends SquadBaseVehicleEntity {
             this.setSteeringAngle(currentAngle);
         }
 
-        if (isMoving && Math.abs(currentAngle) > 1.0F) {
-            float turnAmount = currentAngle * 0.009F * (float)speed;
-            this.setYRot(this.getYRot() + turnAmount);
-        }
 
         this.prevWheelRotation = this.wheelRotation;
         this.wheelRotation += (float)(speed * 20.0F);
@@ -120,3 +115,4 @@ public class UralGradEntity extends SquadBaseVehicleEntity {
         }
     }
 }
+

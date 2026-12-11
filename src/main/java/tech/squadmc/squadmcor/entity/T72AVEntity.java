@@ -79,7 +79,6 @@ public class T72AVEntity extends SquadBaseVehicleEntity {
 
         super.tick();
 
-        // 3. Р В¤Р С‘Р В·Р С‘Р С”Р В° Р С—Р С•Р Р†Р С•РЎР‚Р С•РЎвЂљР В° Р С–РЎС“РЎРѓР ВµР Р…Р С‘РЎвЂ  Р С‘ Р С”Р В°РЎвЂљР С”Р С•Р Р†
         this.prevSteeringAngle = this.getSteeringAngle();
         float currentAngle = this.getSteeringAngle();
         double speed = this.getDeltaMovement().horizontalDistance();
@@ -99,15 +98,10 @@ public class T72AVEntity extends SquadBaseVehicleEntity {
             this.setSteeringAngle(currentAngle);
         }
 
-        if (isMoving && Math.abs(currentAngle) > 1.0F) {
-            float turnAmount = currentAngle * 0.009F * (float) speed;
-            this.setYRot(this.getYRot() + turnAmount);
-        }
 
         this.prevWheelRotation = this.wheelRotation;
         this.wheelRotation += (float) (speed * 20.0D);
 
-        // Дымогенератор (VehicleSmokeSystem): клиент шлёт пульс, сервер тикает генератор
         if (this.level().isClientSide) {
             net.minecraftforge.fml.DistExecutor.unsafeRunWhenOn(net.minecraftforge.api.distmarker.Dist.CLIENT, () -> () ->
                     tech.squadmc.squadmcor.client.ClientAccess.sendSmokePulse(this));
@@ -167,4 +161,5 @@ public class T72AVEntity extends SquadBaseVehicleEntity {
         }
     }
 }
+
 

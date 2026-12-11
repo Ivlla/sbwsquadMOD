@@ -97,12 +97,9 @@ public class BMP2MDEntity extends Bmp2mVehicleBase {
             setSteeringAngle(currentAngle);
         }
 
-        if (isMoving && Math.abs(currentAngle) > 1f) {
-            float turnAmount = currentAngle * 0.009f * (float)speed;
-            this.setYRot(this.getYRot() + turnAmount);
-        }
 
         prevWheelRotation = wheelRotation;
         wheelRotation += (float) (speed * 20f);
     }
 }
+

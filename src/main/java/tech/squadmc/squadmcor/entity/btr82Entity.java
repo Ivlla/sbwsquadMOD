@@ -43,9 +43,6 @@ public class btr82Entity extends SquadBaseVehicleEntity {
             else angle *= 0.9F;
             this.entityData.set(STEERING_ANGLE, angle);
 
-            if (Math.abs(angle) > 1.0F) {
-                this.setYRot(this.getYRot() + (angle * 0.02F));
-            }
         }
 
         if (this.level().isClientSide) {
@@ -54,7 +51,6 @@ public class btr82Entity extends SquadBaseVehicleEntity {
             );
         }
 
-        // Дымогенератор (VehicleSmokeSystem): клиент шлёт пульс, сервер тикает генератор
         if (this.level().isClientSide) {
             net.minecraftforge.fml.DistExecutor.unsafeRunWhenOn(net.minecraftforge.api.distmarker.Dist.CLIENT, () -> () ->
                     tech.squadmc.squadmcor.client.ClientAccess.sendSmokePulse(this));
@@ -69,7 +65,6 @@ public class btr82Entity extends SquadBaseVehicleEntity {
     @Override
     public Vec3 getSmokeGeneratorOffset() { return new Vec3(0.0, 0.7, 0.0); }
 
-    // РЎРїР°РІРЅ РІРµРµСЂР° РґС‹РјРѕРІС‹С… РіСЂР°РЅР°С‚ СЃРёСЃС‚РµРјС‹ 902Р‘ В«РўСѓС‡Р°В»
     public void spawnAdditionalGrenades(TDADummyProjectile original) {
         float baseAngle = this.getYRot() - this.getTurretAngle();
         float pitch = -10.0F;
@@ -143,9 +138,9 @@ public class btr82Entity extends SquadBaseVehicleEntity {
         data.add(new AnimationController<>(this, "machineGun", 0, this::machineGunFirePredicate));
     }
 
-    // В SBW 0.8.9.2 длина цикла гусеницы задаётся техникой, а не моделью.
     @Override
     public int getTrackAnimationLength() {
         return 150;
     }
 }
+

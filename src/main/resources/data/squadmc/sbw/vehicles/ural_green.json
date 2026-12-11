@@ -365,7 +365,7 @@
     "EngineSoundVolume": 0.6
   },
   "UpStep": 1.5,
-  "Mass": 20,
+  "Mass": 100,
   "RotateOffsetHeight": 2.2,
   "DamageModifiers": [
     "minecraft:arrow * 0.2",
@@ -438,24 +438,34 @@
   "HornSound": "superbwarfare:truck_horn",
   "TerrainCompat": [
     [
-      1.156,
+      1.27,
       0,
-      2.244
+      3.71
     ],
     [
-      -1.156,
+      -1.27,
       0,
-      2.244
+      3.71
     ],
     [
-      1.156,
+      1.27,
       0,
-      -0.944
+      -0.73
     ],
     [
-      -1.156,
+      -1.27,
       0,
-      -0.944
+      -0.73
+    ],
+    [
+      1.27,
+      0,
+      -2.47
+    ],
+    [
+      -1.27,
+      0,
+      -2.47
     ]
   ],
   "InertiaRotateRate": 0.3

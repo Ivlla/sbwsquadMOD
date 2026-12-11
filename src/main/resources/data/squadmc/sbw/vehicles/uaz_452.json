@@ -254,5 +254,6 @@
       -1.28125
     ]
   ],
-  "InertiaRotateRate": 1.0
+  "InertiaRotateRate": 0.6,
+  "TerrainCompatRotateRate": 1.5
 }

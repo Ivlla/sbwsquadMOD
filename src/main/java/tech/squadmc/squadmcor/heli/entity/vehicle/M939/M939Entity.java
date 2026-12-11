@@ -41,10 +41,18 @@ public class M939Entity extends HeliVehicleBase {
         if (this.leftInputDown() && !this.rightInputDown()) {currentAngle = Math.min(45f, currentAngle + 2.0f); setSteeringAngle(currentAngle);}
         else if (this.rightInputDown() && !this.leftInputDown()) {currentAngle = Math.max(-45f, currentAngle - 2.0f); setSteeringAngle(currentAngle);}
         else if (isMoving && Math.abs(currentAngle) > 0.5f) {currentAngle *= 0.9f; setSteeringAngle(currentAngle);}
-        if (isMoving && Math.abs(currentAngle) > 1f) this.setYRot(this.getYRot() + currentAngle * 0.009f * (float) speed);
         prevWheelRotation = wheelRotation;
         double fwd = this.getDeltaMovement().x * Math.sin(Math.toRadians(this.getYRot())) + this.getDeltaMovement().z * Math.cos(Math.toRadians(this.getYRot()));
         if (fwd > 0) wheelRotation += (float) (speed * 20f); else if (fwd < 0) wheelRotation -= (float) (speed * 20f);
     }
-}
 
+    @Override
+    public void travel() {
+        tech.squadmc.squadmcor.StockWheelPhysics.ACTIVE.set(true);
+        try {
+            super.travel();
+        } finally {
+            tech.squadmc.squadmcor.StockWheelPhysics.ACTIVE.set(false);
+        }
+    }
+}

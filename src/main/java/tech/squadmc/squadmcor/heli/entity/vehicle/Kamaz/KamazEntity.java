@@ -51,7 +51,6 @@ public class KamazEntity extends HeliVehicleBase {
         return prevWheelRotation;
     }
 
-    /** Тент задан типом сущности: у варианта без тента метод переопределён. */
     public boolean hasTent() {return true;}
     public void setTent(boolean v){this.entityData.set(TENT,v);}
     public void toggleTent(){setTent(!hasTent());}
@@ -85,16 +84,13 @@ public class KamazEntity extends HeliVehicleBase {
         prevSteeringAngle = getSteeringAngle();
         float currentAngle = getSteeringAngle();
 
-        // Проверяем движется ли машина
         double speed = Math.sqrt(this.getDeltaMovement().x * this.getDeltaMovement().x +
                 this.getDeltaMovement().z * this.getDeltaMovement().z);
         boolean isMoving = speed > 0.05;
 
-        // Ловим нажатие клавиш A/D напрямую
         boolean turningLeft = this.leftInputDown();
         boolean turningRight = this.rightInputDown();
 
-        // Если жмём клавиши поворота - крутим колёса
         if (turningLeft && !turningRight) {
             currentAngle += 2.0f;
             currentAngle = Math.min(45f, currentAngle);
@@ -104,20 +100,22 @@ public class KamazEntity extends HeliVehicleBase {
             currentAngle = Math.max(-45f, currentAngle);
             setSteeringAngle(currentAngle);
         } else if (isMoving && Math.abs(currentAngle) > 0.5f) {
-            // Быстрое центрирование при движении
             currentAngle *= 0.9f;
             setSteeringAngle(currentAngle);
         }
-        // Если стоим - колёса остаются на месте!
 
-        // Если машина движется и колёса повёрнуты - поворачиваем машину
-        if (isMoving && Math.abs(currentAngle) > 1f) {
-            float turnAmount = currentAngle * 0.008f * (float)speed;
-            this.setYRot(this.getYRot() + turnAmount);
-        }
 
-        // Вращение колёс на основе скорости движения
         prevWheelRotation = wheelRotation;
         wheelRotation += (float) (speed * 20);
+    }
+
+    @Override
+    public void travel() {
+        tech.squadmc.squadmcor.StockWheelPhysics.ACTIVE.set(true);
+        try {
+            super.travel();
+        } finally {
+            tech.squadmc.squadmcor.StockWheelPhysics.ACTIVE.set(false);
+        }
     }
 }

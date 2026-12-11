@@ -81,7 +81,6 @@ public class MotorcycleEntity extends SquadBaseVehicleEntity {
         boolean turningLeft = this.leftInputDown();
         boolean turningRight = this.rightInputDown();
 
-        // РџРѕРІРѕСЂРѕС‚ СЂСѓР»СЏ (РјРѕС‚РѕС†РёРєР» СЂСѓР»РёС‚СЃСЏ Р±С‹СЃС‚СЂРµРµ Рё РѕС‚Р·С‹РІС‡РёРІРµРµ РіСЂСѓР·РѕРІРёРєР°)
         if (turningLeft && !turningRight) {
             currentAngle = Math.min(40.0F, currentAngle + 4.0F);
             this.setSteeringAngle(currentAngle);
@@ -89,17 +88,13 @@ public class MotorcycleEntity extends SquadBaseVehicleEntity {
             currentAngle = Math.max(-40.0F, currentAngle - 4.0F);
             this.setSteeringAngle(currentAngle);
         } else if (isMoving && Math.abs(currentAngle) > 0.5F) {
-            currentAngle *= 0.8F; // Р‘С‹СЃС‚СЂС‹Р№ РІРѕР·РІСЂР°С‚ СЂСѓР»СЏ РІ РёСЃС…РѕРґРЅРѕРµ РїРѕР»РѕР¶РµРЅРёРµ
+            currentAngle *= 0.8F;
             this.setSteeringAngle(currentAngle);
         }
 
-        if (isMoving && Math.abs(currentAngle) > 1.0F) {
-            float turnAmount = currentAngle * 0.015F * (float)speed;
-            this.setYRot(this.getYRot() + turnAmount);
-        }
 
         this.prevWheelRotation = this.wheelRotation;
-        this.wheelRotation += (float)(speed * 28.0F); // РљРѕР»РµСЃР° РјРѕС‚РѕС†РёРєР»Р° РєСЂСѓС‚СЏС‚СЃСЏ Р±С‹СЃС‚СЂРµРµ РёР·-Р·Р° РјРµРЅСЊС€РµРіРѕ РґРёР°РјРµС‚СЂР°
+        this.wheelRotation += (float)(speed * 28.0F);
 
         if (this.level().isClientSide) {
             net.minecraftforge.fml.DistExecutor.unsafeRunWhenOn(net.minecraftforge.api.distmarker.Dist.CLIENT, () -> () ->
@@ -108,3 +103,4 @@ public class MotorcycleEntity extends SquadBaseVehicleEntity {
         }
     }
 }
+

@@ -76,7 +76,6 @@ public class Bmp1Entity extends SquadBaseVehicleEntity {
 
         super.tick();
 
-        // РџСѓР»СЊСЃ РґС‹РјРѕРіРµРЅРµСЂР°С‚РѕСЂР° вЂ” СЃР°Рј С‚РёРє РіРµРЅРµСЂР°С‚РѕСЂР° РґРµР»Р°РµРј РЅРёР¶Рµ, РџРћРЎР›Р• РѕР±РЅРѕРІР»РµРЅРёСЏ setYRot
         if (this.level().isClientSide) {
             net.minecraftforge.fml.DistExecutor.unsafeRunWhenOn(net.minecraftforge.api.distmarker.Dist.CLIENT, () -> () ->
                     tech.squadmc.squadmcor.client.ClientAccess.sendSmokePulse(this));
@@ -102,15 +101,10 @@ public class Bmp1Entity extends SquadBaseVehicleEntity {
             this.setSteeringAngle(currentAngle);
         }
 
-        if (isMoving && Math.abs(currentAngle) > 1.0F) {
-            float turnAmount = currentAngle * 0.011F * (float) speed;
-            this.setYRot(this.getYRot() + turnAmount);
-        }
 
         this.prevWheelRotation = this.wheelRotation;
         this.wheelRotation += (float) (speed * 22.0D);
 
-        // в†ђ РіРµРЅРµСЂР°С‚РѕСЂ С‚РёРєР°РµРј Р—Р”Р•РЎР¬, РїРѕСЃР»Рµ setYRot РІС‹С€Рµ вЂ” РёРЅР°С‡Рµ СЃРЅРѕРІР° СЃРјРµС‰РµРЅРёРµ РЅР° РїРѕРІРѕСЂРѕС‚Р°С…
         if (!this.level().isClientSide) {
             this.updateSmokeGenerator(false);
         }
@@ -171,3 +165,4 @@ public class Bmp1Entity extends SquadBaseVehicleEntity {
         STEERING_ANGLE = SynchedEntityData.defineId(Bmp1Entity.class, EntityDataSerializers.FLOAT);
     }
 }
+

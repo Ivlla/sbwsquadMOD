@@ -20,7 +20,6 @@ public class ManHx60Entity extends HeliVehicleBase {
 
     public ManHx60Entity(EntityType<? extends ManHx60Entity> type, Level world) {super(type, world);}
     @Override protected void defineSynchedData() {super.defineSynchedData(); this.entityData.define(STEERING_ANGLE, 0f); this.entityData.define(TENT, true);}
-    /** Тент задан типом сущности: у варианта без тента метод переопределён. */
     public boolean hasTent() {return true;}
     public void setTent(boolean v) {this.entityData.set(TENT, v);}
     public void toggleTent() {setTent(!hasTent());}
@@ -42,9 +41,18 @@ public class ManHx60Entity extends HeliVehicleBase {
         if (this.leftInputDown() && !this.rightInputDown()) {currentAngle = Math.min(45f, currentAngle + 2.0f); setSteeringAngle(currentAngle);}
         else if (this.rightInputDown() && !this.leftInputDown()) {currentAngle = Math.max(-45f, currentAngle - 2.0f); setSteeringAngle(currentAngle);}
         else if (isMoving && Math.abs(currentAngle) > 0.5f) {currentAngle *= 0.9f; setSteeringAngle(currentAngle);}
-        if (isMoving && Math.abs(currentAngle) > 1f) this.setYRot(this.getYRot() + currentAngle * 0.009f * (float) speed);
         prevWheelRotation = wheelRotation;
         double fwd = this.getDeltaMovement().x * Math.sin(Math.toRadians(this.getYRot())) + this.getDeltaMovement().z * Math.cos(Math.toRadians(this.getYRot()));
         if (fwd > 0) wheelRotation += (float) (speed * 20f); else if (fwd < 0) wheelRotation -= (float) (speed * 20f);
+    }
+
+    @Override
+    public void travel() {
+        tech.squadmc.squadmcor.StockWheelPhysics.ACTIVE.set(true);
+        try {
+            super.travel();
+        } finally {
+            tech.squadmc.squadmcor.StockWheelPhysics.ACTIVE.set(false);
+        }
     }
 }

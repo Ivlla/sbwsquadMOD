@@ -447,7 +447,7 @@
     "EngineSoundVolume": 0.6
   },
   "UpStep": 1.5,
-  "Mass": 20,
+  "Mass": 100,
   "RotateOffsetHeight": 2.2,
   "DamageModifiers": [
     "minecraft:arrow * 0.2",
@@ -521,25 +521,35 @@
   "HudType": "@Empty",
   "TerrainCompat": [
     [
-      1.00937,
-      0.0,
-      2.58109
+      1.01,
+      0,
+      2.5
     ],
     [
-      -1.00937,
-      0.0,
-      2.58109
+      -1.01,
+      0,
+      2.5
     ],
     [
-      1.00937,
-      0.0,
-      -1.03141
+      1.01,
+      0,
+      -0.95
     ],
     [
-      -1.00937,
-      0.0,
-      -1.03141
+      -1.01,
+      0,
+      -0.95
+    ],
+    [
+      1.01,
+      0,
+      -2.23
+    ],
+    [
+      -1.01,
+      0,
+      -2.23
     ]
   ],
-  "InertiaRotateRate": 1.0
+  "InertiaRotateRate": 0.3
 }

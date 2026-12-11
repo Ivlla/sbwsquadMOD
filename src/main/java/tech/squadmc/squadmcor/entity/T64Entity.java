@@ -97,31 +97,12 @@ public class T64Entity extends SquadBaseVehicleEntity {
             this.setSteeringAngle(currentAngle);
         }
 
-        if (isMoving && Math.abs(currentAngle) > 1.0F) {
-            float turnAmount = currentAngle * 0.009F * (float) speed;
-            this.setYRot(this.getYRot() + turnAmount);
-        }
 
         this.prevWheelRotation = this.wheelRotation;
         this.wheelRotation += (float) (speed * 20.0D);
 
-        // Дымогенератор ТДА (новая объёмная система) — включается/выключается тем же
-        // триггером, что раньше запускал старые частицы: анимация выстрела ТДА-оружия
-        // (weapon slot 0), т.е. штатным интерфейсом стрельбы техники, без отдельных клавиш.
         //
-        // ВАЖНО: getShootAnimationTimer(...) достоверен только на КЛИЕНТЕ (это
-        // клиентская анимация выстрела; на сервере он всегда читается как 0 — так
-        // же, как и во всех остальных машинах мода, где этот таймер используется
-        // только внутри isClientSide-веток). Поэтому "пульс" (что водитель сейчас
-        // жмёт огонь по SmokeLauncher) приходит от клиента по сети —
-        // SmokeGeneratorPulsePacket → SquadBaseVehicleEntity.pulseSmokeGenerator().
-        // Здесь, на сервере, мы только "дожёвываем" (decay) уже продлённый
-        // grace-период и, пока он не истёк, тикаем сам дымогенератор.
         //
-        // ВАЖНО (порядок вызова): этот блок должен идти ПОСЛЕ обновления setYRot()
-        // выше — иначе updateSmokeGenerator() берёт устаревший (прошлого тика) угол
-        // поворота, и при повороте техники дым визуально "уезжает" влево/вправо
-        // от центра корпуса вместо того, чтобы оставаться строго по центру кормы.
         if (!this.level().isClientSide) {
             this.updateSmokeGenerator(false);
         }
@@ -173,13 +154,11 @@ public class T64Entity extends SquadBaseVehicleEntity {
     }
 
     // =========================================================================
-    // ДЫМОВАЯ СИСТЕМА (порт системы aasgranate, автономно)
     // =========================================================================
 
     @Override
     public boolean hasSmokeLauncher() { return true; }
 
-    /** 4 ДГ по бортам башни — тот же веер, что уже используется для TDA в spawnAdditionalGrenades. */
     @Override
     public Vec3[] getSmokeLauncherPoints() {
         return new Vec3[] {
@@ -194,10 +173,6 @@ public class T64Entity extends SquadBaseVehicleEntity {
     public boolean hasSmokeGenerator() { return true; }
 
     /**
-     * Выхлопной коллектор. Было (1.25, 0.75, -3.6) — дым шёл слева от
-     * машины. Локальный +X в этой системе координат = левый борт (см.
-     * VehicleSmokeSystem.localToWorld), поэтому чтобы сдвинуть точку
-     * выпуска на 1.5 блока вправо, X уменьшен на 1.5: 1.25 − 1.5 = −0.25.
      */
     @Override
     public Vec3 getSmokeGeneratorOffset() { return new Vec3(0.0, 0.75, 0.0); }

@@ -92,15 +92,10 @@ public class HumveeEntity extends SquadBaseVehicleEntity {
             this.setSteeringAngle(currentAngle);
         }
 
-        if (isMoving && Math.abs(currentAngle) > 1.0F) {
-            float turnAmount = currentAngle * 0.009F * (float)speed;
-            this.setYRot(this.getYRot() + turnAmount);
-        }
 
         this.prevWheelRotation = this.wheelRotation;
         this.wheelRotation += (float)(speed * 20.0F);
 
-        // РљР»РёРµРЅС‚СЃРєР°СЏ С‡Р°СЃС‚СЊ РґР»СЏ Р·РІСѓРєРѕРІ РґРІРёРіР°С‚РµР»СЏ РјР°С€РёРЅС‹
         if (this.level().isClientSide) {
             net.minecraftforge.fml.DistExecutor.unsafeRunWhenOn(net.minecraftforge.api.distmarker.Dist.CLIENT, () -> () ->
                     tech.squadmc.squadmcor.client.sound.HumveeSoundManager.updateSounds(this)
@@ -108,3 +103,4 @@ public class HumveeEntity extends SquadBaseVehicleEntity {
         }
     }
 }
+

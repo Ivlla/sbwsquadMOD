@@ -93,10 +93,6 @@ public class brdmEntity extends SquadBaseVehicleEntity {
             this.setSteeringAngle(currentAngle);
         }
 
-        if (isMoving && Math.abs(currentAngle) > 1.0F) {
-            float turnAmount = currentAngle * 0.009F * (float)speed;
-            this.setYRot(this.getYRot() + turnAmount);
-        }
 
         this.prevWheelRotation = this.wheelRotation;
         this.wheelRotation += (float)(speed * 20.0F);
@@ -154,4 +150,5 @@ public class brdmEntity extends SquadBaseVehicleEntity {
         }
     }
 }
+
 

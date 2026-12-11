@@ -597,6 +597,26 @@
     [
       1.156,
       0,
+      0.5313
+    ],
+    [
+      -1.156,
+      0,
+      0.5313
+    ],
+    [
+      1.156,
+      0,
+      -0.5313
+    ],
+    [
+      -1.156,
+      0,
+      -0.5313
+    ],
+    [
+      1.156,
+      0,
       -1.594
     ],
     [
@@ -605,7 +625,7 @@
       -1.594
     ]
   ],
-  "InertiaRotateRate": 1.8,
+  "InertiaRotateRate": 1.25,
   "PassengerWeaponStationControllerIndex": 2,
   "PassengerWeaponStationPos": [
     -0.6647,
