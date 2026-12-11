@@ -871,6 +871,7 @@
   },
   "120mm_fire_3p": {
     "category": "neutral",
+    "attenuation_distance": 1024,
     "sounds": [
       {
         "name": "squadmc:bmd4sounds/cannon/3p/120mm_fire_close_initial_01",
@@ -896,6 +897,7 @@
   },
   "120mm_fire_3p_far": {
     "category": "neutral",
+    "attenuation_distance": 1024,
     "sounds": [
       {
         "name": "squadmc:bmd4sounds/cannon/3p_far/120mm_fire_mid_initial_01",
@@ -921,6 +923,7 @@
   },
   "120mm_fire_3p_far_very": {
     "category": "neutral",
+    "attenuation_distance": 1024,
     "sounds": [
       {
         "name": "squadmc:bmd4sounds/cannon/3p_veryfar/120mm_fire_far_initial_01",
@@ -1291,6 +1294,7 @@
   },
   "grad_fire_3p": {
     "category": "neutral",
+    "attenuation_distance": 4160,
     "sounds": [
       {
         "name": "squadmc:urals/grad/3p/grad_fire_mid_initial_01",
@@ -1407,6 +1411,7 @@
   },
   "mortar_fire_3p_far": {
     "category": "neutral",
+    "attenuation_distance": 1600,
     "sounds": [
       {
         "name": "squadmc:strykermortarsounds/mortar/3p/mortar_120mm_fire_mid_01",
@@ -1428,6 +1433,7 @@
   },
   "mortar_fire_3p_far_very": {
     "category": "neutral",
+    "attenuation_distance": 1600,
     "sounds": [
       {
         "name": "squadmc:strykermortarsounds/mortar/3p_far/mortar_120mm_fire_far_01",
@@ -1453,6 +1459,7 @@
   },
   "grad_fire_3p_far": {
     "category": "neutral",
+    "attenuation_distance": 4160,
     "sounds": [
       {
         "name": "squadmc:urals/grad/3p_far/grad_proj_flyby_close_01",
