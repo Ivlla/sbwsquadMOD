@@ -120,9 +120,9 @@
       "CameraPos": {
         "Transform": "Barrel",
         "Position": [
-          0,
-          -1.5,
-          -0.2
+          0.1894,
+          0.55,
+          -0.45
         ],
         "Direction": "Barrel"
       },
@@ -133,7 +133,7 @@
       "Transform": "Turret",
       "Position": [
         0,
-        -1.2,
+        -0.9,
         0
       ],
       "MinPitch": -15.5,
@@ -342,9 +342,9 @@
         "Transform": "Barrel",
         "Positions": [
           [
-            0.19,
-            -2.79,
-            0.67
+            0.1894,
+            0.1098,
+            1.0002
           ]
         ],
         "Directions": [
@@ -366,14 +366,14 @@
     "SteeringSpeed": 0.1
   },
   "TurretPos": [
-    0,
-    3.0,
-    -1.0
+    0.0027,
+    2.7746,
+    -0.9022
   ],
   "BarrelPos": [
-    0,
-    3.0,
-    1
+    -0.0027,
+    0.3283,
+    0.6835
   ],
   "TurretTurnSpeed": [
     15,

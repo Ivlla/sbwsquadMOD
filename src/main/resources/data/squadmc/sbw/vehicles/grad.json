@@ -285,7 +285,7 @@
         "Fire3PVeryFar": "ssquadmc:grad_fire_3p_far"
       },
       "Crosshair": "@Empty",
-      "SoundRadius": 650,
+      "SoundRadius": 45,
       "ShootPos": {
         "Transform": "Barrel",
         "Positions": [

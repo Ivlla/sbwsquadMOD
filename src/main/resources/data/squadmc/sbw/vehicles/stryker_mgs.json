@@ -464,9 +464,9 @@
         "Transform": "Barrel",
         "Positions": [
           [
-            0.15,
+            0,
             0.025,
-            8.4
+            5.8
           ]
         ],
         "Directions": [

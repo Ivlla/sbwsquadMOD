@@ -510,7 +510,7 @@
         ]
       },
       "Crosshair": "@Empty",
-      "SoundRadius": 250
+      "SoundRadius": 60
     },
     "PassengerMachineGun": {
       "Icon": "superbwarfare:textures/overlay/vehicle/weapon/icons/gun_7_62mm.png",
