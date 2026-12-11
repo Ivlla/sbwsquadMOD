@@ -1390,6 +1390,7 @@
   },
   "mortar_fire_1p": {
     "category": "neutral",
+    "attenuation_distance": 1600,
     "sounds": [
       {
         "name": "squadmc:strykermortarsounds/mortar/1p/mortar_120mm_fire_close_01",
