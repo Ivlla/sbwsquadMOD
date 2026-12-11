@@ -232,7 +232,7 @@
         "Fire1P": "squadmc:grad_fire_1p",
         "Fire3P": "squadmc:grad_fire_3p",
         "Fire3PFar": "squadmc:grad_fire_3p_far",
-        "Fire3PVeryFar": "ssquadmc:grad_fire_3p_far"
+        "Fire3PVeryFar": "squadmc:grad_fire_3p_far"
       },
       "Crosshair": "@Empty",
       "SoundRadius": 650,
