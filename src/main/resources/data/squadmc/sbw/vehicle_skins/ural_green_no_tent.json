@@ -1,0 +1,16 @@
+{
+  "Skins": [
+    {
+      "Id": "vanilla",
+      "Name": "Base",
+      "Texture": "squadmc:textures/entity/ural_green.png",
+      "Priority": 1
+    },
+    {
+      "Id": "camo",
+      "Name": "Камуфляж",
+      "Texture": "squadmc:textures/entity/ural_camo.png",
+      "Priority": 2
+    }
+  ]
+}
