@@ -19,7 +19,8 @@ import tech.squadmc.squadmcor.explosion.TerrainRules;
 
 import java.util.ArrayList;
 import java.util.Collection;
-import java.util.Collections;
+import java.util.HashMap;
+import java.util.Map;
 import java.util.Random;
 
 /** SBW 0.8.9.2: filter destruction before loot and onBlockExploded, including delayed tiers. */
@@ -45,7 +46,29 @@ public abstract class CustomExplosionTerrainMixin {
             var state = level.getBlockState(pos);
             if (!state.isAir() && !state.is(SQUADMC$PROTECTED)) eligible.add(pos.immutable());
         }
-        Collections.shuffle(eligible, squadmc$terrainRandom);
-        return new ArrayList<>(eligible.subList(0, squadmc$budget.take(eligible.size(), rules.oneBlockPer())));
+        int count = squadmc$budget.take(eligible.size(), rules.oneBlockPer());
+        if (count <= 0) return new ArrayList<>();
+
+        // Prefer exposed surface blocks and the first block below the surface.
+        // Deeper blocks are used only when the upper layers are exhausted.
+        Map<BlockPos, Long> randomKeys = new HashMap<>();
+        for (BlockPos pos : eligible) randomKeys.put(pos, squadmc$terrainRandom.nextLong());
+        eligible.sort((a, b) -> {
+            int byLayer = Integer.compare(squadmc$surfaceLayer(a), squadmc$surfaceLayer(b));
+            return byLayer != 0 ? byLayer
+                    : Long.compare(randomKeys.get(a), randomKeys.get(b));
+        });
+        return new ArrayList<>(eligible.subList(0, Math.min(count, eligible.size())));
+    }
+
+    @Unique
+    private int squadmc$surfaceLayer(BlockPos pos) {
+        int depth = 0;
+        BlockPos above = pos.above();
+        while (depth < 2 && !level.getBlockState(above).isAir()) {
+            depth++;
+            above = above.above();
+        }
+        return depth;
     }
 }
